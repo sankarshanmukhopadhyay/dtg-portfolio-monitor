@@ -340,6 +340,7 @@
     "title": "chore: release",
     "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
     "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/2861",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/2855",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/2842",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/2821",
@@ -350,6 +351,7 @@
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/2800",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/2799",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/2792",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/8e483b261789d51b0aa565d7a346c361de48ad73",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/d8fb5f15708982ab82bf2983c96f6d0f428c5482",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/7c5ee54cc4f49572d8bcd011cc7418adb457b8c0",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/6e0ea69ab319ca0a8246f8f9e43d8c4c8b1166b7",
@@ -543,6 +545,31 @@
     "successor_finding": null
   },
   {
+    "finding_id": "2d52fa93cac96dfda11b",
+    "fingerprint": "2d52fa93cac96dfda11bdafc",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "feat(vtc/booking): booking pages — book a meeting with me (phase 7)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1419",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/ea790809fd9460c8747fc0f38db498c4cc49462c"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
     "finding_id": "305fbdeff0dc041618f8",
     "fingerprint": "305fbdeff0dc041618f8140d",
     "kind": "material_cross_reference",
@@ -682,8 +709,8 @@
     "urgency": "routine",
     "assurance_impact": "none",
     "repository": "OpenVTC/probablistic-sampling-for-connection-vcs",
-    "title": "No repository push for 107 days",
-    "summary": "The latest recorded push is 107 days old. Review whether the repository is dormant, transitional, or intentionally stable.",
+    "title": "No repository push for 108 days",
+    "summary": "The latest recorded push is 108 days old. Review whether the repository is dormant, transitional, or intentionally stable.",
     "evidence_urls": [
       "https://github.com/OpenVTC/probablistic-sampling-for-connection-vcs"
     ],
@@ -811,7 +838,8 @@
     "title": "feat(vta): embedded-VTA setup (progress via SetupUi, REST local-only) and vta/hosting-account/get",
     "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
     "evidence_urls": [
-      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/2854"
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/2854",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/a5bbdd6d9d1d2000ba2bc556e746b50b7d3b648e"
     ],
     "related_repositories": [
       "trustoverip/dtgwg-trust-tasks-tf"
@@ -1062,6 +1090,31 @@
     "successor_finding": null
   },
   {
+    "finding_id": "2ecfa98ff09e2d599f55",
+    "fingerprint": "2ecfa98ff09e2d599f5507aa",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "trust-tasks-rs-v0.44.0",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-rs-v0.44.0"
+    ],
+    "related_repositories": [
+      "OpenVTC/verifiable-trust-infrastructure",
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
     "finding_id": "346f3e4860917294ff74",
     "fingerprint": "346f3e4860917294ff74b31d",
     "kind": "material_cross_reference",
@@ -1152,6 +1205,31 @@
     ],
     "related_repositories": [
       "OpenVTC/verifiable-trust-infrastructure"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "66aa6eb69e7b779531cc",
+    "fingerprint": "66aa6eb69e7b779531ccce87",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "feat(vta/events): events hosted by a person (phase 8)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1424",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/01b8d9d5476614e0149aab2affc6d43390305f8f"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-vti-spec"
     ],
     "state": "open",
     "review_status": "unreviewed",
