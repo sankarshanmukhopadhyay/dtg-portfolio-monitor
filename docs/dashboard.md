@@ -5,13 +5,13 @@ permalink: /dashboard/
 ---
 # Portfolio dashboard
 
-**Generated:** 2026-11-28T07:58:30.922191Z  
-**Evidence through:** 2026-11-28T07:49:53Z  
-**Source revision:** `f90dcebb5479d9d3c4cbd8c22fae8b652ea56b06` · **Collection run:** `46123486280`  
+**Generated:** 2026-11-28T20:14:22.429881Z  
+**Evidence through:** 2026-11-28T19:53:34Z  
+**Source revision:** `03e4635e32746f0a0762ace182d4dd0a4947bab6` · **Collection run:** `46185172474`  
 
 ## Review now
 
-**26 decision finding(s)** · **0 review-required assertion(s)**
+**27 decision finding(s)** · **0 review-required assertion(s)**
 
 ### Decision findings
 
@@ -32,7 +32,7 @@ permalink: /dashboard/
 
 ## Watch
 
-**9 deterministic watch assertion(s)** · **28 other finding(s)**
+**9 deterministic watch assertion(s)** · **30 other finding(s)**
 
 - `DTG-A-F41E87BE2BDC46F3` — Credentials and evidence specification and implementation are moving together in this window.
 - `DTG-A-C28B9C91CC390B81` — Governed action specification and implementation are moving together in this window.
@@ -49,8 +49,8 @@ _No explicit finding dispositions are represented in the current snapshot._
 
 ## Portfolio movement
 
-**Change units:** 661 · **Material:** 136 · **Breaking:** 28 · **Tagged releases:** 362 · **Cross-repository:** 109  
-**Duplicate representations consolidated:** 216
+**Change units:** 734 · **Material:** 157 · **Breaking:** 30 · **Tagged releases:** 406 · **Cross-repository:** 121  
+**Duplicate representations consolidated:** 246
 
 [Read the DTG Domain Brief]({{ '/domain-brief/' | relative_url }}){: .btn .btn-primary }
 
@@ -61,17 +61,17 @@ _No explicit finding dispositions are represented in the current snapshot._
 | Human trust and safety | **Advancing** | 15 | 6 |
 | Relationships and naming | **Quiet this window** | 0 | 0 |
 | Credentials and evidence | **Advancing strongly** | 28 | 16 |
-| Governed action | **Advancing strongly** | 152 | 37 |
-| Implementation and interoperability | **Advancing strongly** | 356 | 54 |
+| Governed action | **Advancing strongly** | 167 | 42 |
+| Implementation and interoperability | **Advancing strongly** | 398 | 70 |
 | Portfolio coordination | **Quiet this window** | 0 | 0 |
 
 ### Leading themes
 
-- **Delivery and maintenance:** 334
-- **Credentials and proof:** 190
-- **Protocol and interoperability:** 178
-- **Transport and routing:** 117
-- **Governance and lifecycle:** 97
+- **Delivery and maintenance:** 371
+- **Credentials and proof:** 213
+- **Protocol and interoperability:** 207
+- **Transport and routing:** 130
+- **Governance and lifecycle:** 121
 
 ### Portfolio intelligence
 
