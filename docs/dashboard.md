@@ -5,13 +5,13 @@ permalink: /dashboard/
 ---
 # Portfolio dashboard
 
-**Generated:** 2026-11-28T20:14:22.429881Z  
-**Evidence through:** 2026-11-28T19:53:34Z  
-**Source revision:** `03e4635e32746f0a0762ace182d4dd0a4947bab6` · **Collection run:** `46185172474`  
+**Generated:** 2026-11-29T07:37:40.336834Z  
+**Evidence through:** 2026-11-29T07:29:54Z  
+**Source revision:** `4d3d93f623a77632885593a5f234f84ee2712399` · **Collection run:** `46238751133`  
 
 ## Review now
 
-**27 decision finding(s)** · **0 review-required assertion(s)**
+**28 decision finding(s)** · **0 review-required assertion(s)**
 
 ### Decision findings
 
@@ -49,8 +49,8 @@ _No explicit finding dispositions are represented in the current snapshot._
 
 ## Portfolio movement
 
-**Change units:** 734 · **Material:** 157 · **Breaking:** 30 · **Tagged releases:** 406 · **Cross-repository:** 121  
-**Duplicate representations consolidated:** 246
+**Change units:** 784 · **Material:** 168 · **Breaking:** 34 · **Tagged releases:** 414 · **Cross-repository:** 142  
+**Duplicate representations consolidated:** 283
 
 [Read the DTG Domain Brief]({{ '/domain-brief/' | relative_url }}){: .btn .btn-primary }
 
@@ -61,17 +61,17 @@ _No explicit finding dispositions are represented in the current snapshot._
 | Human trust and safety | **Advancing** | 15 | 6 |
 | Relationships and naming | **Quiet this window** | 0 | 0 |
 | Credentials and evidence | **Advancing strongly** | 28 | 16 |
-| Governed action | **Advancing strongly** | 167 | 42 |
-| Implementation and interoperability | **Advancing strongly** | 398 | 70 |
+| Governed action | **Advancing strongly** | 182 | 44 |
+| Implementation and interoperability | **Advancing strongly** | 420 | 79 |
 | Portfolio coordination | **Quiet this window** | 0 | 0 |
 
 ### Leading themes
 
-- **Delivery and maintenance:** 371
-- **Credentials and proof:** 213
-- **Protocol and interoperability:** 207
-- **Transport and routing:** 130
-- **Governance and lifecycle:** 121
+- **Delivery and maintenance:** 408
+- **Credentials and proof:** 232
+- **Protocol and interoperability:** 226
+- **Governance and lifecycle:** 139
+- **Transport and routing:** 139
 
 ### Portfolio intelligence
 
