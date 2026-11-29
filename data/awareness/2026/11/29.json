@@ -19,7 +19,7 @@
       ],
       "kind": "specification-implementation-alignment",
       "metrics": {
-        "implementation_material_change_units": 60,
+        "implementation_material_change_units": 63,
         "specification_material_change_units": 12
       },
       "review_class": "watch",
@@ -46,7 +46,7 @@
       ],
       "kind": "specification-implementation-alignment",
       "metrics": {
-        "implementation_material_change_units": 78,
+        "implementation_material_change_units": 81,
         "specification_material_change_units": 43
       },
       "review_class": "watch",
@@ -73,7 +73,7 @@
       ],
       "kind": "specification-implementation-alignment",
       "metrics": {
-        "implementation_material_change_units": 78,
+        "implementation_material_change_units": 81,
         "specification_material_change_units": 1
       },
       "review_class": "watch",
@@ -126,7 +126,7 @@
       ],
       "kind": "cross-capability-convergence",
       "metrics": {
-        "material_change_units": 95
+        "material_change_units": 98
       },
       "review_class": "watch",
       "state": "observed",
@@ -152,7 +152,7 @@
       ],
       "kind": "cross-capability-convergence",
       "metrics": {
-        "material_change_units": 123
+        "material_change_units": 126
       },
       "review_class": "watch",
       "state": "observed",
@@ -271,7 +271,7 @@
       "themes": []
     },
     "credentials-and-evidence": {
-      "change_units": 28,
+      "change_units": 26,
       "evidence_urls": [
         "https://github.com/trustoverip/dtgwg-cred-spec/pull/90",
         "https://github.com/trustoverip/dtgwg-cred-spec/commit/c4051c126e9b7176c0637c3a78326569a6a3560f",
@@ -297,12 +297,12 @@
       ],
       "themes": [
         {
-          "count": 26,
+          "count": 24,
           "id": "credentials-and-proof",
           "label": "Credentials and proof"
         },
         {
-          "count": 25,
+          "count": 23,
           "id": "delivery-and-maintenance",
           "label": "Delivery and maintenance"
         },
@@ -324,7 +324,7 @@
       ]
     },
     "governed-action": {
-      "change_units": 182,
+      "change_units": 185,
       "evidence_urls": [
         "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-rs-v0.41.2",
         "https://github.com/trustoverip/dtgwg-trust-tasks-spec/pull/53",
@@ -349,12 +349,12 @@
       ],
       "themes": [
         {
-          "count": 92,
+          "count": 94,
           "id": "delivery-and-maintenance",
           "label": "Delivery and maintenance"
         },
         {
-          "count": 73,
+          "count": 75,
           "id": "protocol-and-interoperability",
           "label": "Protocol and interoperability"
         },
@@ -369,7 +369,7 @@
           "label": "Transport and routing"
         },
         {
-          "count": 29,
+          "count": 30,
           "id": "governance-and-lifecycle",
           "label": "Governance and lifecycle"
         }
@@ -421,7 +421,7 @@
       ]
     },
     "implementation": {
-      "change_units": 420,
+      "change_units": 428,
       "evidence_urls": [
         "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-sdk-v0.91.0",
         "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-keys-v0.45.0",
@@ -437,7 +437,7 @@
         "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/2815"
       ],
       "label": "Implementation and interoperability",
-      "material_change_units": 79,
+      "material_change_units": 82,
       "pulse": "advancing-strongly",
       "purpose": "Exercise DTG specifications in running software and expose integration, deployment, and interoperability gaps.",
       "repositories": [
@@ -446,27 +446,27 @@
       ],
       "themes": [
         {
-          "count": 163,
+          "count": 170,
           "id": "delivery-and-maintenance",
           "label": "Delivery and maintenance"
         },
         {
-          "count": 94,
+          "count": 99,
           "id": "credentials-and-proof",
           "label": "Credentials and proof"
         },
         {
-          "count": 89,
+          "count": 94,
           "id": "protocol-and-interoperability",
           "label": "Protocol and interoperability"
         },
         {
-          "count": 61,
+          "count": 64,
           "id": "transport-and-routing",
           "label": "Transport and routing"
         },
         {
-          "count": 59,
+          "count": 63,
           "id": "authority-and-delegation",
           "label": "Authority and delegation"
         }
@@ -483,7 +483,7 @@
       "themes": []
     }
   },
-  "change_units": 784,
+  "change_units": 797,
   "convergences": [
     {
       "evidence_urls": [
@@ -502,7 +502,7 @@
       ],
       "from": "governed-action",
       "kind": "cross-capability-convergence",
-      "material_change_units": 123,
+      "material_change_units": 126,
       "rationale": "OpenVTC implementations exercise Trust Task execution, transport, approval, and receipt behaviour.",
       "relationship": "exercised-by",
       "repositories": [
@@ -540,7 +540,7 @@
       ],
       "from": "credentials-and-evidence",
       "kind": "cross-capability-convergence",
-      "material_change_units": 95,
+      "material_change_units": 98,
       "rationale": "OpenVTC implementations exercise credential formats, issuance, presentation, and proof behaviour.",
       "relationship": "exercised-by",
       "repositories": [
@@ -676,7 +676,7 @@
   ],
   "decision_queue": {
     "decision_findings": 28,
-    "open_findings": 58,
+    "open_findings": 59,
     "review_assertions": 0,
     "watch_assertions": 9
   },
@@ -687,32 +687,32 @@
   ],
   "dominant_themes": [
     {
-      "count": 292,
+      "count": 299,
       "id": "delivery-and-maintenance",
       "label": "Delivery and maintenance"
     },
     {
-      "count": 188,
+      "count": 195,
       "id": "protocol-and-interoperability",
       "label": "Protocol and interoperability"
     },
     {
-      "count": 182,
+      "count": 185,
       "id": "credentials-and-proof",
       "label": "Credentials and proof"
     },
     {
-      "count": 109,
+      "count": 116,
       "id": "governance-and-lifecycle",
       "label": "Governance and lifecycle"
     },
     {
-      "count": 103,
+      "count": 106,
       "id": "transport-and-routing",
       "label": "Transport and routing"
     }
   ],
-  "generated_at": "2026-11-29T07:37:40.336834Z",
+  "generated_at": "2026-11-29T20:39:44.705870Z",
   "implementation_alignment": [
     {
       "capability": "credentials-and-evidence",
@@ -730,7 +730,7 @@
         "https://github.com/trustoverip/dtgwg-cred-spec/pull/29",
         "https://github.com/trustoverip/dtgwg-cred-spec/pull/91"
       ],
-      "implementation_material_change_units": 60,
+      "implementation_material_change_units": 63,
       "implementation_repositories": [
         "OpenVTC/dtg-credentials",
         "OpenVTC/openvtc",
@@ -757,7 +757,7 @@
         "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1380",
         "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/4e2dd42fae13452fe30f0e077f359110bb2ad414"
       ],
-      "implementation_material_change_units": 78,
+      "implementation_material_change_units": 81,
       "implementation_repositories": [
         "OpenVTC/openvtc",
         "OpenVTC/verifiable-trust-infrastructure"
@@ -783,7 +783,7 @@
         "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/2793",
         "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/011d68211101e655b9f593c35e49592b0fc48511"
       ],
-      "implementation_material_change_units": 78,
+      "implementation_material_change_units": 81,
       "implementation_repositories": [
         "OpenVTC/openvtc",
         "OpenVTC/verifiable-trust-infrastructure"
@@ -794,16 +794,16 @@
       "state": "moving-together"
     }
   ],
-  "material_change_units": 168,
+  "material_change_units": 171,
   "model_version": 1,
   "observation": {
-    "collection_run_id": "46238751133",
-    "evidence_through": "2026-11-29T07:29:54Z",
+    "collection_run_id": "46307575740",
+    "evidence_through": "2026-11-29T17:58:33Z",
     "publication_state": "workflow-generated",
     "repository": "sankarshanmukhopadhyay/dtg-portfolio-monitor",
-    "source_revision": "4d3d93f623a77632885593a5f234f84ee2712399"
+    "source_revision": "4cc1b225b7bba1ba38a2fbe247a658ea2df4630e"
   },
-  "review_findings": 58,
+  "review_findings": 59,
   "schema_version": 2,
-  "unmapped_change_units": 139
+  "unmapped_change_units": 143
 }
