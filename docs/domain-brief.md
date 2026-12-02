@@ -5,82 +5,75 @@ permalink: /domain-brief/
 ---
 # DTG Domain Brief
 
-**Generated:** 2026-12-01T02:24:35.924372Z  
-**Evidence through:** 2026-12-01T02:19:09Z  
-**Source revision:** `d67e8ef8d7c87da1e4e62e02f9afd71bd1024fe3` · **Collection run:** `46560574655` · **Publication state:** `workflow-generated`  
-**Change units:** 866 · **Material:** 183  
+**Generated:** 2026-12-02T10:59:46.817914Z  
+**Evidence through:** 2026-12-02T09:36:31Z  
+**Source revision:** `946c6114eb87a0eccf4ba8d9b7d5e7a15c4a2bdd` · **Collection run:** `46866290157` · **Publication state:** `workflow-generated`  
+**Change units:** 796 · **Material:** 207  
 
 This is the situational-awareness view of the monitored DTG portfolio. It interprets observed GitHub evidence through the declared [DTG domain model]({{ '/domain-model/' | relative_url }}). It is not an official ToIP architectural statement.
 
 ## Review queue
 
-- **Decision findings:** 25
-- **Review-required assertions:** 0
-- **Watch assertions:** 9
+- **Decision findings:** 28
+- **Review-required assertions:** 2
+- **Watch assertions:** 3
 - **Open findings:** 57
 
 Review-required items are deterministic coordination or alignment signals. They are not automatic declarations of specification failure.
 
 ## Where DTG is moving
 
-The strongest observed movement is currently concentrated in **Implementation and interoperability, Governed action, and Credentials and evidence**.
+The strongest observed movement is currently concentrated in **Implementation and interoperability, Governed action, and Human trust and safety**.
 
-**Implementation and interoperability** — 88 material change units, led by delivery and maintenance, credentials and proof.
-**Governed action** — 55 material change units, led by delivery and maintenance, protocol and interoperability.
-**Credentials and evidence** — 16 material change units, led by credentials and proof, delivery and maintenance.
+**Implementation and interoperability** — 129 material change units, led by delivery and maintenance, protocol and interoperability.
+**Governed action** — 58 material change units, led by delivery and maintenance, protocol and interoperability.
+**Human trust and safety** — 5 material change units, led by protocol and interoperability, delivery and maintenance.
 
 ## Portfolio pulse
 
 | Capability | Pulse | Change units | Material |
 |---|---|---:|---:|
-| Human trust and safety | **Advancing** | 16 | 6 |
+| Human trust and safety | **Advancing** | 19 | 5 |
 | Relationships and naming | **Quiet this window** | 0 | 0 |
-| Credentials and evidence | **Advancing strongly** | 26 | 16 |
-| Governed action | **Advancing strongly** | 215 | 55 |
-| Implementation and interoperability | **Advancing strongly** | 465 | 88 |
-| Portfolio coordination | **Quiet this window** | 0 | 0 |
+| Credentials and evidence | **Active** | 2 | 0 |
+| Governed action | **Advancing strongly** | 180 | 58 |
+| Implementation and interoperability | **Advancing strongly** | 464 | 129 |
+| Portfolio coordination | **Active** | 5 | 0 |
 
 > **Quiet is not a failure state.** It means no activity was observed in the monitored GitHub streams during this window; the capability may be stable, on a different cadence, or active elsewhere.
 
 ## Cross-workstream convergence
 
 - **Governed action ↔ Implementation and interoperability.** Material activity is present on both sides of the declared `exercised-by` relationship around authority and delegation, credentials and proof.
-- **Credentials and evidence ↔ Implementation and interoperability.** Material activity is present on both sides of the declared `exercised-by` relationship around authority and delegation, credentials and proof.
-- **Credentials and evidence ↔ Governed action.** Material activity is present on both sides of the declared `supplies-evidence-to` relationship around authority and delegation, credentials and proof.
 - **Human trust and safety ↔ Governed action.** Material activity is present on both sides of the declared `pressure-tests` relationship around authority and delegation, credentials and proof.
-- **Human trust and safety ↔ Credentials and evidence.** Material activity is present on both sides of the declared `pressure-tests` relationship around authority and delegation, credentials and proof.
 
 ## Specification and implementation alignment
 
-- **Credentials and evidence: specification and implementation are moving together.** The monitor observed 12 material specification change unit(s) and 65 material implementation change unit(s).
-- **Governed action: specification and implementation are moving together.** The monitor observed 54 material specification change unit(s) and 85 material implementation change unit(s).
-- **Governed action: specification and implementation are moving together.** The monitor observed 1 material specification change unit(s) and 85 material implementation change unit(s).
+- **Credentials and evidence: implementation movement is ahead of normative specification activity in this window.**
+- **Governed action: specification and implementation are moving together.** The monitor observed 58 material specification change unit(s) and 126 material implementation change unit(s).
+- **Governed action: implementation movement is ahead of normative specification activity in this window.**
 
 ## Attention signals
 
-- Credentials and evidence has material activity while related capability Relationships and naming is quiet in this observation window. This is a coordination signal, not a finding of failure.
+_No related-capability asymmetry met the current deterministic signal threshold._
 
 ## Machine-addressable assertions
 
 | Assertion | Class | State | Statement |
 |---|---|---|---|
-| `DTG-A-F41E87BE2BDC46F3` | watch | moving-together | Credentials and evidence specification and implementation are moving together in this window. |
-| `DTG-A-C28B9C91CC390B81` | watch | moving-together | Governed action specification and implementation are moving together in this window. |
-| `DTG-A-CD7CFD48ACF7D27A` | watch | moving-together | Governed action specification and implementation are moving together in this window. |
-| `DTG-A-28D9D4FE5EDEA590` | watch | observed | Material movement is present on both sides of the declared supplies-evidence-to relationship. |
-| `DTG-A-FD4380252489F603` | watch | observed | Material movement is present on both sides of the declared exercised-by relationship. |
-| `DTG-A-1E56957442E7C7E8` | watch | observed | Material movement is present on both sides of the declared exercised-by relationship. |
-| `DTG-A-24263586335AA376` | watch | observed | Material movement is present on both sides of the declared pressure-tests relationship. |
-| `DTG-A-8CE560EDC1E79395` | watch | observed | Material movement is present on both sides of the declared pressure-tests relationship. |
-| `DTG-A-20A48414B95BD91B` | watch | observed | Credentials and evidence has material activity while related capability Relationships and naming is quiet in this observation window. |
+| `DTG-A-C70A56A20661AEB4` | review-required | implementation-ahead | Credentials and evidence implementation movement is ahead of normative specification activity in this window. |
+| `DTG-A-FE493552FD4F49BE` | watch | moving-together | Governed action specification and implementation are moving together in this window. |
+| `DTG-A-0526CEAB1D30013E` | review-required | implementation-ahead | Governed action implementation movement is ahead of normative specification activity in this window. |
+| `DTG-A-181D7230DE7A20AE` | watch | observed | Material movement is present on both sides of the declared exercised-by relationship. |
+| `DTG-A-301EA8E885A406DA` | watch | observed | Material movement is present on both sides of the declared pressure-tests relationship. |
 
 ## What to watch next
 
-1. Whether **Credentials and evidence** implementation experience feeds back into the associated specification work.
+1. Whether normative work catches up with implementation movement in **Credentials and evidence**.
 2. Whether **Governed action** implementation experience feeds back into the associated specification work.
-3. Whether activity resumes or remains intentionally stable in **Relationships and naming** while related work advances.
+3. Whether normative work catches up with implementation movement in **Governed action**.
 4. Whether the current convergence between **Governed action** and **Implementation and interoperability** creates new cross-repository dependencies or review needs.
-5. Whether the current convergence between **Credentials and evidence** and **Implementation and interoperability** creates new cross-repository dependencies or review needs.
+5. Whether the current convergence between **Human trust and safety** and **Governed action** creates new cross-repository dependencies or review needs.
 
 ## Evidence trail
 
