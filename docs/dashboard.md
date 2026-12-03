@@ -5,13 +5,13 @@ permalink: /dashboard/
 ---
 # Portfolio dashboard
 
-**Generated:** 2026-12-02T10:59:46.817914Z  
-**Evidence through:** 2026-12-02T09:36:31Z  
-**Source revision:** `946c6114eb87a0eccf4ba8d9b7d5e7a15c4a2bdd` · **Collection run:** `46866290157`  
+**Generated:** 2026-12-03T15:09:27.427162Z  
+**Evidence through:** 2026-12-03T14:14:56Z  
+**Source revision:** `bd289f8d47041dd3677848fda1d386a5f8a44517` · **Collection run:** `47134512204`  
 
 ## Review now
 
-**28 decision finding(s)** · **2 review-required assertion(s)**
+**27 decision finding(s)** · **2 review-required assertion(s)**
 
 ### Decision findings
 
@@ -34,16 +34,16 @@ permalink: /dashboard/
 
 | Assertion | State | Statement | Evidence |
 |---|---|---|---|
-| `DTG-A-C70A56A20661AEB4` | implementation-ahead | Credentials and evidence implementation movement is ahead of normative specification activity in this window. | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/2827) |
-| `DTG-A-0526CEAB1D30013E` | implementation-ahead | Governed action implementation movement is ahead of normative specification activity in this window. | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/2827) |
+| `DTG-A-0AAAFBAE1D574BBA` | implementation-ahead | Credentials and evidence implementation movement is ahead of normative specification activity in this window. | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/2823) |
+| `DTG-A-15CFEBF6C9B0EFF2` | implementation-ahead | Governed action implementation movement is ahead of normative specification activity in this window. | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/2823) |
 
 ## Watch
 
-**3 deterministic watch assertion(s)** · **29 other finding(s)**
+**3 deterministic watch assertion(s)** · **30 other finding(s)**
 
-- `DTG-A-FE493552FD4F49BE` — Governed action specification and implementation are moving together in this window.
-- `DTG-A-181D7230DE7A20AE` — Material movement is present on both sides of the declared exercised-by relationship.
-- `DTG-A-301EA8E885A406DA` — Material movement is present on both sides of the declared pressure-tests relationship.
+- `DTG-A-5AC8CC3D7445227B` — Governed action specification and implementation are moving together in this window.
+- `DTG-A-C993E989BEBC8B75` — Material movement is present on both sides of the declared exercised-by relationship.
+- `DTG-A-896396C37BBB91A5` — Material movement is present on both sides of the declared pressure-tests relationship.
 
 ## Recently disposed
 
@@ -51,7 +51,7 @@ _No explicit finding dispositions are represented in the current snapshot._
 
 ## Portfolio movement
 
-**Change units:** 796 · **Material:** 207 · **Breaking:** 39 · **Tagged releases:** 377 · **Cross-repository:** 152  
+**Change units:** 878 · **Material:** 250 · **Breaking:** 46 · **Tagged releases:** 458 · **Cross-repository:** 150  
 **Duplicate representations consolidated:** 359
 
 [Read the DTG Domain Brief]({{ '/domain-brief/' | relative_url }}){: .btn .btn-primary }
@@ -62,18 +62,18 @@ _No explicit finding dispositions are represented in the current snapshot._
 |---|---|---:|---:|
 | Human trust and safety | **Advancing** | 19 | 5 |
 | Relationships and naming | **Quiet this window** | 0 | 0 |
-| Credentials and evidence | **Active** | 2 | 0 |
-| Governed action | **Advancing strongly** | 180 | 58 |
-| Implementation and interoperability | **Advancing strongly** | 464 | 129 |
+| Credentials and evidence | **Active** | 3 | 0 |
+| Governed action | **Advancing strongly** | 190 | 73 |
+| Implementation and interoperability | **Advancing strongly** | 541 | 157 |
 | Portfolio coordination | **Active** | 5 | 0 |
 
 ### Leading themes
 
-- **Delivery and maintenance:** 476
-- **Protocol and interoperability:** 284
-- **Credentials and proof:** 229
-- **Governance and lifecycle:** 192
-- **Transport and routing:** 174
+- **Delivery and maintenance:** 509
+- **Protocol and interoperability:** 316
+- **Credentials and proof:** 262
+- **Governance and lifecycle:** 203
+- **Transport and routing:** 197
 
 ### Portfolio intelligence
 
