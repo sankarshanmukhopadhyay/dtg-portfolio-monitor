@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T07:56:30.466807Z",
+  "generated_at": "2026-12-05T20:37:05.075690Z",
   "policy": "config/repository-discovery.yaml",
   "admitted": [
     {
@@ -67,6 +67,36 @@
       "repo": "OpenVTC/openvtc",
       "organisation": "openvtc",
       "workstream": "openvtc",
+      "role": "discovered-openvtc-repository",
+      "lifecycle": "active",
+      "reporting_weight": "high",
+      "default_branch": "main",
+      "monitor": {
+        "commits": true,
+        "pull_requests": true,
+        "issues": true,
+        "releases": true,
+        "discussions": false
+      },
+      "material_paths": [
+        "README.md",
+        "docs/**",
+        "spec/**",
+        "specs/**",
+        "schemas/**",
+        "**/*spec*.md",
+        ".github/workflows/**"
+      ],
+      "notes": "Dynamically admitted by config/repository-discovery.yaml.",
+      "discovery": {
+        "source_owner": "OpenVTC",
+        "admission": "automatic"
+      }
+    },
+    {
+      "repo": "OpenVTC/openvti-keyring",
+      "organisation": "openvtc",
+      "workstream": "openvti-keyring",
       "role": "discovered-openvtc-repository",
       "lifecycle": "active",
       "reporting_weight": "high",
@@ -1075,6 +1105,15 @@
     },
     {
       "repository": "OpenVTC/openvtc",
+      "owner": "OpenVTC",
+      "admitted": true,
+      "reason": "policy-match",
+      "fork": false,
+      "archived": false,
+      "private": false
+    },
+    {
+      "repository": "OpenVTC/openvti-keyring",
       "owner": "OpenVTC",
       "admitted": true,
       "reason": "policy-match",

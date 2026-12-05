@@ -5,10 +5,10 @@ permalink: /domain-brief/
 ---
 # DTG Domain Brief
 
-**Generated:** 2026-12-05T07:57:46.636154Z  
-**Evidence through:** 2026-12-05T07:11:24Z  
-**Source revision:** `e30f86177a6388462e13e1ef13595c4b5b893b1c` · **Collection run:** `47496523564` · **Publication state:** `workflow-generated`  
-**Change units:** 807 · **Material:** 253  
+**Generated:** 2026-12-05T20:38:42.899558Z  
+**Evidence through:** 2026-12-05T20:35:52Z  
+**Source revision:** `78bee78ccbd9e01eb85038d8f866145026f0a083` · **Collection run:** `47566410679` · **Publication state:** `workflow-generated`  
+**Change units:** 738 · **Material:** 238  
 
 This is the situational-awareness view of the monitored DTG portfolio. It interprets observed GitHub evidence through the declared [DTG domain model]({{ '/domain-model/' | relative_url }}). It is not an official ToIP architectural statement.
 
@@ -17,7 +17,7 @@ This is the situational-awareness view of the monitored DTG portfolio. It interp
 - **Decision findings:** 22
 - **Review-required assertions:** 2
 - **Watch assertions:** 3
-- **Open findings:** 50
+- **Open findings:** 49
 
 Review-required items are deterministic coordination or alignment signals. They are not automatic declarations of specification failure.
 
@@ -25,8 +25,8 @@ Review-required items are deterministic coordination or alignment signals. They 
 
 The strongest observed movement is currently concentrated in **Implementation and interoperability, Governed action, and Human trust and safety**.
 
-**Implementation and interoperability** — 154 material change units, led by delivery and maintenance, protocol and interoperability.
-**Governed action** — 71 material change units, led by delivery and maintenance, protocol and interoperability.
+**Implementation and interoperability** — 141 material change units, led by delivery and maintenance, credentials and proof.
+**Governed action** — 72 material change units, led by delivery and maintenance, protocol and interoperability.
 **Human trust and safety** — 1 material change unit, led by delivery and maintenance, protocol and interoperability.
 
 ## Portfolio pulse
@@ -36,8 +36,8 @@ The strongest observed movement is currently concentrated in **Implementation an
 | Human trust and safety | **Active** | 8 | 1 |
 | Relationships and naming | **Quiet this window** | 0 | 0 |
 | Credentials and evidence | **Active** | 2 | 0 |
-| Governed action | **Advancing strongly** | 177 | 71 |
-| Implementation and interoperability | **Advancing strongly** | 476 | 154 |
+| Governed action | **Advancing strongly** | 169 | 72 |
+| Implementation and interoperability | **Advancing strongly** | 435 | 141 |
 | Portfolio coordination | **Active** | 7 | 0 |
 
 > **Quiet is not a failure state.** It means no activity was observed in the monitored GitHub streams during this window; the capability may be stable, on a different cadence, or active elsewhere.
@@ -50,7 +50,7 @@ The strongest observed movement is currently concentrated in **Implementation an
 ## Specification and implementation alignment
 
 - **Credentials and evidence: implementation movement is ahead of normative specification activity in this window.**
-- **Governed action: specification and implementation are moving together.** The monitor observed 70 material specification change unit(s) and 149 material implementation change unit(s).
+- **Governed action: specification and implementation are moving together.** The monitor observed 71 material specification change unit(s) and 136 material implementation change unit(s).
 - **Governed action: implementation movement is ahead of normative specification activity in this window.**
 
 ## Attention signals
@@ -61,11 +61,11 @@ _No related-capability asymmetry met the current deterministic signal threshold.
 
 | Assertion | Class | State | Statement |
 |---|---|---|---|
-| `DTG-A-101E1C7434FC2505` | review-required | implementation-ahead | Credentials and evidence implementation movement is ahead of normative specification activity in this window. |
-| `DTG-A-9E85B39D83525763` | watch | moving-together | Governed action specification and implementation are moving together in this window. |
-| `DTG-A-2FA2C52673298428` | review-required | implementation-ahead | Governed action implementation movement is ahead of normative specification activity in this window. |
-| `DTG-A-8D1B49F0D31EF2C8` | watch | observed | Material movement is present on both sides of the declared exercised-by relationship. |
-| `DTG-A-2940DB4BA58642C0` | watch | observed | Material movement is present on both sides of the declared pressure-tests relationship. |
+| `DTG-A-38E7E1F545C3299D` | review-required | implementation-ahead | Credentials and evidence implementation movement is ahead of normative specification activity in this window. |
+| `DTG-A-857739778910AF32` | watch | moving-together | Governed action specification and implementation are moving together in this window. |
+| `DTG-A-635CC650C58D9536` | review-required | implementation-ahead | Governed action implementation movement is ahead of normative specification activity in this window. |
+| `DTG-A-E31986BFA468BA56` | watch | observed | Material movement is present on both sides of the declared exercised-by relationship. |
+| `DTG-A-C9BFEA03BF23BA36` | watch | observed | Material movement is present on both sides of the declared pressure-tests relationship. |
 
 ## What to watch next
 
