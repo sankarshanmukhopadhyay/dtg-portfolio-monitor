@@ -5,9 +5,9 @@ permalink: /dashboard/
 ---
 # Portfolio dashboard
 
-**Generated:** 2026-12-05T07:57:46.636154Z  
-**Evidence through:** 2026-12-05T07:11:24Z  
-**Source revision:** `e30f86177a6388462e13e1ef13595c4b5b893b1c` · **Collection run:** `47496523564`  
+**Generated:** 2026-12-05T20:38:42.899558Z  
+**Evidence through:** 2026-12-05T20:35:52Z  
+**Source revision:** `78bee78ccbd9e01eb85038d8f866145026f0a083` · **Collection run:** `47566410679`  
 
 ## Review now
 
@@ -34,16 +34,16 @@ permalink: /dashboard/
 
 | Assertion | State | Statement | Evidence |
 |---|---|---|---|
-| `DTG-A-101E1C7434FC2505` | implementation-ahead | Credentials and evidence implementation movement is ahead of normative specification activity in this window. | [source](https://github.com/OpenVTC/openvtc/pull/644) |
-| `DTG-A-2FA2C52673298428` | implementation-ahead | Governed action implementation movement is ahead of normative specification activity in this window. | [source](https://github.com/OpenVTC/openvtc/pull/644) |
+| `DTG-A-38E7E1F545C3299D` | implementation-ahead | Credentials and evidence implementation movement is ahead of normative specification activity in this window. | [source](https://github.com/OpenVTC/openvtc/pull/644) |
+| `DTG-A-635CC650C58D9536` | implementation-ahead | Governed action implementation movement is ahead of normative specification activity in this window. | [source](https://github.com/OpenVTC/openvtc/pull/644) |
 
 ## Watch
 
-**3 deterministic watch assertion(s)** · **28 other finding(s)**
+**3 deterministic watch assertion(s)** · **27 other finding(s)**
 
-- `DTG-A-9E85B39D83525763` — Governed action specification and implementation are moving together in this window.
-- `DTG-A-8D1B49F0D31EF2C8` — Material movement is present on both sides of the declared exercised-by relationship.
-- `DTG-A-2940DB4BA58642C0` — Material movement is present on both sides of the declared pressure-tests relationship.
+- `DTG-A-857739778910AF32` — Governed action specification and implementation are moving together in this window.
+- `DTG-A-E31986BFA468BA56` — Material movement is present on both sides of the declared exercised-by relationship.
+- `DTG-A-C9BFEA03BF23BA36` — Material movement is present on both sides of the declared pressure-tests relationship.
 
 ## Recently disposed
 
@@ -51,8 +51,8 @@ _No explicit finding dispositions are represented in the current snapshot._
 
 ## Portfolio movement
 
-**Change units:** 807 · **Material:** 253 · **Breaking:** 53 · **Tagged releases:** 371 · **Cross-repository:** 126  
-**Duplicate representations consolidated:** 342
+**Change units:** 738 · **Material:** 238 · **Breaking:** 53 · **Tagged releases:** 327 · **Cross-repository:** 113  
+**Duplicate representations consolidated:** 315
 
 [Read the DTG Domain Brief]({{ '/domain-brief/' | relative_url }}){: .btn .btn-primary }
 
@@ -63,17 +63,17 @@ _No explicit finding dispositions are represented in the current snapshot._
 | Human trust and safety | **Active** | 8 | 1 |
 | Relationships and naming | **Quiet this window** | 0 | 0 |
 | Credentials and evidence | **Active** | 2 | 0 |
-| Governed action | **Advancing strongly** | 177 | 71 |
-| Implementation and interoperability | **Advancing strongly** | 476 | 154 |
+| Governed action | **Advancing strongly** | 169 | 72 |
+| Implementation and interoperability | **Advancing strongly** | 435 | 141 |
 | Portfolio coordination | **Active** | 7 | 0 |
 
 ### Leading themes
 
-- **Delivery and maintenance:** 508
-- **Protocol and interoperability:** 296
-- **Credentials and proof:** 246
-- **Transport and routing:** 198
-- **Governance and lifecycle:** 186
+- **Delivery and maintenance:** 472
+- **Protocol and interoperability:** 274
+- **Credentials and proof:** 228
+- **Transport and routing:** 189
+- **Authority and delegation:** 174
 
 ### Portfolio intelligence
 

@@ -387,15 +387,13 @@
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/2983",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/2954",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/2861",
-      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/2855",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/9fe05a902c4a67a020bb0623a4ed96b6c7e6de6b",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/2c5ecbc1757857942c1a1492cfb75634dff3b31f",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/c573e0109c19ec6391ce4fc40c14422a415e07d5",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/19fddc528d45a11e8faf004731f71d692fb3e2e6",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/38a216a5b2afebb7065addbeb8fe67656f8b2ece",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/63578ecf380ac3aaf8b416e4508fe040c980dcad",
-      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/ac7c54c74a7a94b9bcd742472ddf36fdd5148a8c",
-      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/8e483b261789d51b0aa565d7a346c361de48ad73"
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/ac7c54c74a7a94b9bcd742472ddf36fdd5148a8c"
     ],
     "related_repositories": [
       "OpenVTC/openvti-pcs-mono-repo",
@@ -543,8 +541,7 @@
     "title": "feat(vtc/booking): booking pages — book a meeting with me (phase 7)",
     "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
     "evidence_urls": [
-      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1419",
-      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/ea790809fd9460c8747fc0f38db498c4cc49462c"
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1419"
     ],
     "related_repositories": [
       "trustoverip/dtgwg-vti-spec"
@@ -565,8 +562,8 @@
     "urgency": "routine",
     "assurance_impact": "none",
     "repository": "OpenVTC/probablistic-sampling-for-connection-vcs",
-    "title": "No repository push for 114 days",
-    "summary": "The latest recorded push is 114 days old. Review whether the repository is dormant, transitional, or intentionally stable.",
+    "title": "No repository push for 115 days",
+    "summary": "The latest recorded push is 115 days old. Review whether the repository is dormant, transitional, or intentionally stable.",
     "evidence_urls": [
       "https://github.com/OpenVTC/probablistic-sampling-for-connection-vcs"
     ],
@@ -640,31 +637,6 @@
     "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
     "evidence_urls": [
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vtc-audit-v0.11.0"
-    ],
-    "related_repositories": [
-      "trustoverip/dtgwg-trust-tasks-tf"
-    ],
-    "state": "open",
-    "review_status": "unreviewed",
-    "authority": null,
-    "disposition": null,
-    "related_findings": [],
-    "successor_finding": null
-  },
-  {
-    "finding_id": "9357cbd957473cc85dbb",
-    "fingerprint": "9357cbd957473cc85dbbfe2e",
-    "kind": "material_cross_reference",
-    "severity": "high",
-    "materiality": "high",
-    "urgency": "routine",
-    "assurance_impact": "none",
-    "repository": "OpenVTC/verifiable-trust-infrastructure",
-    "title": "feat(vta): embedded-VTA setup (progress via SetupUi, REST local-only) and vta/hosting-account/get",
-    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
-    "evidence_urls": [
-      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/2854",
-      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/a5bbdd6d9d1d2000ba2bc556e746b50b7d3b648e"
     ],
     "related_repositories": [
       "trustoverip/dtgwg-trust-tasks-tf"
@@ -841,31 +813,6 @@
     "successor_finding": null
   },
   {
-    "finding_id": "2ecfa98ff09e2d599f55",
-    "fingerprint": "2ecfa98ff09e2d599f5507aa",
-    "kind": "material_cross_reference",
-    "severity": "high",
-    "materiality": "high",
-    "urgency": "routine",
-    "assurance_impact": "none",
-    "repository": "trustoverip/dtgwg-trust-tasks-tf",
-    "title": "trust-tasks-rs-v0.44.0",
-    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
-    "evidence_urls": [
-      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-rs-v0.44.0"
-    ],
-    "related_repositories": [
-      "OpenVTC/verifiable-trust-infrastructure",
-      "trustoverip/dtgwg-vti-spec"
-    ],
-    "state": "open",
-    "review_status": "unreviewed",
-    "authority": null,
-    "disposition": null,
-    "related_findings": [],
-    "successor_finding": null
-  },
-  {
     "finding_id": "346f3e4860917294ff74",
     "fingerprint": "346f3e4860917294ff74b31d",
     "kind": "material_cross_reference",
@@ -949,8 +896,7 @@
     "title": "feat(vta/events): events hosted by a person (phase 8)",
     "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
     "evidence_urls": [
-      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1424",
-      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/01b8d9d5476614e0149aab2affc6d43390305f8f"
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1424"
     ],
     "related_repositories": [
       "trustoverip/dtgwg-vti-spec"
@@ -1177,6 +1123,28 @@
     "related_repositories": [],
     "state": "open",
     "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "f6d97162227b210fca8e",
+    "fingerprint": "f6d97162227b210fca8e579e",
+    "kind": "empty_repository",
+    "severity": "informational",
+    "materiality": "informational",
+    "urgency": "informational",
+    "assurance_impact": "none",
+    "repository": "OpenVTC/openvti-keyring",
+    "title": "Repository has no commits",
+    "summary": "GitHub reports that the repository is empty. This is a valid lifecycle condition, not a collection failure.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/openvti-keyring"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "observed",
     "authority": null,
     "disposition": null,
     "related_findings": [],
