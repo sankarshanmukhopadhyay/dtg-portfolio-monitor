@@ -5,13 +5,13 @@ permalink: /dashboard/
 ---
 # Portfolio dashboard
 
-**Generated:** 2026-12-06T07:44:05.045624Z  
-**Evidence through:** 2026-12-06T07:28:39Z  
-**Source revision:** `b7ba0a6f995cfc1dda07806344218feb5aa40580` · **Collection run:** `47624182374`  
+**Generated:** 2026-12-06T20:39:46.809921Z  
+**Evidence through:** 2026-12-06T20:38:12Z  
+**Source revision:** `8015996569421ab87d8907177919d50f06099864` · **Collection run:** `47698810035`  
 
 ## Review now
 
-**22 decision finding(s)** · **1 review-required assertion(s)**
+**24 decision finding(s)** · **1 review-required assertion(s)**
 
 ### Decision findings
 
@@ -34,15 +34,18 @@ permalink: /dashboard/
 
 | Assertion | State | Statement | Evidence |
 |---|---|---|---|
-| `DTG-A-407F9DD1A5691A7A` | implementation-ahead | Credentials and evidence implementation movement is ahead of normative specification activity in this window. | [source](https://github.com/OpenVTC/openvtc/pull/644) |
+| `DTG-A-F0F7257A1CD9C8C4` | implementation-ahead | Credentials and evidence implementation movement is ahead of normative specification activity in this window. | [source](https://github.com/OpenVTC/dtg-credentials/pull/54) |
 
 ## Watch
 
-**3 deterministic watch assertion(s)** · **30 other finding(s)**
+**6 deterministic watch assertion(s)** · **29 other finding(s)**
 
 - `DTG-A-857739778910AF32` — Governed action specification and implementation are moving together in this window.
-- `DTG-A-14F98F6E95D8750E` — Governed action specification and implementation are moving together in this window.
+- `DTG-A-C5ABAE476F325FF5` — Governed action specification and implementation are moving together in this window.
+- `DTG-A-1511BA28F6F014DC` — Material movement is present on both sides of the declared supplies-evidence-to relationship.
+- `DTG-A-101553B2562E05AB` — Material movement is present on both sides of the declared exercised-by relationship.
 - `DTG-A-E31986BFA468BA56` — Material movement is present on both sides of the declared exercised-by relationship.
+- `DTG-A-B433D5E7E14D4C87` — Credentials and evidence has material activity while related capability Relationships and naming is quiet in this observation window.
 
 ## Recently disposed
 
@@ -50,8 +53,8 @@ _No explicit finding dispositions are represented in the current snapshot._
 
 ## Portfolio movement
 
-**Change units:** 982 · **Material:** 291 · **Breaking:** 60 · **Tagged releases:** 358 · **Cross-repository:** 105  
-**Duplicate representations consolidated:** 346
+**Change units:** 1049 · **Material:** 320 · **Breaking:** 66 · **Tagged releases:** 406 · **Cross-repository:** 106  
+**Duplicate representations consolidated:** 357
 
 [Read the DTG Domain Brief]({{ '/domain-brief/' | relative_url }}){: .btn .btn-primary }
 
@@ -61,22 +64,22 @@ _No explicit finding dispositions are represented in the current snapshot._
 |---|---|---:|---:|
 | Human trust and safety | **Active** | 6 | 0 |
 | Relationships and naming | **Quiet this window** | 0 | 0 |
-| Credentials and evidence | **Active** | 3 | 0 |
-| Governed action | **Advancing strongly** | 164 | 74 |
-| Implementation and interoperability | **Advancing strongly** | 510 | 181 |
+| Credentials and evidence | **Active** | 4 | 1 |
+| Governed action | **Advancing strongly** | 173 | 81 |
+| Implementation and interoperability | **Advancing strongly** | 560 | 202 |
 | Portfolio coordination | **Active** | 7 | 0 |
 
 ### Leading themes
 
-- **Delivery and maintenance:** 618
-- **Protocol and interoperability:** 336
-- **Credentials and proof:** 262
-- **Transport and routing:** 230
-- **Authority and delegation:** 222
+- **Delivery and maintenance:** 656
+- **Protocol and interoperability:** 355
+- **Credentials and proof:** 279
+- **Transport and routing:** 245
+- **Authority and delegation:** 237
 
 ### Portfolio intelligence
 
-- **Cross-capability convergence signals:** 1
+- **Cross-capability convergence signals:** 3
 - **Specification/implementation signals:** 3
-- **Attention signals:** 0
-- **Machine-addressable assertions:** 4
+- **Attention signals:** 1
+- **Machine-addressable assertions:** 7
