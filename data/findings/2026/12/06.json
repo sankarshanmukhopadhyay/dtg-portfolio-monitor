@@ -354,6 +354,7 @@
     "title": "chore: release",
     "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
     "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3091",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3056",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3026",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3011",
@@ -363,6 +364,8 @@
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/2983",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/2954",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/2861",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/41267f0a7769ae5e843dd4dd73033a5a2bed0308",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/232ec67fd25f3c98c3241bb7f689a96a28306a52",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/6d37d169375c2bb0b271147a499ea0b6d029dc34",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/9fe05a902c4a67a020bb0623a4ed96b6c7e6de6b",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/2c5ecbc1757857942c1a1492cfb75634dff3b31f",
@@ -374,8 +377,57 @@
     ],
     "related_repositories": [
       "OpenVTC/openvti-pcs-mono-repo",
+      "OpenVTC/vta-agent-memory",
       "trustoverip/dtgwg-trust-tasks-tf",
       "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "e71a26dd73fd037076ac",
+    "fingerprint": "e71a26dd73fd037076ace0e0",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vta-service-v0.98.0",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-service-v0.98.0"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "f5f1be3e46ed093f616b",
+    "fingerprint": "f5f1be3e46ed093f616b54a0",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vta-sdk-v0.105.0",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-sdk-v0.105.0"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf"
     ],
     "state": "open",
     "review_status": "unreviewed",
@@ -564,8 +616,8 @@
     "urgency": "routine",
     "assurance_impact": "none",
     "repository": "OpenVTC/probablistic-sampling-for-connection-vcs",
-    "title": "No repository push for 115 days",
-    "summary": "The latest recorded push is 115 days old. Review whether the repository is dormant, transitional, or intentionally stable.",
+    "title": "No repository push for 116 days",
+    "summary": "The latest recorded push is 116 days old. Review whether the repository is dormant, transitional, or intentionally stable.",
     "evidence_urls": [
       "https://github.com/OpenVTC/probablistic-sampling-for-connection-vcs"
     ],
@@ -590,31 +642,6 @@
     "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
     "evidence_urls": [
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vtc-audit-v0.9.0"
-    ],
-    "related_repositories": [
-      "trustoverip/dtgwg-trust-tasks-tf"
-    ],
-    "state": "open",
-    "review_status": "unreviewed",
-    "authority": null,
-    "disposition": null,
-    "related_findings": [],
-    "successor_finding": null
-  },
-  {
-    "finding_id": "2cefa4b8770430760d31",
-    "fingerprint": "2cefa4b8770430760d315994",
-    "kind": "material_cross_reference",
-    "severity": "high",
-    "materiality": "high",
-    "urgency": "routine",
-    "assurance_impact": "none",
-    "repository": "OpenVTC/verifiable-trust-infrastructure",
-    "title": "fix: booking, badges, networks and webvh servers answer notFound as declared",
-    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
-    "evidence_urls": [
-      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/2889",
-      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/e78abf8606397a1ba430305c3cb40e8cfb2974ef"
     ],
     "related_repositories": [
       "trustoverip/dtgwg-trust-tasks-tf"
@@ -1194,8 +1221,8 @@
     "urgency": "routine",
     "assurance_impact": "none",
     "repository": "trustoverip/dtgwg-ux-tf",
-    "title": "No repository push for 135 days",
-    "summary": "The latest recorded push is 135 days old. Review whether the repository is dormant, transitional, or intentionally stable.",
+    "title": "No repository push for 136 days",
+    "summary": "The latest recorded push is 136 days old. Review whether the repository is dormant, transitional, or intentionally stable.",
     "evidence_urls": [
       "https://github.com/trustoverip/dtgwg-ux-tf"
     ],
