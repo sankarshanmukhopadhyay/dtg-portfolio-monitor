@@ -5,28 +5,28 @@ permalink: /dashboard/
 ---
 # Portfolio dashboard
 
-**Generated:** 2026-12-08T02:13:20.052914Z  
-**Evidence through:** 2026-12-08T02:08:16Z  
-**Source revision:** `706e48de9fe0ecf2cadc2bf7b5e2000d2b59ceef` · **Collection run:** `47968758221`  
+**Generated:** 2026-12-08T23:38:28.561377Z  
+**Evidence through:** 2026-12-08T22:39:47Z  
+**Source revision:** `3a262edc640c807de7eba87eaee8e4c503b861ab` · **Collection run:** `48188252891`  
 
 ## Review now
 
-**26 decision finding(s)** · **1 review-required assertion(s)**
+**24 decision finding(s)** · **1 review-required assertion(s)**
 
 ### Decision findings
 
 | Urgency | Repository | Finding | Impact | Evidence |
 |---|---|---|---|---|
-| **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `16fdc3f2dfec5d53bedf153c` vti-specs-vtc-v0.12.0 | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vti-specs-vtc-v0.12.0) |
 | **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `1830f4a851e2b537d29415f1` vta-sdk-v0.100.0 | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-sdk-v0.100.0) |
-| **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `18839126967e695513212d75` vta-sdk-v0.98.0 | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-sdk-v0.98.0) |
-| **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `2b661c22c5ecf0896629b38b` vti-specs-vta-v0.15.0 | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vti-specs-vta-v0.15.0) |
+| **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `289a6535904c48b722027474` security(keys)!: free-standing key names are unique per owner (VTI-B084) | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3173) |
 | **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `314aac0ab316fe0be0383ed7` vti-specs-vta-v0.17.0 | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vti-specs-vta-v0.17.0) |
 | **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `4102168fe35531a71b0afe97` security(vta-service)!: a vtaPin verifier that cannot make a proof | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3018) |
+| **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `53fbb9cba28a7d63536ff15f` vta-service-v0.100.0 | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-service-v0.100.0) |
 | **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `59d77e8a0d8c49ae99433fa6` pnm-cli-v0.72.0 | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/pnm-cli-v0.72.0) |
-| **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `80952e8c989ccc5cdd98ccab` vta-service-v0.90.0 | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-service-v0.90.0) |
+| **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `84c4be7dc6dabcc249e09fff` feat(vta): serve rooms/keys/present/0.3 - an earlier leaf end and an audited grantId | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3176) |
 | **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `877d1f4a714007d0f9dabb01` feat(vta)!: ask for passkey attestation when enrolling a verification method (enroll-challenge 0.2) | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3106) |
 | **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `983c723d477eecbf829d179c` feat(vta)!: one calendar connector for several contexts, a calendar per context, and why a way in is not offered (VTI-CAL-127 – 132) | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/2981) |
+| **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `9e234d9fb59111c9df60aab2` vta-sdk-v0.107.0 | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-sdk-v0.107.0) |
 | **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `bf181d7b8de9aa60f36d2b14` vta-cli-common-v0.73.0 | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-cli-common-v0.73.0) |
 | **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `c46080eb17fddd97a5353bc5` feat!: hidden vetting, voting and events on PCS 0.2 (pcreds) | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3007) |
 
@@ -34,17 +34,17 @@ permalink: /dashboard/
 
 | Assertion | State | Statement | Evidence |
 |---|---|---|---|
-| `DTG-A-2C6B242ADA422B73` | implementation-ahead | Credentials and evidence implementation movement is ahead of normative specification activity in this window. | [source](https://github.com/OpenVTC/dtg-credentials/pull/56) |
+| `DTG-A-014102F4AC7B5AE4` | implementation-ahead | Credentials and evidence implementation movement is ahead of normative specification activity in this window. | [source](https://github.com/OpenVTC/dtg-credentials/pull/56) |
 
 ## Watch
 
-**6 deterministic watch assertion(s)** · **29 other finding(s)**
+**6 deterministic watch assertion(s)** · **20 other finding(s)**
 
-- `DTG-A-8839D5A7DDD443A1` — Governed action specification and implementation are moving together in this window.
-- `DTG-A-206098347A0EC0F0` — Governed action specification and implementation are moving together in this window.
-- `DTG-A-4857C2CD5C6A9BD4` — Material movement is present on both sides of the declared supplies-evidence-to relationship.
-- `DTG-A-D74AC6A056814C1E` — Material movement is present on both sides of the declared exercised-by relationship.
-- `DTG-A-E554F1E14F919EF3` — Material movement is present on both sides of the declared exercised-by relationship.
+- `DTG-A-B904922D638162DB` — Governed action specification and implementation are moving together in this window.
+- `DTG-A-44546735EF005015` — Governed action specification and implementation are moving together in this window.
+- `DTG-A-8DA720A7E70025FD` — Material movement is present on both sides of the declared supplies-evidence-to relationship.
+- `DTG-A-8AF52C14780A3283` — Material movement is present on both sides of the declared exercised-by relationship.
+- `DTG-A-1DBFA56EEEE220F1` — Material movement is present on both sides of the declared exercised-by relationship.
 - `DTG-A-D623035436286666` — Credentials and evidence has material activity while related capability Relationships and naming is quiet in this observation window.
 
 ## Recently disposed
@@ -53,8 +53,8 @@ _No explicit finding dispositions are represented in the current snapshot._
 
 ## Portfolio movement
 
-**Change units:** 1068 · **Material:** 343 · **Breaking:** 73 · **Tagged releases:** 385 · **Cross-repository:** 86  
-**Duplicate representations consolidated:** 340
+**Change units:** 965 · **Material:** 308 · **Breaking:** 58 · **Tagged releases:** 367 · **Cross-repository:** 62  
+**Duplicate representations consolidated:** 317
 
 [Read the DTG Domain Brief]({{ '/domain-brief/' | relative_url }}){: .btn .btn-primary }
 
@@ -64,18 +64,18 @@ _No explicit finding dispositions are represented in the current snapshot._
 |---|---|---:|---:|
 | Human trust and safety | **Active** | 5 | 0 |
 | Relationships and naming | **Quiet this window** | 0 | 0 |
-| Credentials and evidence | **Active** | 9 | 2 |
-| Governed action | **Advancing strongly** | 163 | 81 |
-| Implementation and interoperability | **Advancing strongly** | 583 | 222 |
-| Portfolio coordination | **Active** | 8 | 0 |
+| Credentials and evidence | **Active** | 8 | 2 |
+| Governed action | **Advancing strongly** | 79 | 50 |
+| Implementation and interoperability | **Advancing strongly** | 578 | 218 |
+| Portfolio coordination | **Active** | 3 | 0 |
 
 ### Leading themes
 
-- **Delivery and maintenance:** 688
-- **Protocol and interoperability:** 359
-- **Credentials and proof:** 287
-- **Authority and delegation:** 269
-- **Transport and routing:** 237
+- **Delivery and maintenance:** 607
+- **Protocol and interoperability:** 288
+- **Credentials and proof:** 251
+- **Authority and delegation:** 245
+- **Security and privacy:** 217
 
 ### Portfolio intelligence
 
