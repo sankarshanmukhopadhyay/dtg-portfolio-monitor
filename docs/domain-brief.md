@@ -5,19 +5,19 @@ permalink: /domain-brief/
 ---
 # DTG Domain Brief
 
-**Generated:** 2026-12-08T02:13:20.052914Z  
-**Evidence through:** 2026-12-08T02:08:16Z  
-**Source revision:** `706e48de9fe0ecf2cadc2bf7b5e2000d2b59ceef` · **Collection run:** `47968758221` · **Publication state:** `workflow-generated`  
-**Change units:** 1068 · **Material:** 343  
+**Generated:** 2026-12-08T23:38:28.561377Z  
+**Evidence through:** 2026-12-08T22:39:47Z  
+**Source revision:** `3a262edc640c807de7eba87eaee8e4c503b861ab` · **Collection run:** `48188252891` · **Publication state:** `workflow-generated`  
+**Change units:** 965 · **Material:** 308  
 
 This is the situational-awareness view of the monitored DTG portfolio. It interprets observed GitHub evidence through the declared [DTG domain model]({{ '/domain-model/' | relative_url }}). It is not an official ToIP architectural statement.
 
 ## Review queue
 
-- **Decision findings:** 26
+- **Decision findings:** 24
 - **Review-required assertions:** 1
 - **Watch assertions:** 6
-- **Open findings:** 55
+- **Open findings:** 44
 
 Review-required items are deterministic coordination or alignment signals. They are not automatic declarations of specification failure.
 
@@ -25,8 +25,8 @@ Review-required items are deterministic coordination or alignment signals. They 
 
 The strongest observed movement is currently concentrated in **Implementation and interoperability, Governed action, and Credentials and evidence**.
 
-**Implementation and interoperability** — 222 material change units, led by delivery and maintenance, authority and delegation.
-**Governed action** — 81 material change units, led by delivery and maintenance, protocol and interoperability.
+**Implementation and interoperability** — 218 material change units, led by delivery and maintenance, authority and delegation.
+**Governed action** — 50 material change units, led by delivery and maintenance, protocol and interoperability.
 **Credentials and evidence** — 2 material change units, led by delivery and maintenance, credentials and proof.
 
 ## Portfolio pulse
@@ -35,10 +35,10 @@ The strongest observed movement is currently concentrated in **Implementation an
 |---|---|---:|---:|
 | Human trust and safety | **Active** | 5 | 0 |
 | Relationships and naming | **Quiet this window** | 0 | 0 |
-| Credentials and evidence | **Active** | 9 | 2 |
-| Governed action | **Advancing strongly** | 163 | 81 |
-| Implementation and interoperability | **Advancing strongly** | 583 | 222 |
-| Portfolio coordination | **Active** | 8 | 0 |
+| Credentials and evidence | **Active** | 8 | 2 |
+| Governed action | **Advancing strongly** | 79 | 50 |
+| Implementation and interoperability | **Advancing strongly** | 578 | 218 |
+| Portfolio coordination | **Active** | 3 | 0 |
 
 > **Quiet is not a failure state.** It means no activity was observed in the monitored GitHub streams during this window; the capability may be stable, on a different cadence, or active elsewhere.
 
@@ -51,8 +51,8 @@ The strongest observed movement is currently concentrated in **Implementation an
 ## Specification and implementation alignment
 
 - **Credentials and evidence: implementation movement is ahead of normative specification activity in this window.**
-- **Governed action: specification and implementation are moving together.** The monitor observed 74 material specification change unit(s) and 209 material implementation change unit(s).
-- **Governed action: specification and implementation are moving together.** The monitor observed 1 material specification change unit(s) and 209 material implementation change unit(s).
+- **Governed action: specification and implementation are moving together.** The monitor observed 42 material specification change unit(s) and 202 material implementation change unit(s).
+- **Governed action: specification and implementation are moving together.** The monitor observed 1 material specification change unit(s) and 202 material implementation change unit(s).
 
 ## Attention signals
 
@@ -62,12 +62,12 @@ The strongest observed movement is currently concentrated in **Implementation an
 
 | Assertion | Class | State | Statement |
 |---|---|---|---|
-| `DTG-A-2C6B242ADA422B73` | review-required | implementation-ahead | Credentials and evidence implementation movement is ahead of normative specification activity in this window. |
-| `DTG-A-8839D5A7DDD443A1` | watch | moving-together | Governed action specification and implementation are moving together in this window. |
-| `DTG-A-206098347A0EC0F0` | watch | moving-together | Governed action specification and implementation are moving together in this window. |
-| `DTG-A-4857C2CD5C6A9BD4` | watch | observed | Material movement is present on both sides of the declared supplies-evidence-to relationship. |
-| `DTG-A-D74AC6A056814C1E` | watch | observed | Material movement is present on both sides of the declared exercised-by relationship. |
-| `DTG-A-E554F1E14F919EF3` | watch | observed | Material movement is present on both sides of the declared exercised-by relationship. |
+| `DTG-A-014102F4AC7B5AE4` | review-required | implementation-ahead | Credentials and evidence implementation movement is ahead of normative specification activity in this window. |
+| `DTG-A-B904922D638162DB` | watch | moving-together | Governed action specification and implementation are moving together in this window. |
+| `DTG-A-44546735EF005015` | watch | moving-together | Governed action specification and implementation are moving together in this window. |
+| `DTG-A-8DA720A7E70025FD` | watch | observed | Material movement is present on both sides of the declared supplies-evidence-to relationship. |
+| `DTG-A-8AF52C14780A3283` | watch | observed | Material movement is present on both sides of the declared exercised-by relationship. |
+| `DTG-A-1DBFA56EEEE220F1` | watch | observed | Material movement is present on both sides of the declared exercised-by relationship. |
 | `DTG-A-D623035436286666` | watch | observed | Credentials and evidence has material activity while related capability Relationships and naming is quiet in this observation window. |
 
 ## What to watch next
