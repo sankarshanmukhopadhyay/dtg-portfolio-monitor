@@ -5,13 +5,13 @@ permalink: /dashboard/
 ---
 # Portfolio dashboard
 
-**Generated:** 2026-12-16T06:01:02.354509Z  
-**Evidence through:** 2026-12-16T05:54:34Z  
-**Source revision:** `59b3ca975e4ea9409854d63b4230fb0d48eedbf4` · **Collection run:** `49730814854`  
+**Generated:** 2026-12-16T21:11:31.871420Z  
+**Evidence through:** 2026-12-16T20:55:17Z  
+**Source revision:** `4478a3566bcc8abfd0cb69494a247d0fcbc7669e` · **Collection run:** `49905496153`  
 
 ## Review now
 
-**35 decision finding(s)** · **1 review-required assertion(s)**
+**39 decision finding(s)** · **0 review-required assertion(s)**
 
 ### Decision findings
 
@@ -30,24 +30,18 @@ permalink: /dashboard/
 | **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `9b6f1f78fd8507af164a3695` vta-sdk-v0.108.0 | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-sdk-v0.108.0) |
 | **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `a6b21b580fe0864fff984221` vta-service-v0.101.0 | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-service-v0.101.0) |
 
-### Review-required assertions
-
-| Assertion | State | Statement | Evidence |
-|---|---|---|---|
-| `DTG-A-850A5B1FB1495F4E` | implementation-ahead | Governed action implementation movement is ahead of normative specification activity in this window. | [source](https://github.com/OpenVTC/openvtc/pull/671) |
-
 ## Watch
 
-**8 deterministic watch assertion(s)** · **25 other finding(s)**
+**9 deterministic watch assertion(s)** · **25 other finding(s)**
 
-- `DTG-A-C39722FC68FA6ADD` — Credentials and evidence specification and implementation are moving together in this window.
+- `DTG-A-386035C90795F807` — Credentials and evidence specification and implementation are moving together in this window.
 - `DTG-A-18C3CFA4FE4A9D38` — Governed action specification and implementation are moving together in this window.
-- `DTG-A-6CFFE0B88A24358B` — Material movement is present on both sides of the declared supplies-evidence-to relationship.
-- `DTG-A-C813D2FE8A19207E` — Material movement is present on both sides of the declared exercised-by relationship.
+- `DTG-A-55DA19594C13CA78` — Governed action specification and implementation are moving together in this window.
+- `DTG-A-CEAB82FDFE187CF6` — Material movement is present on both sides of the declared supplies-evidence-to relationship.
+- `DTG-A-312E0FFD161F1609` — Material movement is present on both sides of the declared exercised-by relationship.
 - `DTG-A-C1C699B4C19E6649` — Material movement is present on both sides of the declared exercised-by relationship.
-- `DTG-A-331BB00332E8BD29` — Credentials and evidence has material activity while related capability Relationships and naming is quiet in this observation window.
-- `DTG-A-7182204F146A5AD8` — Credentials and evidence has material activity while related capability Human trust and safety is quiet in this observation window.
-- `DTG-A-DF4192ACC900547F` — Governed action has material activity while related capability Human trust and safety is quiet in this observation window.
+- `DTG-A-C99CE52AF8751C15` — Credentials and evidence has material activity while related capability Relationships and naming is quiet in this observation window.
+- `DTG-A-3CF43DAD93898E69` — Credentials and evidence has material activity while related capability Human trust and safety is quiet in this observation window.
 
 ## Recently disposed
 
@@ -55,8 +49,8 @@ _No explicit finding dispositions are represented in the current snapshot._
 
 ## Portfolio movement
 
-**Change units:** 477 · **Material:** 204 · **Breaking:** 40 · **Tagged releases:** 192 · **Cross-repository:** 71  
-**Duplicate representations consolidated:** 222
+**Change units:** 518 · **Material:** 223 · **Breaking:** 50 · **Tagged releases:** 195 · **Cross-repository:** 75  
+**Duplicate representations consolidated:** 256
 
 [Read the DTG Domain Brief]({{ '/domain-brief/' | relative_url }}){: .btn .btn-primary }
 
@@ -66,18 +60,18 @@ _No explicit finding dispositions are represented in the current snapshot._
 |---|---|---:|---:|
 | Human trust and safety | **Quiet this window** | 0 | 0 |
 | Relationships and naming | **Quiet this window** | 0 | 0 |
-| Credentials and evidence | **Active** | 4 | 2 |
-| Governed action | **Advancing strongly** | 80 | 34 |
-| Implementation and interoperability | **Advancing strongly** | 319 | 149 |
+| Credentials and evidence | **Advancing** | 5 | 3 |
+| Governed action | **Advancing strongly** | 103 | 49 |
+| Implementation and interoperability | **Advancing strongly** | 336 | 153 |
 | Portfolio coordination | **Quiet this window** | 0 | 0 |
 
 ### Leading themes
 
-- **Delivery and maintenance:** 384
-- **Credentials and proof:** 202
-- **Protocol and interoperability:** 201
-- **Security and privacy:** 151
-- **Governance and lifecycle:** 121
+- **Delivery and maintenance:** 417
+- **Credentials and proof:** 217
+- **Protocol and interoperability:** 216
+- **Security and privacy:** 150
+- **Governance and lifecycle:** 132
 
 ### Portfolio intelligence
 
