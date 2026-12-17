@@ -5,13 +5,13 @@ permalink: /dashboard/
 ---
 # Portfolio dashboard
 
-**Generated:** 2026-12-16T21:11:31.871420Z  
-**Evidence through:** 2026-12-16T20:55:17Z  
-**Source revision:** `4478a3566bcc8abfd0cb69494a247d0fcbc7669e` · **Collection run:** `49905496153`  
+**Generated:** 2026-12-17T06:01:24.981257Z  
+**Evidence through:** 2026-12-17T05:54:24Z  
+**Source revision:** `25ce3d6f0ae754221ba2688d540ea60839ec9aab` · **Collection run:** `49988121934`  
 
 ## Review now
 
-**39 decision finding(s)** · **0 review-required assertion(s)**
+**41 decision finding(s)** · **0 review-required assertion(s)**
 
 ### Decision findings
 
@@ -32,13 +32,13 @@ permalink: /dashboard/
 
 ## Watch
 
-**9 deterministic watch assertion(s)** · **25 other finding(s)**
+**9 deterministic watch assertion(s)** · **26 other finding(s)**
 
-- `DTG-A-386035C90795F807` — Credentials and evidence specification and implementation are moving together in this window.
+- `DTG-A-3DCAF8B973F69640` — Credentials and evidence specification and implementation are moving together in this window.
 - `DTG-A-18C3CFA4FE4A9D38` — Governed action specification and implementation are moving together in this window.
-- `DTG-A-55DA19594C13CA78` — Governed action specification and implementation are moving together in this window.
+- `DTG-A-D41D9319E58A7F73` — Governed action specification and implementation are moving together in this window.
 - `DTG-A-CEAB82FDFE187CF6` — Material movement is present on both sides of the declared supplies-evidence-to relationship.
-- `DTG-A-312E0FFD161F1609` — Material movement is present on both sides of the declared exercised-by relationship.
+- `DTG-A-BA0B61B7007CCA88` — Material movement is present on both sides of the declared exercised-by relationship.
 - `DTG-A-C1C699B4C19E6649` — Material movement is present on both sides of the declared exercised-by relationship.
 - `DTG-A-C99CE52AF8751C15` — Credentials and evidence has material activity while related capability Relationships and naming is quiet in this observation window.
 - `DTG-A-3CF43DAD93898E69` — Credentials and evidence has material activity while related capability Human trust and safety is quiet in this observation window.
@@ -49,8 +49,8 @@ _No explicit finding dispositions are represented in the current snapshot._
 
 ## Portfolio movement
 
-**Change units:** 518 · **Material:** 223 · **Breaking:** 50 · **Tagged releases:** 195 · **Cross-repository:** 75  
-**Duplicate representations consolidated:** 256
+**Change units:** 565 · **Material:** 232 · **Breaking:** 53 · **Tagged releases:** 205 · **Cross-repository:** 82  
+**Duplicate representations consolidated:** 268
 
 [Read the DTG Domain Brief]({{ '/domain-brief/' | relative_url }}){: .btn .btn-primary }
 
@@ -61,17 +61,17 @@ _No explicit finding dispositions are represented in the current snapshot._
 | Human trust and safety | **Quiet this window** | 0 | 0 |
 | Relationships and naming | **Quiet this window** | 0 | 0 |
 | Credentials and evidence | **Advancing** | 5 | 3 |
-| Governed action | **Advancing strongly** | 103 | 49 |
-| Implementation and interoperability | **Advancing strongly** | 336 | 153 |
+| Governed action | **Advancing strongly** | 114 | 52 |
+| Implementation and interoperability | **Advancing strongly** | 348 | 159 |
 | Portfolio coordination | **Quiet this window** | 0 | 0 |
 
 ### Leading themes
 
-- **Delivery and maintenance:** 417
-- **Credentials and proof:** 217
-- **Protocol and interoperability:** 216
-- **Security and privacy:** 150
-- **Governance and lifecycle:** 132
+- **Delivery and maintenance:** 444
+- **Credentials and proof:** 233
+- **Protocol and interoperability:** 223
+- **Security and privacy:** 151
+- **Governance and lifecycle:** 134
 
 ### Portfolio intelligence
 
