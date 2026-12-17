@@ -170,6 +170,30 @@
     "successor_finding": null
   },
   {
+    "finding_id": "6f69d03e4f5550059d04",
+    "fingerprint": "6f69d03e4f5550059d04241e",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vta-sdk-v0.112.0",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-sdk-v0.112.0"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
     "finding_id": "701871422c151d98a6ff",
     "fingerprint": "701871422c151d98a6ff399c",
     "kind": "material_cross_reference",
@@ -220,6 +244,30 @@
     "successor_finding": null
   },
   {
+    "finding_id": "8b4fa3be4f26abd7aecc",
+    "fingerprint": "8b4fa3be4f26abd7aecc5870",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vta-signing-v0.4.0",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-signing-v0.4.0"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
     "finding_id": "9354d716fd72a2f355bd",
     "fingerprint": "9354d716fd72a2f355bd76f9",
     "kind": "material_cross_reference",
@@ -233,6 +281,30 @@
     "evidence_urls": [
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3333",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/6219173e0065d5eebc8bfeb9b40400aaa4c9b79e"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "98db28fde33bf5df8e28",
+    "fingerprint": "98db28fde33bf5df8e2851d7",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vta-service-v0.105.0",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-service-v0.105.0"
     ],
     "related_repositories": [
       "trustoverip/dtgwg-trust-tasks-tf"
@@ -390,6 +462,54 @@
     "successor_finding": null
   },
   {
+    "finding_id": "b89dbd518fb3f4c5e8ef",
+    "fingerprint": "b89dbd518fb3f4c5e8efe460",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vta-key-roles-v0.5.0",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-key-roles-v0.5.0"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "bb1fb9ab112fb994be2b",
+    "fingerprint": "bb1fb9ab112fb994be2b23ab",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vti-common-v0.88.0",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vti-common-v0.88.0"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
     "finding_id": "bc30903b8b1f6e3eebdc",
     "fingerprint": "bc30903b8b1f6e3eebdcd3d8",
     "kind": "material_cross_reference",
@@ -415,6 +535,30 @@
     "successor_finding": null
   },
   {
+    "finding_id": "c2f36b6eb2b3d69d20f1",
+    "fingerprint": "c2f36b6eb2b3d69d20f17583",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vti-specs-vta-v0.23.0",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vti-specs-vta-v0.23.0"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
     "finding_id": "cbde17aa7e1b49578fa0",
     "fingerprint": "cbde17aa7e1b49578fa0480a",
     "kind": "material_cross_reference",
@@ -428,6 +572,30 @@
     "evidence_urls": [
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3257",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/f53a2b6ad836351fa145de92d84aa98fba9c54f9"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "d28ccb6ccd16cbd4ee41",
+    "fingerprint": "d28ccb6ccd16cbd4ee4176c3",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vta-key-roles-v0.6.0",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-key-roles-v0.6.0"
     ],
     "related_repositories": [
       "trustoverip/dtgwg-trust-tasks-tf"
@@ -549,12 +717,15 @@
     "title": "chore: release",
     "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
     "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3386",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3381",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3332",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3297",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3280",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3273",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3250",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3175",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/f8d8816fd728daa5713fbd6abe2085ad9b3135a1",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/a0bc7f8e1f790a60ba297ea4b79b4d2b72c82d05",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/a092c55b2cda3673176c5da6c0b5de6d66f8b026",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/704862103a9bd8b848e57082b5a0558579001f64",
@@ -590,6 +761,30 @@
     ],
     "related_repositories": [
       "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "eba82b6ab0b219a53e71",
+    "fingerprint": "eba82b6ab0b219a53e719ea8",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vti-specs-core-v0.14.0",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vti-specs-core-v0.14.0"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf"
     ],
     "state": "open",
     "review_status": "unreviewed",
@@ -748,6 +943,31 @@
     "successor_finding": null
   },
   {
+    "finding_id": "03cb0127920811789544",
+    "fingerprint": "03cb0127920811789544121e",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "spec(auth/step-up/approve-request): 0.7 reports a user's decline as a refusal, not an error",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1613",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/e0a8210b42a2574732ee275c3e191039728f6b11"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
     "finding_id": "0b60941c9617f29e915f",
     "fingerprint": "0b60941c9617f29e915fd0b4",
     "kind": "material_cross_reference",
@@ -786,6 +1006,31 @@
       "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1587",
       "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1586",
       "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/a4b800cb89a230c95bffd95ad3f4ae92af15e9ba"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "32290eac19ef6b85391a",
+    "fingerprint": "32290eac19ef6b85391ad0dc",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "spec(did-management/did/delete): 0.2 succeeds on an already-deleted slot and reports changed",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1618",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/6674282cce49e1133b577906cc0496649a2f6b48"
     ],
     "related_repositories": [
       "trustoverip/dtgwg-trust-tasks-spec"
@@ -849,6 +1094,31 @@
     "successor_finding": null
   },
   {
+    "finding_id": "6e7020b9a8ab80646e1d",
+    "fingerprint": "6e7020b9a8ab80646e1da65c",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "spec(persona/disclosure/present): 1.1 answers a step-up hold with a next step",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1630",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/19b991554313378ece7be499f3e021a9b1e30a7c"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
     "finding_id": "975c63fc857a8df9ad34",
     "fingerprint": "975c63fc857a8df9ad34589c",
     "kind": "material_cross_reference",
@@ -864,6 +1134,131 @@
     ],
     "related_repositories": [
       "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "9b04ee7f81047b407b38",
+    "fingerprint": "9b04ee7f81047b407b38fea7",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "spec(auth/oob/redeem): 0.5 answers not-yet with a next step and a decline with a response",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1625",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/d4056c4f7e450087352cc471f7aa382511ff6ab3"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "a023667aaada26b20865",
+    "fingerprint": "a023667aaada26b20865a386",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "spec(vtc/endorsements/revoke): 0.2 succeeds on an already-revoked endorsement and reports changed",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1615",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/5e58f222d7e19f03d5d865b9678f4580e3ffb08b"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "c2349b94eb31c9bb1543",
+    "fingerprint": "c2349b94eb31c9bb1543384d",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "spec(vault): proxy-login, release and sign-trust-task 0.3 answer a step-up hold with a next step",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1627",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/e8ab0e0031510ae4f6ff5a67127949524cd0bb36"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "c31f00cb6bbba71858c2",
+    "fingerprint": "c31f00cb6bbba71858c2e34a",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "spec(vta/credentials/issue): 0.3 answers a step-up hold with a next step",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1628",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/79fc862c5f06106ca8fa35339ddf18b8e81cd98c"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "c7baeb896b78147980e0",
+    "fingerprint": "c7baeb896b78147980e0db66",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "feat(ceremony)!: completion may read a step's declared decision, and a one-cardinality role is one party",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1612",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/03191b5def9a6e8fe1b5e30559c1c34342ece9dc"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-spec"
     ],
     "state": "open",
     "review_status": "unreviewed",
@@ -889,6 +1284,81 @@
     ],
     "related_repositories": [
       "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "d58feb202c5be5d9848c",
+    "fingerprint": "d58feb202c5be5d9848c2fac",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "spec(did-management/agent-name): remove and update 0.2 answer a step-up hold with a next step",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1629",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/192b76178e94cd4c4e874f26466a6b696f4e91e4"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "d686f72d96e3418f0136",
+    "fingerprint": "d686f72d96e3418f01367419",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "spec(vta/credentials/revoke): 0.2 succeeds on an already-revoked credential and reports changed",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1614",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/554faa67ce06d25d55a82ad78b8745220ab70256"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "dd8ff6a7cfadf7d543e3",
+    "fingerprint": "dd8ff6a7cfadf7d543e3fe89",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "spec(credential-exchange/query): 0.2 answers a consent hold with a next step",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1631",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/e22376121102c7e56832e4b9043f6406e543a84f"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-spec"
     ],
     "state": "open",
     "review_status": "unreviewed",
@@ -1070,8 +1540,8 @@
     "urgency": "routine",
     "assurance_impact": "none",
     "repository": "OpenVTC/probablistic-sampling-for-connection-vcs",
-    "title": "No repository push for 126 days",
-    "summary": "The latest recorded push is 126 days old. Review whether the repository is dormant, transitional, or intentionally stable.",
+    "title": "No repository push for 127 days",
+    "summary": "The latest recorded push is 127 days old. Review whether the repository is dormant, transitional, or intentionally stable.",
     "evidence_urls": [
       "https://github.com/OpenVTC/probablistic-sampling-for-connection-vcs"
     ],
@@ -1184,6 +1654,30 @@
     "successor_finding": null
   },
   {
+    "finding_id": "32e350fce8c9228e155b",
+    "fingerprint": "32e350fce8c9228e155b14a9",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vtc-service-v0.52.0",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vtc-service-v0.52.0"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-cred-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
     "finding_id": "3896aeb6f95556bfc8a7",
     "fingerprint": "3896aeb6f95556bfc8a79e3f",
     "kind": "material_cross_reference",
@@ -1197,6 +1691,54 @@
     "evidence_urls": [
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3336",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/7dc6564ffeccb4b24c4e9e470d31398d86a70e19"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "3e54bf487f9f785411ce",
+    "fingerprint": "3e54bf487f9f785411ce6930",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "pnm-cli-v0.84.0",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/pnm-cli-v0.84.0"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "7dead5a4380484b204c5",
+    "fingerprint": "7dead5a4380484b204c59926",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vta-cli-common-v0.85.0",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-cli-common-v0.85.0"
     ],
     "related_repositories": [
       "trustoverip/dtgwg-trust-tasks-tf"
@@ -1494,6 +2036,104 @@
     "successor_finding": null
   },
   {
+    "finding_id": "2ab7c5f39df692c44cfc",
+    "fingerprint": "2ab7c5f39df692c44cfc05e5",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "trust-tasks-rs-v0.48.0",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-rs-v0.48.0"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "2de8737d28e57273167a",
+    "fingerprint": "2de8737d28e57273167aac55",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "spec(device/disable): 0.2 answers a repeat with success and changed, never alreadyDisabled",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1617",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/387f7d49e9154912658f7ea8319a7099367a7a66"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "31018b188d8d2e62678c",
+    "fingerprint": "31018b188d8d2e62678cadf4",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "feat(ceremonies): shared-connect/0.1, connecting two people across apps",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1611"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "46cb5b7782e696ef9214",
+    "fingerprint": "46cb5b7782e696ef92147249",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "spec(vetting/request): 0.2 answers a vetter's decline as decision declined, not an error",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1622",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/1552efcde35e0af498fa2b65ffa2a8d9c504b30b"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
     "finding_id": "628732636f8098cd273b",
     "fingerprint": "628732636f8098cd273b09c0",
     "kind": "material_cross_reference",
@@ -1519,6 +2159,56 @@
     "successor_finding": null
   },
   {
+    "finding_id": "6ee44939a21293d49ff4",
+    "fingerprint": "6ee44939a21293d49ff41af9",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "spec(vtc/relationships/request): 0.3 answers a decline as decision declined, not an error",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1623",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/654f717ed1962b8a8f678f58fd8a15580706ea5c"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "70edaac62cd19e4caadc",
+    "fingerprint": "70edaac62cd19e4caadc9a8d",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "build: lint schema defaults on governance values (SPEC §6.6 rule 5)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1610",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/f8bd145411bc371860654521a9640e0eccf86784"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
     "finding_id": "9f329ab779e232c37813",
     "fingerprint": "9f329ab779e232c37813dbe3",
     "kind": "material_cross_reference",
@@ -1530,12 +2220,88 @@
     "title": "feat(terms): add the terms/* agreement family, understanding/exchange and the proof-of-understanding ceremony",
     "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
     "evidence_urls": [
-      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/904"
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/904",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/29c3f9f3d4bd3d1fc4e54a98a3fbcbcb89159552"
     ],
     "related_repositories": [
       "trustoverip/dtgwg-general",
       "trustoverip/dtgwg-trust-tasks-spec",
       "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "b0160607bd746006883d",
+    "fingerprint": "b0160607bd746006883d8b4d",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "spec(vtc/join-requests): a community can reject a deferred request, and the stale submit and ceremony text is corrected",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1603",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/fe8241140f449cb168e52be9b3a3573d04cf579c"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "e27dcc434657b12c5a00",
+    "fingerprint": "e27dcc434657b12c5a00d475",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "spec(vrc/relationships/propose): 0.2 answers a decline as accept false, not an error",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1624",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/75662f80296b0c3c2c255e2d646f9f5745b96a94"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "f63dc6055de8daa02c27",
+    "fingerprint": "f63dc6055de8daa02c273a72",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "spec(governance/capability/enable): 0.2 succeeds on a repeat of what is enabled and reports changed",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1616",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/10853b57edcceddf82fc603b4e402b11339512d0"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-spec"
     ],
     "state": "open",
     "review_status": "unreviewed",
@@ -1577,8 +2343,8 @@
     "urgency": "routine",
     "assurance_impact": "none",
     "repository": "trustoverip/dtgwg-ux-tf",
-    "title": "No repository push for 146 days",
-    "summary": "The latest recorded push is 146 days old. Review whether the repository is dormant, transitional, or intentionally stable.",
+    "title": "No repository push for 147 days",
+    "summary": "The latest recorded push is 147 days old. Review whether the repository is dormant, transitional, or intentionally stable.",
     "evidence_urls": [
       "https://github.com/trustoverip/dtgwg-ux-tf"
     ],
@@ -1605,6 +2371,30 @@
       "https://github.com/trustoverip/dtgwg-vds-tf"
     ],
     "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "970ff7e3ad77c1e2cba0",
+    "fingerprint": "970ff7e3ad77c1e2cba0643f",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-vti-spec",
+    "title": "spec(keys): settle the service roles blocking key assurance level 2 (#192)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-vti-spec/commit/b72a2f2b6fa67f337f8146a369a4b310137d5b45"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf"
+    ],
     "state": "open",
     "review_status": "unreviewed",
     "authority": null,
