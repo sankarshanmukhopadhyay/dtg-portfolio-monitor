@@ -5,10 +5,10 @@ permalink: /domain-brief/
 ---
 # DTG Domain Brief
 
-**Generated:** 2026-12-17T17:58:13.199471Z  
-**Evidence through:** 2026-12-17T17:56:57Z  
-**Source revision:** `3de8df7719abe632c00cf5fd13316fec3fefa46c` · **Collection run:** `50119816396` · **Publication state:** `workflow-generated`  
-**Change units:** 702 · **Material:** 296  
+**Generated:** 2026-12-18T05:33:21.378608Z  
+**Evidence through:** 2026-12-18T05:29:13Z  
+**Source revision:** `26597f83bac12cd3e848dab8cc7aad4c78ef748b` · **Collection run:** `50232753299` · **Publication state:** `workflow-generated`  
+**Change units:** 749 · **Material:** 312  
 
 This is the situational-awareness view of the monitored DTG portfolio. It interprets observed GitHub evidence through the declared [DTG domain model]({{ '/domain-model/' | relative_url }}). It is not an official ToIP architectural statement.
 
@@ -17,7 +17,7 @@ This is the situational-awareness view of the monitored DTG portfolio. It interp
 - **Decision findings:** 60
 - **Review-required assertions:** 0
 - **Watch assertions:** 9
-- **Open findings:** 99
+- **Open findings:** 102
 
 Review-required items are deterministic coordination or alignment signals. They are not automatic declarations of specification failure.
 
@@ -25,8 +25,8 @@ Review-required items are deterministic coordination or alignment signals. They 
 
 The strongest observed movement is currently concentrated in **Implementation and interoperability, Governed action, and Credentials and evidence**.
 
-**Implementation and interoperability** — 185 material change units, led by delivery and maintenance, credentials and proof.
-**Governed action** — 89 material change units, led by delivery and maintenance, protocol and interoperability.
+**Implementation and interoperability** — 198 material change units, led by delivery and maintenance, credentials and proof.
+**Governed action** — 91 material change units, led by delivery and maintenance, protocol and interoperability.
 **Credentials and evidence** — 3 material change units, led by credentials and proof, delivery and maintenance.
 
 ## Portfolio pulse
@@ -36,8 +36,8 @@ The strongest observed movement is currently concentrated in **Implementation an
 | Human trust and safety | **Quiet this window** | 0 | 0 |
 | Relationships and naming | **Quiet this window** | 0 | 0 |
 | Credentials and evidence | **Advancing** | 4 | 3 |
-| Governed action | **Advancing strongly** | 163 | 89 |
-| Implementation and interoperability | **Advancing strongly** | 441 | 185 |
+| Governed action | **Advancing strongly** | 166 | 91 |
+| Implementation and interoperability | **Advancing strongly** | 482 | 198 |
 | Portfolio coordination | **Quiet this window** | 0 | 0 |
 
 > **Quiet is not a failure state.** It means no activity was observed in the monitored GitHub streams during this window; the capability may be stable, on a different cadence, or active elsewhere.
@@ -50,9 +50,9 @@ The strongest observed movement is currently concentrated in **Implementation an
 
 ## Specification and implementation alignment
 
-- **Credentials and evidence: specification and implementation are moving together.** The monitor observed 1 material specification change unit(s) and 155 material implementation change unit(s).
-- **Governed action: specification and implementation are moving together.** The monitor observed 75 material specification change unit(s) and 176 material implementation change unit(s).
-- **Governed action: specification and implementation are moving together.** The monitor observed 4 material specification change unit(s) and 176 material implementation change unit(s).
+- **Credentials and evidence: specification and implementation are moving together.** The monitor observed 1 material specification change unit(s) and 160 material implementation change unit(s).
+- **Governed action: specification and implementation are moving together.** The monitor observed 77 material specification change unit(s) and 189 material implementation change unit(s).
+- **Governed action: specification and implementation are moving together.** The monitor observed 4 material specification change unit(s) and 189 material implementation change unit(s).
 
 ## Attention signals
 

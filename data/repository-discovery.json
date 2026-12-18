@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T17:56:40.928408Z",
+  "generated_at": "2026-12-18T05:30:57.882760Z",
   "policy": "config/repository-discovery.yaml",
   "admitted": [
     {
@@ -397,6 +397,36 @@
       "repo": "OpenVTC/vta-browser-plugin",
       "organisation": "openvtc",
       "workstream": "vta-browser-plugin",
+      "role": "discovered-openvtc-repository",
+      "lifecycle": "active",
+      "reporting_weight": "high",
+      "default_branch": "main",
+      "monitor": {
+        "commits": true,
+        "pull_requests": true,
+        "issues": true,
+        "releases": true,
+        "discussions": false
+      },
+      "material_paths": [
+        "README.md",
+        "docs/**",
+        "spec/**",
+        "specs/**",
+        "schemas/**",
+        "**/*spec*.md",
+        ".github/workflows/**"
+      ],
+      "notes": "Dynamically admitted by config/repository-discovery.yaml.",
+      "discovery": {
+        "source_owner": "OpenVTC",
+        "admission": "automatic"
+      }
+    },
+    {
+      "repo": "OpenVTC/vta-developer-kit",
+      "organisation": "openvtc",
+      "workstream": "vta-developer-kit",
       "role": "discovered-openvtc-repository",
       "lifecycle": "active",
       "reporting_weight": "high",
@@ -1204,6 +1234,15 @@
     },
     {
       "repository": "OpenVTC/vta-browser-plugin",
+      "owner": "OpenVTC",
+      "admitted": true,
+      "reason": "policy-match",
+      "fork": false,
+      "archived": false,
+      "private": false
+    },
+    {
+      "repository": "OpenVTC/vta-developer-kit",
       "owner": "OpenVTC",
       "admitted": true,
       "reason": "policy-match",
