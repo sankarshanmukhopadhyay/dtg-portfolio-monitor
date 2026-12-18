@@ -7,7 +7,7 @@ permalink: /repositories/
 
 The effective monitoring scope combines the curated registry with repositories admitted by the deterministic discovery policy. Curated metadata always overrides discovered defaults.
 
-**Discovery evidence generated:** 2026-12-17T17:56:40.928408Z  
+**Discovery evidence generated:** 2026-12-18T05:30:57.882760Z  
 **Policy:** `config/repository-discovery.yaml`
 
 | Repository | Workstream | Role | Lifecycle | Weight | Admission |
@@ -26,6 +26,7 @@ The effective monitoring scope combines the curated registry with repositories a
 | [`OpenVTC/verifiable-trust-network`](https://github.com/OpenVTC/verifiable-trust-network) | verifiable-trust-network | discovered-openvtc-repository | active | high | dynamic |
 | [`OpenVTC/vta-agent-memory`](https://github.com/OpenVTC/vta-agent-memory) | vta-agent-memory | discovered-openvtc-repository | active | high | dynamic |
 | [`OpenVTC/vta-browser-plugin`](https://github.com/OpenVTC/vta-browser-plugin) | vta-browser-plugin | discovered-openvtc-repository | active | high | dynamic |
+| [`OpenVTC/vta-developer-kit`](https://github.com/OpenVTC/vta-developer-kit) | vta-developer-kit | discovered-openvtc-repository | active | high | dynamic |
 | [`OpenVTC/vta-mobile-agent-ios`](https://github.com/OpenVTC/vta-mobile-agent-ios) | vta-mobile-agent-ios | discovered-openvtc-repository | active | high | dynamic |
 | [`OpenVTC/vti-didcomm-js`](https://github.com/OpenVTC/vti-didcomm-js) | vti-didcomm-js | discovered-openvtc-repository | active | high | dynamic |
 | [`OpenVTC/vti-push-gateway`](https://github.com/OpenVTC/vti-push-gateway) | vti-push-gateway | discovered-openvtc-repository | active | high | dynamic |
@@ -57,7 +58,7 @@ Forks are excluded by default to avoid duplicate observation of upstream or down
 
 ## Discovery decisions
 
-Current run: **36 admitted candidate(s)** and **0 rejected candidate(s)**. The full machine-readable decision record is persisted at `data/repository-discovery.json`.
+Current run: **37 admitted candidate(s)** and **0 rejected candidate(s)**. The full machine-readable decision record is persisted at `data/repository-discovery.json`.
 
 ## Cross-specification assurance seams
 
