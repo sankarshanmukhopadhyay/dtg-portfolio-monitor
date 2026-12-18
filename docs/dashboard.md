@@ -5,13 +5,13 @@ permalink: /dashboard/
 ---
 # Portfolio dashboard
 
-**Generated:** 2026-12-18T05:33:21.378608Z  
-**Evidence through:** 2026-12-18T05:29:13Z  
-**Source revision:** `26597f83bac12cd3e848dab8cc7aad4c78ef748b` · **Collection run:** `50232753299`  
+**Generated:** 2026-12-18T17:45:54.162281Z  
+**Evidence through:** 2026-12-18T17:03:37Z  
+**Source revision:** `a879be04f679619a747bd51427c67411967470ed` · **Collection run:** `50352609081`  
 
 ## Review now
 
-**60 decision finding(s)** · **0 review-required assertion(s)**
+**59 decision finding(s)** · **0 review-required assertion(s)**
 
 ### Decision findings
 
@@ -32,14 +32,14 @@ permalink: /dashboard/
 
 ## Watch
 
-**9 deterministic watch assertion(s)** · **42 other finding(s)**
+**9 deterministic watch assertion(s)** · **41 other finding(s)**
 
-- `DTG-A-ADCDA56043C911E3` — Credentials and evidence specification and implementation are moving together in this window.
-- `DTG-A-18C3CFA4FE4A9D38` — Governed action specification and implementation are moving together in this window.
-- `DTG-A-F4D897624861A163` — Governed action specification and implementation are moving together in this window.
-- `DTG-A-CEAB82FDFE187CF6` — Material movement is present on both sides of the declared supplies-evidence-to relationship.
-- `DTG-A-4A6F151A11FF0D63` — Material movement is present on both sides of the declared exercised-by relationship.
-- `DTG-A-C1C699B4C19E6649` — Material movement is present on both sides of the declared exercised-by relationship.
+- `DTG-A-FD9FDE0432124CF3` — Credentials and evidence specification and implementation are moving together in this window.
+- `DTG-A-CC8D57143CF448F2` — Governed action specification and implementation are moving together in this window.
+- `DTG-A-1E269278B6F1AFB3` — Governed action specification and implementation are moving together in this window.
+- `DTG-A-6425D4617AF2291C` — Material movement is present on both sides of the declared supplies-evidence-to relationship.
+- `DTG-A-2F5F19A9EACD8F7C` — Material movement is present on both sides of the declared exercised-by relationship.
+- `DTG-A-6718063182689C64` — Material movement is present on both sides of the declared exercised-by relationship.
 - `DTG-A-C99CE52AF8751C15` — Credentials and evidence has material activity while related capability Relationships and naming is quiet in this observation window.
 - `DTG-A-3CF43DAD93898E69` — Credentials and evidence has material activity while related capability Human trust and safety is quiet in this observation window.
 
@@ -49,8 +49,8 @@ _No explicit finding dispositions are represented in the current snapshot._
 
 ## Portfolio movement
 
-**Change units:** 749 · **Material:** 312 · **Breaking:** 58 · **Tagged releases:** 339 · **Cross-repository:** 125  
-**Duplicate representations consolidated:** 321
+**Change units:** 746 · **Material:** 305 · **Breaking:** 62 · **Tagged releases:** 338 · **Cross-repository:** 126  
+**Duplicate representations consolidated:** 310
 
 [Read the DTG Domain Brief]({{ '/domain-brief/' | relative_url }}){: .btn .btn-primary }
 
@@ -61,17 +61,17 @@ _No explicit finding dispositions are represented in the current snapshot._
 | Human trust and safety | **Quiet this window** | 0 | 0 |
 | Relationships and naming | **Quiet this window** | 0 | 0 |
 | Credentials and evidence | **Advancing** | 4 | 3 |
-| Governed action | **Advancing strongly** | 166 | 91 |
-| Implementation and interoperability | **Advancing strongly** | 482 | 198 |
+| Governed action | **Advancing strongly** | 156 | 86 |
+| Implementation and interoperability | **Advancing strongly** | 481 | 194 |
 | Portfolio coordination | **Quiet this window** | 0 | 0 |
 
 ### Leading themes
 
-- **Delivery and maintenance:** 531
-- **Protocol and interoperability:** 294
-- **Credentials and proof:** 283
-- **Security and privacy:** 182
-- **Authority and delegation:** 178
+- **Delivery and maintenance:** 525
+- **Protocol and interoperability:** 285
+- **Credentials and proof:** 281
+- **Authority and delegation:** 182
+- **Security and privacy:** 179
 
 ### Portfolio intelligence
 
