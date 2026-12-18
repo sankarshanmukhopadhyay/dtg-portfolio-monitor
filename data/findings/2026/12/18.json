@@ -726,6 +726,7 @@
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3273",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3250",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3175",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/f37b4a7757a87cb043f6d642872f6be4b8623462",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/27fd872f40ce1c10cd26fae05144f5b6743c9017",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/f8d8816fd728daa5713fbd6abe2085ad9b3135a1",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/a0bc7f8e1f790a60ba297ea4b79b4d2b72c82d05",
@@ -1371,31 +1372,6 @@
     "successor_finding": null
   },
   {
-    "finding_id": "ed86467c26827dc16255",
-    "fingerprint": "ed86467c26827dc16255f50d",
-    "kind": "material_cross_reference",
-    "severity": "high",
-    "materiality": "high",
-    "urgency": "elevated",
-    "assurance_impact": "potentially-breaking",
-    "repository": "trustoverip/dtgwg-trust-tasks-tf",
-    "title": "spec(keys/rename): declare keys:invalidArgument and refuse renaming a DID document's keys",
-    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
-    "evidence_urls": [
-      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1528",
-      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/bb23953a649ce9851ca95b1e55149b90df1662b1"
-    ],
-    "related_repositories": [
-      "OpenVTC/verifiable-trust-infrastructure"
-    ],
-    "state": "open",
-    "review_status": "unreviewed",
-    "authority": null,
-    "disposition": null,
-    "related_findings": [],
-    "successor_finding": null
-  },
-  {
     "finding_id": "f12486ef2c0663bac2eb",
     "fingerprint": "f12486ef2c0663bac2ebd9bb",
     "kind": "material_cross_reference",
@@ -1543,8 +1519,8 @@
     "urgency": "routine",
     "assurance_impact": "none",
     "repository": "OpenVTC/probablistic-sampling-for-connection-vcs",
-    "title": "No repository push for 127 days",
-    "summary": "The latest recorded push is 127 days old. Review whether the repository is dormant, transitional, or intentionally stable.",
+    "title": "No repository push for 128 days",
+    "summary": "The latest recorded push is 128 days old. Review whether the repository is dormant, transitional, or intentionally stable.",
     "evidence_urls": [
       "https://github.com/OpenVTC/probablistic-sampling-for-connection-vcs"
     ],
@@ -2187,31 +2163,6 @@
     "successor_finding": null
   },
   {
-    "finding_id": "628732636f8098cd273b",
-    "fingerprint": "628732636f8098cd273b09c0",
-    "kind": "material_cross_reference",
-    "severity": "high",
-    "materiality": "high",
-    "urgency": "routine",
-    "assurance_impact": "none",
-    "repository": "trustoverip/dtgwg-trust-tasks-tf",
-    "title": "chore(deps): Bump the npm group across 4 directories with 3 updates",
-    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
-    "evidence_urls": [
-      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1527",
-      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/4d1b3f007e5eff7164dcf4bbf53ba8ba929b351c"
-    ],
-    "related_repositories": [
-      "OpenVTC/vti-didcomm-js"
-    ],
-    "state": "open",
-    "review_status": "unreviewed",
-    "authority": null,
-    "disposition": null,
-    "related_findings": [],
-    "successor_finding": null
-  },
-  {
     "finding_id": "6ee44939a21293d49ff4",
     "fingerprint": "6ee44939a21293d49ff41af9",
     "kind": "material_cross_reference",
@@ -2421,8 +2372,8 @@
     "urgency": "routine",
     "assurance_impact": "none",
     "repository": "trustoverip/dtgwg-ux-tf",
-    "title": "No repository push for 147 days",
-    "summary": "The latest recorded push is 147 days old. Review whether the repository is dormant, transitional, or intentionally stable.",
+    "title": "No repository push for 148 days",
+    "summary": "The latest recorded push is 148 days old. Review whether the repository is dormant, transitional, or intentionally stable.",
     "evidence_urls": [
       "https://github.com/trustoverip/dtgwg-ux-tf"
     ],
