@@ -5,21 +5,21 @@ permalink: /dashboard/
 ---
 # Portfolio dashboard
 
-**Generated:** 2026-12-20T05:14:09.334359Z  
-**Evidence through:** 2026-12-20T05:05:55Z  
-**Source revision:** `6c6509755817fa78489a56eb5e3b4df132679db1` · **Collection run:** `50584638478`  
+**Generated:** 2026-12-20T17:23:42.605375Z  
+**Evidence through:** 2026-12-20T17:02:09Z  
+**Source revision:** `9c66248bf85146ff119e3144831b834cf8695ab3` · **Collection run:** `50656111867`  
 
 ## Review now
 
-**50 decision finding(s)** · **0 review-required assertion(s)**
+**49 decision finding(s)** · **0 review-required assertion(s)**
 
 ### Decision findings
 
 | Urgency | Repository | Finding | Impact | Evidence |
 |---|---|---|---|---|
-| **elevated** | `OpenVTC/dtg-credentials` | `4c3a3ac4077b1e5335ee1ff2` chore(deps)!: affinidi-data-integrity 0.11 (affinidi-tdk 0.55 generation), 0.18.0 | potentially-breaking | [source](https://github.com/OpenVTC/dtg-credentials/pull/58) |
 | **elevated** | `OpenVTC/verifiable-git-infrastructure` | `32071d9b3350198b663958d0` chore(deps): Bump trust-tasks-proof from 0.44.5 to 0.45.1 | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-git-infrastructure/pull/235) |
 | **elevated** | `OpenVTC/verifiable-git-infrastructure` | `a67f1449dc671143ed865e48` fix(did-git-sign): name a persona key with its owner (VTI-B084); release 0.45.0 | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-git-infrastructure/pull/240) |
+| **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `1051f0c6d1d6282764bd0e20` feat(vta-service)!: refuse key changes that strand a holder outside the VTA (VTI-KEY-230, VTI-KEY-231, VTI-KEY-233) | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3425) |
 | **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `28b2df054b37e02bb2744018` feat(sealed-transfer)!: Trust Tasks carry the v3 ML-KEM-1024 recipient key | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3327) |
 | **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `6f69d03e4f5550059d04241e` vta-sdk-v0.112.0 | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-sdk-v0.112.0) |
 | **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `8948832d7f7b4d9741570b2d` feat(vta)!: keys/sign-http-message — RFC 9421 HTTP message signatures from a VTA-held key | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3341) |
@@ -34,14 +34,14 @@ permalink: /dashboard/
 
 **9 deterministic watch assertion(s)** · **39 other finding(s)**
 
-- `DTG-A-B40051FE42DC1D67` — Credentials and evidence specification and implementation are moving together in this window.
+- `DTG-A-D05B919CCB315C24` — Credentials and evidence specification and implementation are moving together in this window.
 - `DTG-A-FFA7941F751512DF` — Governed action specification and implementation are moving together in this window.
 - `DTG-A-64F3B6A244FE4B00` — Governed action specification and implementation are moving together in this window.
-- `DTG-A-FA1FF094D01F8B93` — Material movement is present on both sides of the declared supplies-evidence-to relationship.
-- `DTG-A-72A23B338DC09D85` — Material movement is present on both sides of the declared exercised-by relationship.
+- `DTG-A-8578BA8EF6670F4C` — Material movement is present on both sides of the declared supplies-evidence-to relationship.
+- `DTG-A-B30049987E5E9979` — Material movement is present on both sides of the declared exercised-by relationship.
 - `DTG-A-589155082BE72FE3` — Material movement is present on both sides of the declared exercised-by relationship.
-- `DTG-A-14B5CC76F1742EDD` — Credentials and evidence has material activity while related capability Relationships and naming is quiet in this observation window.
-- `DTG-A-D88BD38DDD42E79F` — Credentials and evidence has material activity while related capability Human trust and safety is quiet in this observation window.
+- `DTG-A-73340F71F1B006B9` — Credentials and evidence has material activity while related capability Relationships and naming is quiet in this observation window.
+- `DTG-A-E517313ADD6D9E3D` — Credentials and evidence has material activity while related capability Human trust and safety is quiet in this observation window.
 
 ## Recently disposed
 
@@ -49,8 +49,8 @@ _No explicit finding dispositions are represented in the current snapshot._
 
 ## Portfolio movement
 
-**Change units:** 820 · **Material:** 294 · **Breaking:** 53 · **Tagged releases:** 376 · **Cross-repository:** 117  
-**Duplicate representations consolidated:** 296
+**Change units:** 812 · **Material:** 290 · **Breaking:** 54 · **Tagged releases:** 363 · **Cross-repository:** 116  
+**Duplicate representations consolidated:** 300
 
 [Read the DTG Domain Brief]({{ '/domain-brief/' | relative_url }}){: .btn .btn-primary }
 
@@ -60,18 +60,18 @@ _No explicit finding dispositions are represented in the current snapshot._
 |---|---|---:|---:|
 | Human trust and safety | **Quiet this window** | 0 | 0 |
 | Relationships and naming | **Quiet this window** | 0 | 0 |
-| Credentials and evidence | **Advancing** | 9 | 5 |
-| Governed action | **Advancing strongly** | 141 | 80 |
-| Implementation and interoperability | **Advancing strongly** | 495 | 174 |
+| Credentials and evidence | **Advancing** | 7 | 4 |
+| Governed action | **Advancing strongly** | 124 | 77 |
+| Implementation and interoperability | **Advancing strongly** | 502 | 175 |
 | Portfolio coordination | **Quiet this window** | 0 | 0 |
 
 ### Leading themes
 
-- **Delivery and maintenance:** 527
-- **Credentials and proof:** 267
-- **Protocol and interoperability:** 259
-- **Security and privacy:** 182
+- **Delivery and maintenance:** 517
+- **Protocol and interoperability:** 255
+- **Credentials and proof:** 252
 - **Authority and delegation:** 176
+- **Security and privacy:** 176
 
 ### Portfolio intelligence
 
