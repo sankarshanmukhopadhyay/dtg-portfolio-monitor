@@ -31,6 +31,8 @@ Scores and bands are review signals. They do not establish the meaning, validity
 
 Every finding has a stable `fingerprint` derived from its semantic kind, repository and subject. Observation time is deliberately excluded so that the same unresolved obligation can be recognized across runs.
 
+High- or critical-significance GitHub releases without an explicit monitored cross-repository reference produce a `release_materiality` finding keyed to the GitHub release ID. Its assurance impact remains `unknown`: the release URL identifies an observed publication, not an immutable comparison baseline or a completed RAHP examination. Releases with an explicit cross-repository reference continue through the existing `material_cross_reference` finding, avoiding a second obligation for the same event. Lower-significance releases remain in the event register without an automatic review finding. A tag movement or a new release revision still requires source reconciliation; the stable release ID is an observation identity, not a source digest.
+
 The lifecycle vocabulary is:
 
 - `open`
