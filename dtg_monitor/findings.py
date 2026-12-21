@@ -117,6 +117,19 @@ def build_findings(events: list[dict[str, Any]], collection_warnings: list[dict[
                     evidence_urls=[snapshot["url"]], related_repositories=[], materiality="low", urgency="routine"))
 
     for event in activity:
+        # A material release without an explicit cross-repository reference is
+        # still a review obligation. Its tag URL is not an immutable source pin,
+        # and significance alone cannot establish assurance impact.
+        if (event.get("event_type") == "release"
+                and event.get("significance") in {"high", "critical"}
+                and not event.get("linked_repositories")):
+            findings.append(_finding(kind="release_materiality", repository=event["repository"],
+                subject=str(event.get("item_id") or event.get("event_id")),
+                title=event.get("title", ""),
+                summary="A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+                evidence_urls=_event_evidence(event), related_repositories=[],
+                materiality=event["significance"], urgency="elevated",
+                assurance_impact="unknown"))
         if event.get("linked_repositories") and event.get("significance") in {"critical", "high"}:
             impact = _assurance_impact(event)
             findings.append(_finding(kind="material_cross_reference", repository=event["repository"],

@@ -19,6 +19,7 @@ This repository is independently maintained and is not an official Trust over IP
 - stable finding fingerprints and explicit lifecycle/disposition fields;
 - a governed disposition ledger requiring authority, rationale, timestamp, and evidence for non-open findings;
 - separate **materiality**, **review urgency**, and **assurance impact** signals;
+- high/critical release review findings when a release has no cross-repository reference; these flag unknown impact and do not establish an immutable changeset or trigger a RAHP assessment;
 - deterministic capability pulse, convergence, specification/implementation alignment, and attention signals;
 - machine-addressable assertions with stable IDs, review class, metrics, and evidence URLs;
 - a decision-first DTG Domain Brief and dashboard: review now → watch → disposed → portfolio movement → raw evidence;

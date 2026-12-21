@@ -3,6 +3,30 @@ from dtg_monitor.findings import build_findings, validate_dispositions
 
 
 class FindingsTests(unittest.TestCase):
+    def test_material_release_without_cross_reference_requires_review(self):
+        event = {"repository": "OpenVTC/verifiable-trust-infrastructure", "event_type": "release",
+            "item_id": "420", "event_id": "release-420-first", "title": "vta-tee-v0.69.0",
+            "url": "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-tee-v0.69.0",
+            "significance": "critical", "linked_repositories": []}
+        finding = build_findings([event], [], dispositions=[])[0]
+        self.assertEqual("release_materiality", finding["kind"])
+        self.assertEqual("unknown", finding["assurance_impact"])
+        self.assertEqual("unreviewed", finding["review_status"])
+        self.assertEqual([event["url"]], finding["evidence_urls"])
+        # Re-publication of the same GitHub release must retain its obligation.
+        event["event_id"] = "release-420-second"
+        self.assertEqual(finding["fingerprint"], build_findings([event], [], dispositions=[])[0]["fingerprint"])
+
+    def test_release_finding_does_not_duplicate_cross_reference_or_promote_editorial(self):
+        base = {"repository": "example/repo", "event_type": "release", "item_id": "12",
+            "event_id": "release-12", "title": "v1", "url": "https://github.com/example/repo/releases/tag/v1",
+            "significance": "high", "linked_repositories": ["example/spec"]}
+        findings = build_findings([base], [], dispositions=[])
+        self.assertEqual(["material_cross_reference"], [f["kind"] for f in findings])
+        base["linked_repositories"] = []
+        base["significance"] = "low"
+        self.assertEqual([], build_findings([base], [], dispositions=[]))
+
     def test_empty_repository_is_informational(self):
         events = [{"repository": "example/empty", "event_type": "repository_snapshot", "is_empty": True,
                    "pushed_at": None, "url": "https://github.com/example/empty"}]
