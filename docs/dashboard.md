@@ -5,13 +5,13 @@ permalink: /dashboard/
 ---
 # Portfolio dashboard
 
-**Generated:** 2026-12-20T17:23:42.605375Z  
-**Evidence through:** 2026-12-20T17:02:09Z  
-**Source revision:** `9c66248bf85146ff119e3144831b834cf8695ab3` · **Collection run:** `50656111867`  
+**Generated:** 2026-12-21T02:03:32.690046Z  
+**Evidence through:** 2026-12-21T02:00:53Z  
+**Source revision:** `45d01af79e1aa57ed90ca9d4aacfb2d6643c61b3` · **Collection run:** `50711367711`  
 
 ## Review now
 
-**49 decision finding(s)** · **0 review-required assertion(s)**
+**137 decision finding(s)** · **0 review-required assertion(s)**
 
 ### Decision findings
 
@@ -27,18 +27,18 @@ permalink: /dashboard/
 | **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `9354d716fd72a2f355bd76f9` feat(vta)!: serve vta/webvh/dids/update/1.2 — list or remove the derived X-Wing key-agreement key | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3333) |
 | **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `98db28fde33bf5df8e2851d7` vta-service-v0.105.0 | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-service-v0.105.0) |
 | **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `af94febe2304bf0e44eb0c2a` fix(vta-sdk): verify attest replies against a fresh DID document; one spelling of a sign-attestation grant (#3368) | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/d6430c9cb344bf058fd202883aec8a5bba479f55) |
-| **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `b332229fc5e344429b923b65` vti-trust-task-server-v0.31.0 | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vti-trust-task-server-v0.31.0) |
 | **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `b89dbd518fb3f4c5e8efe460` vta-key-roles-v0.5.0 | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-key-roles-v0.5.0) |
+| **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `b8d5f4dcc0e69b8afd439b76` feat(vti-oob-server)!: serve auth/oob claim 0.4 and prove 0.6 so a level-2 community answers wallet sign-in (VTI-KEY-087) | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3417) |
 
 ## Watch
 
-**9 deterministic watch assertion(s)** · **39 other finding(s)**
+**9 deterministic watch assertion(s)** · **45 other finding(s)**
 
-- `DTG-A-D05B919CCB315C24` — Credentials and evidence specification and implementation are moving together in this window.
+- `DTG-A-57B972BB5EB42308` — Credentials and evidence specification and implementation are moving together in this window.
 - `DTG-A-FFA7941F751512DF` — Governed action specification and implementation are moving together in this window.
 - `DTG-A-64F3B6A244FE4B00` — Governed action specification and implementation are moving together in this window.
 - `DTG-A-8578BA8EF6670F4C` — Material movement is present on both sides of the declared supplies-evidence-to relationship.
-- `DTG-A-B30049987E5E9979` — Material movement is present on both sides of the declared exercised-by relationship.
+- `DTG-A-76C1236C804C4A71` — Material movement is present on both sides of the declared exercised-by relationship.
 - `DTG-A-589155082BE72FE3` — Material movement is present on both sides of the declared exercised-by relationship.
 - `DTG-A-73340F71F1B006B9` — Credentials and evidence has material activity while related capability Relationships and naming is quiet in this observation window.
 - `DTG-A-E517313ADD6D9E3D` — Credentials and evidence has material activity while related capability Human trust and safety is quiet in this observation window.
@@ -49,8 +49,8 @@ _No explicit finding dispositions are represented in the current snapshot._
 
 ## Portfolio movement
 
-**Change units:** 812 · **Material:** 290 · **Breaking:** 54 · **Tagged releases:** 363 · **Cross-repository:** 116  
-**Duplicate representations consolidated:** 300
+**Change units:** 825 · **Material:** 288 · **Breaking:** 56 · **Tagged releases:** 359 · **Cross-repository:** 118  
+**Duplicate representations consolidated:** 316
 
 [Read the DTG Domain Brief]({{ '/domain-brief/' | relative_url }}){: .btn .btn-primary }
 
@@ -61,17 +61,17 @@ _No explicit finding dispositions are represented in the current snapshot._
 | Human trust and safety | **Quiet this window** | 0 | 0 |
 | Relationships and naming | **Quiet this window** | 0 | 0 |
 | Credentials and evidence | **Advancing** | 7 | 4 |
-| Governed action | **Advancing strongly** | 124 | 77 |
-| Implementation and interoperability | **Advancing strongly** | 502 | 175 |
+| Governed action | **Advancing strongly** | 128 | 79 |
+| Implementation and interoperability | **Advancing strongly** | 498 | 170 |
 | Portfolio coordination | **Quiet this window** | 0 | 0 |
 
 ### Leading themes
 
-- **Delivery and maintenance:** 517
-- **Protocol and interoperability:** 255
-- **Credentials and proof:** 252
-- **Authority and delegation:** 176
+- **Delivery and maintenance:** 518
+- **Protocol and interoperability:** 252
+- **Credentials and proof:** 249
 - **Security and privacy:** 176
+- **Authority and delegation:** 172
 
 ### Portfolio intelligence
 
