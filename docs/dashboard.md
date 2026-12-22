@@ -5,13 +5,13 @@ permalink: /dashboard/
 ---
 # Portfolio dashboard
 
-**Generated:** 2026-12-21T21:09:51.635920Z  
-**Evidence through:** 2026-12-21T21:07:16Z  
-**Source revision:** `da302b7a51282589c809b10d50a1504f4f29c9b1` · **Collection run:** `50899194213`  
+**Generated:** 2026-12-22T06:50:29.249790Z  
+**Evidence through:** 2026-12-22T06:47:51Z  
+**Source revision:** `15aca3d2f25b9f535f76e1ec787853907b87ee11` · **Collection run:** `50993769913`  
 
 ## Review now
 
-**115 decision finding(s)** · **0 review-required assertion(s)**
+**114 decision finding(s)** · **0 review-required assertion(s)**
 
 ### Decision findings
 
@@ -32,14 +32,14 @@ permalink: /dashboard/
 
 ## Watch
 
-**9 deterministic watch assertion(s)** · **43 other finding(s)**
+**9 deterministic watch assertion(s)** · **44 other finding(s)**
 
-- `DTG-A-9FA135AF8A6BC05F` — Credentials and evidence specification and implementation are moving together in this window.
-- `DTG-A-2BF2ABB14CABE2B1` — Governed action specification and implementation are moving together in this window.
-- `DTG-A-2E7B4E0C34ECCB28` — Governed action specification and implementation are moving together in this window.
-- `DTG-A-835D982ECF9CE7AD` — Material movement is present on both sides of the declared supplies-evidence-to relationship.
-- `DTG-A-0190DD1A7222F7CF` — Material movement is present on both sides of the declared exercised-by relationship.
-- `DTG-A-A46BC0692D777987` — Material movement is present on both sides of the declared exercised-by relationship.
+- `DTG-A-9BCE9C5A2DB6158C` — Credentials and evidence specification and implementation are moving together in this window.
+- `DTG-A-FDD62C1C0DFC8EE8` — Governed action specification and implementation are moving together in this window.
+- `DTG-A-59CE62922BDEA5DD` — Governed action specification and implementation are moving together in this window.
+- `DTG-A-0DBD0B0072653797` — Material movement is present on both sides of the declared supplies-evidence-to relationship.
+- `DTG-A-3876E52A107ACF4B` — Material movement is present on both sides of the declared exercised-by relationship.
+- `DTG-A-C9D32CBC32466FD8` — Material movement is present on both sides of the declared exercised-by relationship.
 - `DTG-A-6896C64E2188EA35` — Credentials and evidence has material activity while related capability Relationships and naming is quiet in this observation window.
 - `DTG-A-C605A230E83767D3` — Credentials and evidence has material activity while related capability Human trust and safety is quiet in this observation window.
 
@@ -49,8 +49,8 @@ _No explicit finding dispositions are represented in the current snapshot._
 
 ## Portfolio movement
 
-**Change units:** 782 · **Material:** 272 · **Breaking:** 54 · **Tagged releases:** 321 · **Cross-repository:** 120  
-**Duplicate representations consolidated:** 312
+**Change units:** 786 · **Material:** 263 · **Breaking:** 52 · **Tagged releases:** 319 · **Cross-repository:** 121  
+**Duplicate representations consolidated:** 311
 
 [Read the DTG Domain Brief]({{ '/domain-brief/' | relative_url }}){: .btn .btn-primary }
 
@@ -61,17 +61,17 @@ _No explicit finding dispositions are represented in the current snapshot._
 | Human trust and safety | **Quiet this window** | 0 | 0 |
 | Relationships and naming | **Quiet this window** | 0 | 0 |
 | Credentials and evidence | **Advancing** | 8 | 5 |
-| Governed action | **Advancing strongly** | 130 | 80 |
-| Implementation and interoperability | **Advancing strongly** | 455 | 147 |
+| Governed action | **Advancing strongly** | 124 | 78 |
+| Implementation and interoperability | **Advancing strongly** | 445 | 141 |
 | Portfolio coordination | **Quiet this window** | 0 | 0 |
 
 ### Leading themes
 
-- **Delivery and maintenance:** 486
-- **Protocol and interoperability:** 233
-- **Credentials and proof:** 229
-- **Authority and delegation:** 173
-- **Security and privacy:** 141
+- **Delivery and maintenance:** 477
+- **Protocol and interoperability:** 229
+- **Credentials and proof:** 221
+- **Authority and delegation:** 172
+- **Transport and routing:** 139
 
 ### Portfolio intelligence
 
