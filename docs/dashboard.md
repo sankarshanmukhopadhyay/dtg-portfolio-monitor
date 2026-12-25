@@ -5,13 +5,13 @@ permalink: /dashboard/
 ---
 # Portfolio dashboard
 
-**Generated:** 2026-12-24T18:52:28.660357Z  
-**Evidence through:** 2026-12-24T18:51:20Z  
-**Source revision:** `d79d58d5c6ef1728bc7dd6267f0877a89b692033` · **Collection run:** `51647299735`  
+**Generated:** 2026-12-25T06:18:03.908718Z  
+**Evidence through:** 2026-12-25T06:15:34Z  
+**Source revision:** `bce1ece95c6f154267f37e8a7e2f9ef58f4ce48c` · **Collection run:** `51738049140`  
 
 ## Review now
 
-**74 decision finding(s)** · **0 review-required assertion(s)**
+**73 decision finding(s)** · **0 review-required assertion(s)**
 
 ### Decision findings
 
@@ -27,18 +27,18 @@ permalink: /dashboard/
 | **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `d6befb5f0bf7bca837d62ed6` feat(acl)!: replace the withdrawn hand-off with claimBy bootstrap entries (VTI-ACL-004/053/059, CLT-014/029) | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3503) |
 | **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `e121b18291ff4d8f4d55fd81` chore: release | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3490) |
 | **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `e4f6b292ff18253423f63645` feat(vti-oob-server): serve auth/oob/redeem 0.7 | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3482) |
+| **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `ea2130a52e68c4b21857c07b` feat(acl)!: transfer or suspend what a departing writer wrote (VTI-ACL-074 – 079) | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3515) |
 | **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `03533609a212538d3701cefe` vtc-audit-v0.27.0 | unknown | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vtc-audit-v0.27.0) |
-| **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `0690e0a9eff68ced97d86ca8` vta-service-v0.107.0 | unknown | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-service-v0.107.0) |
 
 ## Watch
 
-**9 deterministic watch assertion(s)** · **34 other finding(s)**
+**9 deterministic watch assertion(s)** · **35 other finding(s)**
 
-- `DTG-A-94E7207DF41D9F22` — Credentials and evidence specification and implementation are moving together in this window.
+- `DTG-A-49F2E1E1EBD4CBAD` — Credentials and evidence specification and implementation are moving together in this window.
 - `DTG-A-9C271E4BDBB8726B` — Governed action specification and implementation are moving together in this window.
-- `DTG-A-4A29F58B6CFA04EE` — Governed action specification and implementation are moving together in this window.
+- `DTG-A-E3F98362BC822BBB` — Governed action specification and implementation are moving together in this window.
 - `DTG-A-4EC3D4BBB35A4C63` — Material movement is present on both sides of the declared supplies-evidence-to relationship.
-- `DTG-A-9F71244640245A9A` — Material movement is present on both sides of the declared exercised-by relationship.
+- `DTG-A-B503DF901BEF0DD5` — Material movement is present on both sides of the declared exercised-by relationship.
 - `DTG-A-5BC81EDC13318950` — Material movement is present on both sides of the declared exercised-by relationship.
 - `DTG-A-7B4DBF31BC8E598E` — Credentials and evidence has material activity while related capability Relationships and naming is quiet in this observation window.
 - `DTG-A-0713E983488B1357` — Credentials and evidence has material activity while related capability Human trust and safety is quiet in this observation window.
@@ -49,8 +49,8 @@ _No explicit finding dispositions are represented in the current snapshot._
 
 ## Portfolio movement
 
-**Change units:** 634 · **Material:** 191 · **Breaking:** 36 · **Tagged releases:** 204 · **Cross-repository:** 85  
-**Duplicate representations consolidated:** 257
+**Change units:** 617 · **Material:** 191 · **Breaking:** 41 · **Tagged releases:** 176 · **Cross-repository:** 87  
+**Duplicate representations consolidated:** 268
 
 [Read the DTG Domain Brief]({{ '/domain-brief/' | relative_url }}){: .btn .btn-primary }
 
@@ -61,17 +61,17 @@ _No explicit finding dispositions are represented in the current snapshot._
 | Human trust and safety | **Quiet this window** | 0 | 0 |
 | Relationships and naming | **Quiet this window** | 0 | 0 |
 | Credentials and evidence | **Advancing** | 6 | 3 |
-| Governed action | **Advancing strongly** | 52 | 27 |
-| Implementation and interoperability | **Advancing strongly** | 324 | 108 |
+| Governed action | **Advancing strongly** | 62 | 33 |
+| Implementation and interoperability | **Advancing strongly** | 288 | 100 |
 | Portfolio coordination | **Quiet this window** | 0 | 0 |
 
 ### Leading themes
 
-- **Delivery and maintenance:** 381
-- **Protocol and interoperability:** 179
-- **Authority and delegation:** 160
-- **Credentials and proof:** 154
-- **Transport and routing:** 127
+- **Delivery and maintenance:** 394
+- **Protocol and interoperability:** 178
+- **Credentials and proof:** 160
+- **Authority and delegation:** 158
+- **Transport and routing:** 130
 
 ### Portfolio intelligence
 

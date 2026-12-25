@@ -1,0 +1,2560 @@
+[
+  {
+    "finding_id": "1051f0c6d1d6282764bd",
+    "fingerprint": "1051f0c6d1d6282764bd0e20",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "feat(vta-service)!: refuse key changes that strand a holder outside the VTA (VTI-KEY-230, VTI-KEY-231, VTI-KEY-233)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3425",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/8eebfa1a28dc4a1458d401aa6db9f08b65583cd7"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "25c0e983c05e649f9370",
+    "fingerprint": "25c0e983c05e649f9370f2a9",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "fix(approvals)!: scoped approval rules, approver authority, witness-change caps (VTI-APV-001/006/009, KEY-182, KEY-199)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3502",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/599d922602345afa89e357534c0e44a5e69d3381"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "268e6a46d02ed1aaa409",
+    "fingerprint": "268e6a46d02ed1aaa409f24d",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "feat(vta-service)!: context-secrets-release, the authorization layer for vta/contexts/secrets 2.0 (VTI-CTX-030 – 037)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3476",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/ffcc443b9191d3a2afb824cc6fff340f483ff1b7"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf",
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "81d2a2d4d953dfae9caf",
+    "fingerprint": "81d2a2d4d953dfae9caf7228",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "fix(vti-oob-server)!: tell a decline reason only after the approver approved",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3477",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/55315495e927a0bdb11ee3441fb321f2af7fcc84"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf",
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "820948c74844a95304ba",
+    "fingerprint": "820948c74844a95304ba628b",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "feat!: accept level-2 approvals signed for authentication (grant 0.5, approve-response 0.8, decision 0.3)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3464",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/9184e9551b3edbdc950b6a962ab919743bc1f53d"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "b8d5f4dcc0e69b8afd43",
+    "fingerprint": "b8d5f4dcc0e69b8afd439b76",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "feat(vti-oob-server)!: serve auth/oob claim 0.4 and prove 0.6 so a level-2 community answers wallet sign-in (VTI-KEY-087)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3417",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/b8837781e75864ebb0e829b0c19fb35b0fa915e1"
+    ],
+    "related_repositories": [
+      "OpenVTC/verifiable-trust-network"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "c0b0108087d051c9a024",
+    "fingerprint": "c0b0108087d051c9a024103a",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "feat(vta-service)!: attestation grants on initiator entries, bounded by their writing entry (VTI-ACL-111, VTI-ACL-112)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3419",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/a9de1a68fade8e65b8b124071742fcc42e6947bb"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf",
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "d6befb5f0bf7bca837d6",
+    "fingerprint": "d6befb5f0bf7bca837d62ed6",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "feat(acl)!: replace the withdrawn hand-off with claimBy bootstrap entries (VTI-ACL-004/053/059, CLT-014/029)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3503",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/7b2a691385101a56845d61f912d224d1c4487900"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf",
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "e121b18291ff4d8f4d55",
+    "fingerprint": "e121b18291ff4d8f4d55fd81",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "chore: release",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3490",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3446",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3414",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3411",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3409",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3395",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/34414d8fc5a6245d402cc373e9427a6c9eb09336",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/8a7971b6ed0183a462f5d0928a6926917d98ab13",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/9f976f14a1f40b0415985f6f26141dc7ba300552",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/938536080091eaadcb0c11e849d998c284b62e0b",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/f37b4a7757a87cb043f6d642872f6be4b8623462"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf",
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "e4f6b292ff18253423f6",
+    "fingerprint": "e4f6b292ff18253423f63645",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "feat(vti-oob-server): serve auth/oob/redeem 0.7",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3482",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/a4f202fac3f6c7671d469ff518a3323da6715069"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "ea2130a52e68c4b21857",
+    "fingerprint": "ea2130a52e68c4b21857c07b",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "feat(acl)!: transfer or suspend what a departing writer wrote (VTI-ACL-074 – 079)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3515"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "03533609a212538d3701",
+    "fingerprint": "03533609a212538d3701cefe",
+    "kind": "release_materiality",
+    "severity": "critical",
+    "materiality": "critical",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vtc-audit-v0.27.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vtc-audit-v0.27.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "2e7ec6fc42d05f97e206",
+    "fingerprint": "2e7ec6fc42d05f97e206559f",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vta-key-roles-v0.10.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-key-roles-v0.10.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "3b8e09cc335907153525",
+    "fingerprint": "3b8e09cc335907153525b8ed",
+    "kind": "release_materiality",
+    "severity": "critical",
+    "materiality": "critical",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vta-keys-v0.72.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-keys-v0.72.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "4bf67ef504ad67db405f",
+    "fingerprint": "4bf67ef504ad67db405fb69e",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vta-hcp-client-v0.13.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-hcp-client-v0.13.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "51241b55fdbb0aecd76d",
+    "fingerprint": "51241b55fdbb0aecd76d95fc",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vta-keyspaces-v0.66.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-keyspaces-v0.66.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "54c894cb5b60859de78c",
+    "fingerprint": "54c894cb5b60859de78c691b",
+    "kind": "release_materiality",
+    "severity": "critical",
+    "materiality": "critical",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vta-keyspaces-v0.65.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-keyspaces-v0.65.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "5f18911dd27ef122c20a",
+    "fingerprint": "5f18911dd27ef122c20a0d49",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vti-specs-core-v0.17.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vti-specs-core-v0.17.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "6dc3827e804723339f1a",
+    "fingerprint": "6dc3827e804723339f1a4e41",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vtc-client-v0.73.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vtc-client-v0.73.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "7399fe43edc4ad959787",
+    "fingerprint": "7399fe43edc4ad95978716bd",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vti-specs-core-v0.18.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vti-specs-core-v0.18.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "73fc9752564982b853de",
+    "fingerprint": "73fc9752564982b853de75c1",
+    "kind": "release_materiality",
+    "severity": "critical",
+    "materiality": "critical",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vti-common-v0.94.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vti-common-v0.94.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "81072eb02d7568bfd5ba",
+    "fingerprint": "81072eb02d7568bfd5baeec5",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vtc-audit-v0.28.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vtc-audit-v0.28.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "84ea9fdb73cd0c80f0f6",
+    "fingerprint": "84ea9fdb73cd0c80f0f6719a",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vta-sdk-v0.116.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-sdk-v0.116.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "872a3bcee47498d075fa",
+    "fingerprint": "872a3bcee47498d075fa8012",
+    "kind": "release_materiality",
+    "severity": "critical",
+    "materiality": "critical",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vtc-service-v0.58.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vtc-service-v0.58.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "872ace0f39633b61c1dd",
+    "fingerprint": "872ace0f39633b61c1dd7691",
+    "kind": "release_materiality",
+    "severity": "critical",
+    "materiality": "critical",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vta-keyspaces-v0.68.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-keyspaces-v0.68.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "8b034e113b13bc51f4dd",
+    "fingerprint": "8b034e113b13bc51f4dd9c53",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vti-specs-vta-v0.26.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vti-specs-vta-v0.26.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "91e3ed8ff209002fc638",
+    "fingerprint": "91e3ed8ff209002fc638ffe4",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "cnm-cli-v0.83.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/cnm-cli-v0.83.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "92ecf9520ab8ed4dfd4b",
+    "fingerprint": "92ecf9520ab8ed4dfd4b20aa",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "cnm-cli-v0.84.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/cnm-cli-v0.84.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "936736064596fa6ad567",
+    "fingerprint": "936736064596fa6ad567ad87",
+    "kind": "release_materiality",
+    "severity": "critical",
+    "materiality": "critical",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vtc-service-v0.55.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vtc-service-v0.55.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "937eb5d3136035e55fe2",
+    "fingerprint": "937eb5d3136035e55fe24a19",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vti-specs-rooms-v0.17.1",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vti-specs-rooms-v0.17.1"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "a2eb9488e7ddc2057c09",
+    "fingerprint": "a2eb9488e7ddc2057c099de2",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vta-service-v0.109.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-service-v0.109.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "a3548b88e1a9e8c772e3",
+    "fingerprint": "a3548b88e1a9e8c772e37665",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vtc-service-v0.56.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vtc-service-v0.56.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "a4b05ca9061c705f2d38",
+    "fingerprint": "a4b05ca9061c705f2d383532",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vta-cli-common-v0.89.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-cli-common-v0.89.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "b999d17869275bf43973",
+    "fingerprint": "b999d17869275bf43973d53a",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vta-service-v0.108.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-service-v0.108.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "bb7c3ea7e17fca26a703",
+    "fingerprint": "bb7c3ea7e17fca26a7035aca",
+    "kind": "release_materiality",
+    "severity": "critical",
+    "materiality": "critical",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vta-keyspaces-v0.67.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-keyspaces-v0.67.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "bd4a2d398588ed1c24ae",
+    "fingerprint": "bd4a2d398588ed1c24ae0227",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vti-oob-server-v0.37.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vti-oob-server-v0.37.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "bdc7a8e0ecf7b8c47bd4",
+    "fingerprint": "bdc7a8e0ecf7b8c47bd44163",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vti-specs-vtc-v0.18.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vti-specs-vtc-v0.18.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "c24c4ea676c56b958850",
+    "fingerprint": "c24c4ea676c56b95885095c2",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "cnm-cli-v0.85.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/cnm-cli-v0.85.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "c31badca03a529ef2bb5",
+    "fingerprint": "c31badca03a529ef2bb508c2",
+    "kind": "release_materiality",
+    "severity": "critical",
+    "materiality": "critical",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vta-sdk-v0.118.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-sdk-v0.118.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "cb85b3ef4eb878167ec8",
+    "fingerprint": "cb85b3ef4eb878167ec8e298",
+    "kind": "release_materiality",
+    "severity": "critical",
+    "materiality": "critical",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vta-tee-v0.69.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-tee-v0.69.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "d55ba6764531a3cfe6c5",
+    "fingerprint": "d55ba6764531a3cfe6c5758d",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vti-specs-vtc-v0.19.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vti-specs-vtc-v0.19.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "d8a7100f013480475e87",
+    "fingerprint": "d8a7100f013480475e8724dd",
+    "kind": "release_materiality",
+    "severity": "critical",
+    "materiality": "critical",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vta-webvh-v0.67.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-webvh-v0.67.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "dd5d43162a7aef4f99ad",
+    "fingerprint": "dd5d43162a7aef4f99ad02e5",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "pnm-cli-v0.87.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/pnm-cli-v0.87.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "dd7b384c31e0c236be0e",
+    "fingerprint": "dd7b384c31e0c236be0ee586",
+    "kind": "release_materiality",
+    "severity": "critical",
+    "materiality": "critical",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vta-service-v0.111.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-service-v0.111.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "ded1c16cebf9905e46a1",
+    "fingerprint": "ded1c16cebf9905e46a102e4",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "pnm-cli-v0.88.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/pnm-cli-v0.88.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "fcdaecde9d6e95c2e5cf",
+    "fingerprint": "fcdaecde9d6e95c2e5cf3f80",
+    "kind": "release_materiality",
+    "severity": "critical",
+    "materiality": "critical",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vta-tee-v0.68.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-tee-v0.68.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "ffa91baee06e7926489e",
+    "fingerprint": "ffa91baee06e7926489e9d3d",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vtc-audit-v0.26.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vtc-audit-v0.26.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "34384413a9c5ed860f56",
+    "fingerprint": "34384413a9c5ed860f567a02",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "OpenVTC/verifiable-trust-network",
+    "title": "chore(deps): Bump vti-vtn from 0.27.0 to 0.30.0",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-network/pull/64"
+    ],
+    "related_repositories": [
+      "OpenVTC/verifiable-trust-infrastructure"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "5db5cadc7df924716dc3",
+    "fingerprint": "5db5cadc7df924716dc37c14",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "OpenVTC/verifiable-trust-network",
+    "title": "chore(deps): Bump trust-tasks-rs from 0.44.9 to 0.46.0",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-network/pull/65"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf",
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "cde661c1bafae7fc5205",
+    "fingerprint": "cde661c1bafae7fc5205199d",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "OpenVTC/verifiable-trust-network",
+    "title": "chore(deps): Bump trust-tasks-rs from 0.44.9 to 0.45.0",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-network/pull/61"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "978a047278856b22a836",
+    "fingerprint": "978a047278856b22a8364b7f",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "OpenVTC/vta-agent-memory",
+    "title": "chore(deps): Bump vta-sdk from 0.103.0 to 0.109.0",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/vta-agent-memory/pull/95"
+    ],
+    "related_repositories": [
+      "OpenVTC/verifiable-trust-infrastructure"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "39e3c09678324a1fe15a",
+    "fingerprint": "39e3c09678324a1fe15a0ced",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "spec(auth/oob/redeem): 0.7 lets a declined login say, after approval, that the approver is not an administrator",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1656",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/5c87d7085f56b107e0bfddf2fd3679861c27bca0"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "8b97391ef25e9e26c49b",
+    "fingerprint": "8b97391ef25e9e26c49b5040",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "spec: approvers sign for authentication (auth/oob/grant 0.5, respond 0.5, approve-response 0.8, task-consent/decision 0.3, vault/sign-trust-task 0.4)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1652",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/ee9521aaccb94900487fb2199ea1feb4518172ed"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "a621333ebea43115def5",
+    "fingerprint": "a621333ebea43115def545b8",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "chore(deps): Bump the cargo group across 1 directory with 11 updates",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1678",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/3a7f1af8292232cf6c08532304fe90efaefd848a"
+    ],
+    "related_repositories": [
+      "OpenVTC/dtg-credentials",
+      "OpenVTC/openvtc",
+      "OpenVTC/predicate-credential-system",
+      "OpenVTC/rp-sdk-js",
+      "OpenVTC/verifiable-git-infrastructure",
+      "OpenVTC/verifiable-trust-infrastructure",
+      "OpenVTC/vta-agent-memory",
+      "OpenVTC/vta-browser-plugin",
+      "OpenVTC/vti-push-gateway"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "efb29054701136f8e620",
+    "fingerprint": "efb29054701136f8e620e26c",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "spec(vta/dids): keys held outside the VTA — key owner, holder of record, deliver first, overlap, offline last-key revoke",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1646",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/a311e14c576b3f7fa2072d6757353e23a4ab1694"
+    ],
+    "related_repositories": [
+      "OpenVTC/verifiable-trust-infrastructure",
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "f53452a3905e18a1c35f",
+    "fingerprint": "f53452a3905e18a1c35f7f30",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "spec(vta/dids/attest): admit a DID-qualified sign-attestation grant on an initiator entry (VTI-ACL-111)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1642",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/51283b1a70f688eadf1684e65e21e1bef0df268d"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "03a1433187233c3bdf9a",
+    "fingerprint": "03a1433187233c3bdf9a19b2",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "trust-tasks-v0.52.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-v0.52.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "1be8952b2614eb8d3c0d",
+    "fingerprint": "1be8952b2614eb8d3c0dd3af",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "trust-tasks-didcomm-v1-v0.51.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-didcomm-v1-v0.51.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "28b4ebb6da50c9ab518a",
+    "fingerprint": "28b4ebb6da50c9ab518a7a80",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "trust-tasks-proof-v0.51.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-proof-v0.51.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "4bec19c65d31544de9f5",
+    "fingerprint": "4bec19c65d31544de9f56444",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "trust-tasks-rs-v0.48.2",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-rs-v0.48.2"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "588435e0e33939103d85",
+    "fingerprint": "588435e0e33939103d85e523",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "trust-tasks-rs-v0.48.1",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-rs-v0.48.1"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "8c2ab237707722474c6e",
+    "fingerprint": "8c2ab237707722474c6e6641",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "trust-tasks-didcomm-v0.51.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-didcomm-v0.51.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "92b69d2fa0769f10d73d",
+    "fingerprint": "92b69d2fa0769f10d73d6439",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "trust-tasks-capability-client-v0.49.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-capability-client-v0.49.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "b9281aefc2633d4fe34f",
+    "fingerprint": "b9281aefc2633d4fe34ff947",
+    "kind": "release_materiality",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "trust-tasks-tsp-v0.51.0",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-tsp-v0.51.0"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "d4c955d476f74888d01b",
+    "fingerprint": "d4c955d476f74888d01b8c83",
+    "kind": "release_materiality",
+    "severity": "critical",
+    "materiality": "critical",
+    "urgency": "elevated",
+    "assurance_impact": "unknown",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "trust-tasks-rs-v0.48.3",
+    "summary": "A high-significance release needs a source-pinned changeset and assurance-impact review; release metadata alone does not establish reassessment or PASS.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-rs-v0.48.3"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "1a694f7628b2ff1b1c45",
+    "fingerprint": "1a694f7628b2ff1b1c451184",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "trustoverip/dtgwg-vti-spec",
+    "title": "spec(contexts): services own a subtree, authority grows down only; key-agreement-only release (VTI-CTX-039 – VTI-CTX-045, VTI-KEY-152)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-vti-spec/pull/227",
+      "https://github.com/trustoverip/dtgwg-vti-spec/commit/d4fc0146379530360f94ea8f7e8c69226953eb82"
+    ],
+    "related_repositories": [
+      "OpenVTC/verifiable-trust-infrastructure"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "2c59fbd47a5bf95f7ec9",
+    "fingerprint": "2c59fbd47a5bf95f7ec9354f",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "trustoverip/dtgwg-vti-spec",
+    "title": "register: record administrative standing accepted as approve authority (VTI-APV-006)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-vti-spec/pull/224",
+      "https://github.com/trustoverip/dtgwg-vti-spec/commit/5884f3d9943124cb45dc0d010349ec445ab44e37"
+    ],
+    "related_repositories": [
+      "OpenVTC/verifiable-trust-infrastructure"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "42ccce425b0afe262f2c",
+    "fingerprint": "42ccce425b0afe262f2c7fd9",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "trustoverip/dtgwg-vti-spec",
+    "title": "spec(keys): make-before-break for keys held outside the key owner (VTI-KEY-226 – VTI-KEY-233, VTI-VTA-063, VTI-VTA-064)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-vti-spec/pull/202",
+      "https://github.com/trustoverip/dtgwg-vti-spec/commit/cf06992f0535b50a76a3daa63a5d2785e91e93e8"
+    ],
+    "related_repositories": [
+      "OpenVTC/verifiable-trust-infrastructure"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "6e33198e2ad7d6c822a6",
+    "fingerprint": "6e33198e2ad7d6c822a60a31",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "trustoverip/dtgwg-vti-spec",
+    "title": "spec(contexts): release one context's secrets under an entry-bound capability (VTI-CTX-030 – VTI-CTX-037)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-vti-spec/pull/211",
+      "https://github.com/trustoverip/dtgwg-vti-spec/commit/8e98f69ab73e3007e5460e1e45696f2523ee5b4f"
+    ],
+    "related_repositories": [
+      "OpenVTC/verifiable-trust-infrastructure",
+      "trustoverip/dtgwg-trust-tasks-tf"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "9a2a49dcc5590af0b078",
+    "fingerprint": "9a2a49dcc5590af0b078bd08",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "trustoverip/dtgwg-vti-spec",
+    "title": "spec: align with the draft Trust Task registry and framework versions (step-up, voting, events, booking, operations, Appendix J)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-vti-spec/pull/223",
+      "https://github.com/trustoverip/dtgwg-vti-spec/commit/2948ec9e6b202f80c6b9089b957b6b5e6830246c"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-spec",
+      "trustoverip/dtgwg-trust-tasks-tf"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "b67771ce7e31984afd56",
+    "fingerprint": "b67771ce7e31984afd567ce2",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "trustoverip/dtgwg-vti-spec",
+    "title": "spec(approvals): single-administrator mode may bring a room purge forward on the requester's bound step-up (VTI-APV-025)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-vti-spec/pull/198",
+      "https://github.com/trustoverip/dtgwg-vti-spec/commit/c0d2a326224ab808693ffec5f4d75d7cae217223"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "df506aed78d297f5b843",
+    "fingerprint": "df506aed78d297f5b843ce4c",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "trustoverip/dtgwg-vti-spec",
+    "title": "spec(acl): admit a DID-qualified sign-attestation grant on an initiator entry (VTI-ACL-111, VTI-ACL-112)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-vti-spec/pull/200",
+      "https://github.com/trustoverip/dtgwg-vti-spec/commit/4f0a34b48eef612e8d8851e591f6a793e7893ffb"
+    ],
+    "related_repositories": [
+      "OpenVTC/verifiable-trust-infrastructure",
+      "trustoverip/dtgwg-trust-tasks-tf"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "e825a97dd5b8e02e1919",
+    "fingerprint": "e825a97dd5b8e02e1919015c",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "elevated",
+    "assurance_impact": "potentially-breaking",
+    "repository": "trustoverip/dtgwg-vti-spec",
+    "title": "spec(keys): an approver at level 2 signs its decision with its operational key (VTI-KEY-089, VTI-KEY-234, VTI-KEY-235)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-vti-spec/pull/206",
+      "https://github.com/trustoverip/dtgwg-vti-spec/commit/168c44f80d4cfdaf15fb3412ce8638f3e9857edd"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "40ac3163d5d0dac6969c",
+    "fingerprint": "40ac3163d5d0dac6969c9851",
+    "kind": "stale_repository",
+    "severity": "low",
+    "materiality": "low",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "OpenVTC/probablistic-sampling-for-connection-vcs",
+    "title": "No repository push for 134 days",
+    "summary": "The latest recorded push is 134 days old. Review whether the repository is dormant, transitional, or intentionally stable.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/probablistic-sampling-for-connection-vcs"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "100dbaecd33d28230b7a",
+    "fingerprint": "100dbaecd33d28230b7aaa6c",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "docs(design): make-before-break DID key changes across the stack",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3422",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/72008568c6a683959036818759bc7c85b2515eb7"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf",
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "3097a73a62f0b4e7087c",
+    "fingerprint": "3097a73a62f0b4e7087c1ef1",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vtc-service-v0.57.0",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vtc-service-v0.57.0"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf",
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "3f7c3c9c741bb9bcd12e",
+    "fingerprint": "3f7c3c9c741bb9bcd12e44fd",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "fix(vtc): answer a step-up hand-off only to its subject, without spending it for anyone else (VTI-LNK-126/129)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3500"
+    ],
+    "related_repositories": [
+      "OpenVTC/vta-browser-plugin"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "67e227ed765dda07c2f0",
+    "fingerprint": "67e227ed765dda07c2f0c4f9",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "fix(vta)!: harden ACL bootstrap, step-up writes and auth challenges (VTI-ACL-059, ACL-053, SES-005/007, AUD-001, LNK-145)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3499",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/0ea56fb8d9d74642fe9c3973ece930c4ec88f2df"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "88379ddc78417d1170c5",
+    "fingerprint": "88379ddc78417d1170c52989",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "feat(vta-service): serve vault/sign-trust-task/0.4 with item-7a user verification",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3467",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/a005f7c674f20b6d4cbcf63246c0f8ee7914c759"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf",
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "8a7923f78ffcf20d32fb",
+    "fingerprint": "8a7923f78ffcf20d32fb4020",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vti-common-v0.93.0",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vti-common-v0.93.0"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf",
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "900ff6daeaaa6acdb0c9",
+    "fingerprint": "900ff6daeaaa6acdb0c92f36",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "fix(vtc): community privacy and booking conformance (VTI-EVT-250/262/296/005, BDG-033, RES-014/020, BKG-051)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3497",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/dfa07ad1df6a7ce6bdb42bfcc5c7e1c1d3c4955e"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "9777544cabb24a60d739",
+    "fingerprint": "9777544cabb24a60d739bd25",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vta-sdk-v0.117.0",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-sdk-v0.117.0"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf",
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "b059f8f38534593aaf8f",
+    "fingerprint": "b059f8f38534593aaf8f513b",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "feat(vta): name approve-response 0.8 beside 0.7 in the disclosure step-up refusal (VTI-KEY-089)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3505"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "c58e28301577be4590a5",
+    "fingerprint": "c58e28301577be4590a59f50",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vta-cli-common-v0.90.0",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-cli-common-v0.90.0"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf",
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "cb7eeb542b4ac93bbf77",
+    "fingerprint": "cb7eeb542b4ac93bbf77b4ff",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "pnm-cli-v0.89.0",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/pnm-cli-v0.89.0"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf",
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "d73969acb74c244ad1f8",
+    "fingerprint": "d73969acb74c244ad1f89088",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "vta-service-v0.110.0",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-service-v0.110.0"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf",
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "ebe92cb83129199e801b",
+    "fingerprint": "ebe92cb83129199e801b66f7",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "OpenVTC/verifiable-trust-infrastructure",
+    "title": "feat(vtc): serve auth/step-up/requests/show 0.2 (VTI-LNK-129)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3501",
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/93d08f9a42d296281c156caffe08616e68815b48"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "93b8506806abd317e9d2",
+    "fingerprint": "93b8506806abd317e9d2ecb3",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "OpenVTC/vta-browser-plugin",
+    "title": "chore(deps-dev): Bump @openvtc/trust-tasks-gen from 0.1.3 to 0.2.5",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/vta-browser-plugin/pull/513"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "c6ac42de228ffed708e1",
+    "fingerprint": "c6ac42de228ffed708e1d496",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "OpenVTC/vta-browser-plugin",
+    "title": "fix(step-up): read a step-up hand-off signed as its subject (VTI-LNK-126/129)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/OpenVTC/vta-browser-plugin/pull/516"
+    ],
+    "related_repositories": [
+      "OpenVTC/verifiable-trust-infrastructure"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "908cfc17633e5849778e",
+    "fingerprint": "908cfc17633e5849778e2b76",
+    "kind": "stale_repository",
+    "severity": "low",
+    "materiality": "low",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-agent-names-tf",
+    "title": "No repository push for 275 days",
+    "summary": "The latest recorded push is 275 days old. Review whether the repository is dormant, transitional, or intentionally stable.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-agent-names-tf"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "c11e870167182aa488cd",
+    "fingerprint": "c11e870167182aa488cdc0b7",
+    "kind": "stale_repository",
+    "severity": "low",
+    "materiality": "low",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-cred-tf",
+    "title": "No repository push for 128 days",
+    "summary": "The latest recorded push is 128 days old. Review whether the repository is dormant, transitional, or intentionally stable.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-cred-tf"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "4715d39a5806877e3139",
+    "fingerprint": "4715d39a5806877e3139b5bd",
+    "kind": "stale_repository",
+    "severity": "low",
+    "materiality": "low",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-rcards-tf",
+    "title": "No repository push for 148 days",
+    "summary": "The latest recorded push is 148 days old. Review whether the repository is dormant, transitional, or intentionally stable.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-rcards-tf"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "051304515915f00a6791",
+    "fingerprint": "051304515915f00a67910f0a",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "feat(acl, auth): AclEntry 0.5 (claimBy, delegator, redelegate, writer departure), swap-key 0.3, revoke 0.4, step-up show 0.2, challenge 0.2",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1663",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/aca95b5d46359bcb8e911fc10607ebcf5c218354"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "31018b188d8d2e62678c",
+    "fingerprint": "31018b188d8d2e62678cadf4",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "feat(ceremonies): shared-connect/0.1, connecting two people across apps",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1611",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/988d61525a429764f0e6303436f5850797188396"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "32ccc5896754177f296d",
+    "fingerprint": "32ccc5896754177f296d1e1a",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "spec(vtc/rooms/community/remove): single-administrator mode brings a removal forward on the requester's step-up (VTI-APV-025)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1640",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/e6d6c399bceb94ad40ce71965892437bd9b2c763"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "46b0993babb804180986",
+    "fingerprint": "46b0993babb804180986fb2f",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "feat(voting, vtc, vta): VTI voting privacy (projection digest, commit-reveal, crowd floor, hourly batches) and community/booking task versions",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1664",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/97b2bb7b3fcc56217e549fd305f543a1dc66ae56"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "72366ad5105fb6e1d9a3",
+    "fingerprint": "72366ad5105fb6e1d9a32639",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "spec(vta/dids): define a retiring key's hold and holdUntil; a removed messaging key goes to its holder of record alone, for decryption only",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1666"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "76a735e69bfb0b1c3db7",
+    "fingerprint": "76a735e69bfb0b1c3db7db1b",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "feat(spec): add the framework 0.8.0 envelope and make it current",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1665",
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/1922d158322d327014cdc89c9126f8cabac577d5"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "7b4be99243fff3302463",
+    "fingerprint": "7b4be99243fff33024631434",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "feat(hcp/grants/vta-answer): the VTA's signed answer to a site's \"which VTA?\" code (0.1, draft)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1655"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "eaceb10b768d836cf5ac",
+    "fingerprint": "eaceb10b768d836cf5ac385f",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-trust-tasks-tf",
+    "title": "trust-tasks-rs-v0.49.0",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-rs-v0.49.0"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-vti-spec"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "34c52d30e50196266716",
+    "fingerprint": "34c52d30e5019626671616ce",
+    "kind": "stale_repository",
+    "severity": "low",
+    "materiality": "low",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-ux-tf",
+    "title": "No repository push for 154 days",
+    "summary": "The latest recorded push is 154 days old. Review whether the repository is dormant, transitional, or intentionally stable.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-ux-tf"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "f95324f883d8353cc330",
+    "fingerprint": "f95324f883d8353cc3306802",
+    "kind": "stale_repository",
+    "severity": "low",
+    "materiality": "low",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-vds-tf",
+    "title": "No repository push for 148 days",
+    "summary": "The latest recorded push is 148 days old. Review whether the repository is dormant, transitional, or intentionally stable.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-vds-tf"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "94a0e7a6d3bc9b6fefee",
+    "fingerprint": "94a0e7a6d3bc9b6fefee20f9",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-vti-spec",
+    "title": "spec(approvals): define how a node applies an entry's step-up requirement (VTI-APV-026)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-vti-spec/pull/225",
+      "https://github.com/trustoverip/dtgwg-vti-spec/commit/2417ad3b10a4216b53415732ec8d720439ee07da"
+    ],
+    "related_repositories": [
+      "OpenVTC/verifiable-trust-infrastructure",
+      "trustoverip/dtgwg-trust-tasks-tf"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "94e7bf30ca2136194058",
+    "fingerprint": "94e7bf30ca2136194058980e",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-vti-spec",
+    "title": "register: record the level-2 status-list staleness window against VTI-MEM-030 (F.6)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-vti-spec/pull/204"
+    ],
+    "related_repositories": [
+      "OpenVTC/verifiable-trust-infrastructure"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "a3f0d6da3c9d9273896d",
+    "fingerprint": "a3f0d6da3c9d9273896d5e6a",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-vti-spec",
+    "title": "spec(voting): small group votes, for groups below the crowd floor (VTI-VOT-067)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-vti-spec/pull/231",
+      "https://github.com/trustoverip/dtgwg-vti-spec/commit/478a664a5a21f4e5fe72f5ab73673dfdf3cd90ab"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "f42c129127987c717904",
+    "fingerprint": "f42c129127987c717904501a",
+    "kind": "material_cross_reference",
+    "severity": "high",
+    "materiality": "high",
+    "urgency": "routine",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-vti-spec",
+    "title": "spec(register): record the sign-in decline reasons VTI sends outside the auth/oob definitions (VTI-OPS-030, VTI-OPS-035)",
+    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-vti-spec/pull/208",
+      "https://github.com/trustoverip/dtgwg-vti-spec/commit/1b1ee6526c5860258a0a6c8298b26549265f7283"
+    ],
+    "related_repositories": [
+      "trustoverip/dtgwg-trust-tasks-tf"
+    ],
+    "state": "open",
+    "review_status": "unreviewed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "a708c081a7b9061e544c",
+    "fingerprint": "a708c081a7b9061e544c0f1f",
+    "kind": "empty_repository",
+    "severity": "informational",
+    "materiality": "informational",
+    "urgency": "informational",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-rcards-tf",
+    "title": "Repository has no commits",
+    "summary": "GitHub reports that the repository is empty. This is a valid lifecycle condition, not a collection failure.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-rcards-tf"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "observed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  },
+  {
+    "finding_id": "574fb2bcaa465e59eb1e",
+    "fingerprint": "574fb2bcaa465e59eb1e7792",
+    "kind": "empty_repository",
+    "severity": "informational",
+    "materiality": "informational",
+    "urgency": "informational",
+    "assurance_impact": "none",
+    "repository": "trustoverip/dtgwg-ux-tf",
+    "title": "Repository has no commits",
+    "summary": "GitHub reports that the repository is empty. This is a valid lifecycle condition, not a collection failure.",
+    "evidence_urls": [
+      "https://github.com/trustoverip/dtgwg-ux-tf"
+    ],
+    "related_repositories": [],
+    "state": "open",
+    "review_status": "observed",
+    "authority": null,
+    "disposition": null,
+    "related_findings": [],
+    "successor_finding": null
+  }
+]
