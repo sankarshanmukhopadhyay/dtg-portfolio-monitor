@@ -5,13 +5,13 @@ permalink: /dashboard/
 ---
 # Portfolio dashboard
 
-**Generated:** 2026-12-25T18:47:23.343371Z  
-**Evidence through:** 2026-12-25T17:43:01Z  
-**Source revision:** `3d3f1875026973138f25784e6f4e0b16b46003fd` · **Collection run:** `51831354828`  
+**Generated:** 2026-12-26T06:05:55.129986Z  
+**Evidence through:** 2026-12-26T06:01:44Z  
+**Source revision:** `8b6cff545126cdf77597922bf4edbaff70b3caec` · **Collection run:** `51906689166`  
 
 ## Review now
 
-**75 decision finding(s)** · **0 review-required assertion(s)**
+**71 decision finding(s)** · **0 review-required assertion(s)**
 
 ### Decision findings
 
@@ -32,16 +32,16 @@ permalink: /dashboard/
 
 ## Watch
 
-**9 deterministic watch assertion(s)** · **35 other finding(s)**
+**9 deterministic watch assertion(s)** · **34 other finding(s)**
 
-- `DTG-A-296ADDAD197D2EC5` — Credentials and evidence specification and implementation are moving together in this window.
-- `DTG-A-5EA729CF87917003` — Governed action specification and implementation are moving together in this window.
-- `DTG-A-6C268A55BF6DDBAF` — Governed action specification and implementation are moving together in this window.
-- `DTG-A-978EBC9D4381661D` — Material movement is present on both sides of the declared supplies-evidence-to relationship.
-- `DTG-A-36094551CDF3DDD3` — Material movement is present on both sides of the declared exercised-by relationship.
-- `DTG-A-84BA8DF3A83AD5AD` — Material movement is present on both sides of the declared exercised-by relationship.
-- `DTG-A-7B4DBF31BC8E598E` — Credentials and evidence has material activity while related capability Relationships and naming is quiet in this observation window.
-- `DTG-A-0713E983488B1357` — Credentials and evidence has material activity while related capability Human trust and safety is quiet in this observation window.
+- `DTG-A-A7C1CC724714C4BC` — Credentials and evidence specification and implementation are moving together in this window.
+- `DTG-A-B0FA46F1DEDAA337` — Governed action specification and implementation are moving together in this window.
+- `DTG-A-0E9D2F5D8FF71006` — Governed action specification and implementation are moving together in this window.
+- `DTG-A-D61871D0B48FC645` — Material movement is present on both sides of the declared supplies-evidence-to relationship.
+- `DTG-A-4EDF32F323905461` — Material movement is present on both sides of the declared exercised-by relationship.
+- `DTG-A-09697BD7B248BCDC` — Material movement is present on both sides of the declared exercised-by relationship.
+- `DTG-A-8EF027DB2FF81BAB` — Credentials and evidence has material activity while related capability Relationships and naming is quiet in this observation window.
+- `DTG-A-6E68FA1345A56B94` — Credentials and evidence has material activity while related capability Human trust and safety is quiet in this observation window.
 
 ## Recently disposed
 
@@ -49,8 +49,8 @@ _No explicit finding dispositions are represented in the current snapshot._
 
 ## Portfolio movement
 
-**Change units:** 578 · **Material:** 188 · **Breaking:** 39 · **Tagged releases:** 142 · **Cross-repository:** 86  
-**Duplicate representations consolidated:** 269
+**Change units:** 543 · **Material:** 186 · **Breaking:** 40 · **Tagged releases:** 133 · **Cross-repository:** 85  
+**Duplicate representations consolidated:** 266
 
 [Read the DTG Domain Brief]({{ '/domain-brief/' | relative_url }}){: .btn .btn-primary }
 
@@ -60,18 +60,18 @@ _No explicit finding dispositions are represented in the current snapshot._
 |---|---|---:|---:|
 | Human trust and safety | **Quiet this window** | 0 | 0 |
 | Relationships and naming | **Quiet this window** | 0 | 0 |
-| Credentials and evidence | **Advancing** | 6 | 3 |
-| Governed action | **Advancing strongly** | 64 | 34 |
-| Implementation and interoperability | **Advancing strongly** | 249 | 97 |
+| Credentials and evidence | **Advancing** | 7 | 4 |
+| Governed action | **Advancing strongly** | 61 | 31 |
+| Implementation and interoperability | **Advancing strongly** | 240 | 94 |
 | Portfolio coordination | **Quiet this window** | 0 | 0 |
 
 ### Leading themes
 
-- **Delivery and maintenance:** 385
-- **Protocol and interoperability:** 177
-- **Authority and delegation:** 157
-- **Credentials and proof:** 142
-- **Transport and routing:** 123
+- **Delivery and maintenance:** 371
+- **Protocol and interoperability:** 174
+- **Authority and delegation:** 149
+- **Credentials and proof:** 140
+- **Transport and routing:** 125
 
 ### Portfolio intelligence
 
