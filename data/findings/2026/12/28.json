@@ -1034,79 +1034,6 @@
     "successor_finding": null
   },
   {
-    "finding_id": "34384413a9c5ed860f56",
-    "fingerprint": "34384413a9c5ed860f567a02",
-    "kind": "material_cross_reference",
-    "severity": "high",
-    "materiality": "high",
-    "urgency": "elevated",
-    "assurance_impact": "potentially-breaking",
-    "repository": "OpenVTC/verifiable-trust-network",
-    "title": "chore(deps): Bump vti-vtn from 0.27.0 to 0.30.0",
-    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
-    "evidence_urls": [
-      "https://github.com/OpenVTC/verifiable-trust-network/pull/64"
-    ],
-    "related_repositories": [
-      "OpenVTC/verifiable-trust-infrastructure"
-    ],
-    "state": "open",
-    "review_status": "unreviewed",
-    "authority": null,
-    "disposition": null,
-    "related_findings": [],
-    "successor_finding": null
-  },
-  {
-    "finding_id": "5db5cadc7df924716dc3",
-    "fingerprint": "5db5cadc7df924716dc37c14",
-    "kind": "material_cross_reference",
-    "severity": "high",
-    "materiality": "high",
-    "urgency": "elevated",
-    "assurance_impact": "potentially-breaking",
-    "repository": "OpenVTC/verifiable-trust-network",
-    "title": "chore(deps): Bump trust-tasks-rs from 0.44.9 to 0.46.0",
-    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
-    "evidence_urls": [
-      "https://github.com/OpenVTC/verifiable-trust-network/pull/65"
-    ],
-    "related_repositories": [
-      "trustoverip/dtgwg-trust-tasks-tf",
-      "trustoverip/dtgwg-vti-spec"
-    ],
-    "state": "open",
-    "review_status": "unreviewed",
-    "authority": null,
-    "disposition": null,
-    "related_findings": [],
-    "successor_finding": null
-  },
-  {
-    "finding_id": "cde661c1bafae7fc5205",
-    "fingerprint": "cde661c1bafae7fc5205199d",
-    "kind": "material_cross_reference",
-    "severity": "high",
-    "materiality": "high",
-    "urgency": "elevated",
-    "assurance_impact": "potentially-breaking",
-    "repository": "OpenVTC/verifiable-trust-network",
-    "title": "chore(deps): Bump trust-tasks-rs from 0.44.9 to 0.45.0",
-    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
-    "evidence_urls": [
-      "https://github.com/OpenVTC/verifiable-trust-network/pull/61"
-    ],
-    "related_repositories": [
-      "trustoverip/dtgwg-trust-tasks-tf"
-    ],
-    "state": "open",
-    "review_status": "unreviewed",
-    "authority": null,
-    "disposition": null,
-    "related_findings": [],
-    "successor_finding": null
-  },
-  {
     "finding_id": "978a047278856b22a836",
     "fingerprint": "978a047278856b22a8364b7f",
     "kind": "material_cross_reference",
@@ -1169,31 +1096,6 @@
     "evidence_urls": [
       "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1656",
       "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/5c87d7085f56b107e0bfddf2fd3679861c27bca0"
-    ],
-    "related_repositories": [
-      "trustoverip/dtgwg-vti-spec"
-    ],
-    "state": "open",
-    "review_status": "unreviewed",
-    "authority": null,
-    "disposition": null,
-    "related_findings": [],
-    "successor_finding": null
-  },
-  {
-    "finding_id": "8b97391ef25e9e26c49b",
-    "fingerprint": "8b97391ef25e9e26c49b5040",
-    "kind": "material_cross_reference",
-    "severity": "high",
-    "materiality": "high",
-    "urgency": "elevated",
-    "assurance_impact": "potentially-breaking",
-    "repository": "trustoverip/dtgwg-trust-tasks-tf",
-    "title": "spec: approvers sign for authentication (auth/oob/grant 0.5, respond 0.5, approve-response 0.8, task-consent/decision 0.3, vault/sign-trust-task 0.4)",
-    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
-    "evidence_urls": [
-      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1652",
-      "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/ee9521aaccb94900487fb2199ea1feb4518172ed"
     ],
     "related_repositories": [
       "trustoverip/dtgwg-vti-spec"
@@ -1565,31 +1467,6 @@
     "successor_finding": null
   },
   {
-    "finding_id": "e825a97dd5b8e02e1919",
-    "fingerprint": "e825a97dd5b8e02e1919015c",
-    "kind": "material_cross_reference",
-    "severity": "high",
-    "materiality": "high",
-    "urgency": "elevated",
-    "assurance_impact": "potentially-breaking",
-    "repository": "trustoverip/dtgwg-vti-spec",
-    "title": "spec(keys): an approver at level 2 signs its decision with its operational key (VTI-KEY-089, VTI-KEY-234, VTI-KEY-235)",
-    "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
-    "evidence_urls": [
-      "https://github.com/trustoverip/dtgwg-vti-spec/pull/206",
-      "https://github.com/trustoverip/dtgwg-vti-spec/commit/168c44f80d4cfdaf15fb3412ce8638f3e9857edd"
-    ],
-    "related_repositories": [
-      "trustoverip/dtgwg-trust-tasks-tf"
-    ],
-    "state": "open",
-    "review_status": "unreviewed",
-    "authority": null,
-    "disposition": null,
-    "related_findings": [],
-    "successor_finding": null
-  },
-  {
     "finding_id": "40ac3163d5d0dac6969c",
     "fingerprint": "40ac3163d5d0dac6969c9851",
     "kind": "stale_repository",
@@ -1598,8 +1475,8 @@
     "urgency": "routine",
     "assurance_impact": "none",
     "repository": "OpenVTC/probablistic-sampling-for-connection-vcs",
-    "title": "No repository push for 137 days",
-    "summary": "The latest recorded push is 137 days old. Review whether the repository is dormant, transitional, or intentionally stable.",
+    "title": "No repository push for 138 days",
+    "summary": "The latest recorded push is 138 days old. Review whether the repository is dormant, transitional, or intentionally stable.",
     "evidence_urls": [
       "https://github.com/OpenVTC/probablistic-sampling-for-connection-vcs"
     ],
@@ -1976,6 +1853,7 @@
     "title": "chore: release",
     "summary": "A material consolidated change unit explicitly references another monitored repository and may require cross-workstream examination.",
     "evidence_urls": [
+      "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3579",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3567",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3530",
       "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3490",
@@ -2317,8 +2195,8 @@
     "urgency": "routine",
     "assurance_impact": "none",
     "repository": "trustoverip/dtgwg-ux-tf",
-    "title": "No repository push for 157 days",
-    "summary": "The latest recorded push is 157 days old. Review whether the repository is dormant, transitional, or intentionally stable.",
+    "title": "No repository push for 158 days",
+    "summary": "The latest recorded push is 158 days old. Review whether the repository is dormant, transitional, or intentionally stable.",
     "evidence_urls": [
       "https://github.com/trustoverip/dtgwg-ux-tf"
     ],
