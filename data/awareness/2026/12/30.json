@@ -1,25 +1,25 @@
 {
   "assertions": [
     {
-      "assertion_id": "DTG-A-A0F054C6F678C85A",
+      "assertion_id": "DTG-A-3EDD3F3C5F282A3B",
       "confidence": "deterministic",
       "evidence_urls": [
         "https://github.com/trustoverip/dtgwg-cred-spec/pull/92",
         "https://github.com/trustoverip/dtgwg-cred-spec/pull/101",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3498",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/21f057e7e3076f32f5255567986f9509013e4740",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3500",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3504",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/28d8428a597fd7153d56a7e7b3e515a96424431b",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3497",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/dfa07ad1df6a7ce6bdb42bfcc5c7e1c1d3c4955e",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3506",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/f012e2255bd03d5c1e26d2a749082c31eea379f4",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3502"
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3502",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/599d922602345afa89e357534c0e44a5e69d3381",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3503",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/7b2a691385101a56845d61f912d224d1c4487900",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3476",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/ffcc443b9191d3a2afb824cc6fff340f483ff1b7",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3501",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/93d08f9a42d296281c156caffe08616e68815b48",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3515",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/3f143ac93d30cabf86b970eb5dce1886d42b4875"
       ],
       "kind": "specification-implementation-alignment",
       "metrics": {
-        "implementation_material_change_units": 67,
+        "implementation_material_change_units": 86,
         "specification_material_change_units": 2
       },
       "review_class": "watch",
@@ -46,7 +46,7 @@
       ],
       "kind": "specification-implementation-alignment",
       "metrics": {
-        "implementation_material_change_units": 93,
+        "implementation_material_change_units": 111,
         "specification_material_change_units": 23
       },
       "review_class": "watch",
@@ -55,30 +55,30 @@
       "subject": "governed-action"
     },
     {
-      "assertion_id": "DTG-A-169A62B29A0E9FED",
+      "assertion_id": "DTG-A-D33F93A7B43BE2FA",
       "confidence": "deterministic",
       "evidence_urls": [
-        "https://github.com/trustoverip/dtgwg-trust-tasks-spec/pull/63",
         "https://github.com/OpenVTC/openvtc/pull/691",
         "https://github.com/OpenVTC/openvtc/commit/85dd105de632316e49cbf3e4c7045edeba5ba1c6",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3498",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/21f057e7e3076f32f5255567986f9509013e4740",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3500",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3499",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/0ea56fb8d9d74642fe9c3973ece930c4ec88f2df",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3504",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/28d8428a597fd7153d56a7e7b3e515a96424431b",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3497",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/dfa07ad1df6a7ce6bdb42bfcc5c7e1c1d3c4955e"
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3502",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/599d922602345afa89e357534c0e44a5e69d3381",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3503",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/7b2a691385101a56845d61f912d224d1c4487900",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3476",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/ffcc443b9191d3a2afb824cc6fff340f483ff1b7",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3501",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/93d08f9a42d296281c156caffe08616e68815b48",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3515",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/3f143ac93d30cabf86b970eb5dce1886d42b4875"
       ],
       "kind": "specification-implementation-alignment",
       "metrics": {
-        "implementation_material_change_units": 93,
-        "specification_material_change_units": 1
+        "implementation_material_change_units": 111,
+        "specification_material_change_units": 0
       },
-      "review_class": "watch",
-      "state": "moving-together",
-      "statement": "Governed action specification and implementation are moving together in this window.",
+      "review_class": "review-required",
+      "state": "implementation-ahead",
+      "statement": "Governed action implementation movement is ahead of normative specification activity in this window.",
       "subject": "governed-action"
     },
     {
@@ -100,7 +100,7 @@
       ],
       "kind": "cross-capability-convergence",
       "metrics": {
-        "material_change_units": 32
+        "material_change_units": 30
       },
       "review_class": "watch",
       "state": "observed",
@@ -108,25 +108,25 @@
       "subject": "credentials-and-evidence->governed-action"
     },
     {
-      "assertion_id": "DTG-A-E3F15B8729FC2907",
+      "assertion_id": "DTG-A-E6C367DF60BA8C2E",
       "confidence": "deterministic",
       "evidence_urls": [
         "https://github.com/trustoverip/dtgwg-cred-spec/pull/92",
         "https://github.com/trustoverip/dtgwg-cred-spec/pull/101",
         "https://github.com/trustoverip/dtgwg-cred-spec/pull/100",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3498",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/21f057e7e3076f32f5255567986f9509013e4740",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3500",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3499",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/0ea56fb8d9d74642fe9c3973ece930c4ec88f2df",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3504",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/28d8428a597fd7153d56a7e7b3e515a96424431b",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3497",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/dfa07ad1df6a7ce6bdb42bfcc5c7e1c1d3c4955e"
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3502",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/599d922602345afa89e357534c0e44a5e69d3381",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3503",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/7b2a691385101a56845d61f912d224d1c4487900",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3476",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/ffcc443b9191d3a2afb824cc6fff340f483ff1b7",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3501",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/93d08f9a42d296281c156caffe08616e68815b48",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3515"
       ],
       "kind": "cross-capability-convergence",
       "metrics": {
-        "material_change_units": 99
+        "material_change_units": 116
       },
       "review_class": "watch",
       "state": "observed",
@@ -152,7 +152,7 @@
       ],
       "kind": "cross-capability-convergence",
       "metrics": {
-        "material_change_units": 125
+        "material_change_units": 140
       },
       "review_class": "watch",
       "state": "observed",
@@ -316,7 +316,7 @@
       ]
     },
     "governed-action": {
-      "change_units": 71,
+      "change_units": 62,
       "evidence_urls": [
         "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/43bb0eab75d913b98a8fa38de31984a389eff106",
         "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1666",
@@ -332,7 +332,7 @@
         "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/3875b312af95a90cc843544e737d822933a004f9"
       ],
       "label": "Governed action",
-      "material_change_units": 29,
+      "material_change_units": 27,
       "pulse": "advancing-strongly",
       "purpose": "Enable consequential actions to be requested, authorised, executed, and evidenced through Trust Tasks and related protocol semantics.",
       "repositories": [
@@ -341,29 +341,29 @@
       ],
       "themes": [
         {
-          "count": 63,
+          "count": 54,
           "id": "delivery-and-maintenance",
           "label": "Delivery and maintenance"
         },
         {
-          "count": 39,
+          "count": 34,
           "id": "protocol-and-interoperability",
           "label": "Protocol and interoperability"
         },
         {
-          "count": 33,
+          "count": 30,
           "id": "credentials-and-proof",
           "label": "Credentials and proof"
         },
         {
-          "count": 15,
+          "count": 14,
           "id": "transport-and-routing",
           "label": "Transport and routing"
         },
         {
-          "count": 15,
-          "id": "governance-and-lifecycle",
-          "label": "Governance and lifecycle"
+          "count": 14,
+          "id": "authority-and-delegation",
+          "label": "Authority and delegation"
         }
       ]
     },
@@ -378,23 +378,23 @@
       "themes": []
     },
     "implementation": {
-      "change_units": 323,
+      "change_units": 373,
       "evidence_urls": [
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3498",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/21f057e7e3076f32f5255567986f9509013e4740",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3500",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3499",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/0ea56fb8d9d74642fe9c3973ece930c4ec88f2df",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3504",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/28d8428a597fd7153d56a7e7b3e515a96424431b",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3497",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/dfa07ad1df6a7ce6bdb42bfcc5c7e1c1d3c4955e",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3506",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/f012e2255bd03d5c1e26d2a749082c31eea379f4",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3505"
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3502",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/599d922602345afa89e357534c0e44a5e69d3381",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3503",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/7b2a691385101a56845d61f912d224d1c4487900",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3476",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/ffcc443b9191d3a2afb824cc6fff340f483ff1b7",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3501",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/93d08f9a42d296281c156caffe08616e68815b48",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3515",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/3f143ac93d30cabf86b970eb5dce1886d42b4875",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vti-specs-core-v0.19.0",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3526"
       ],
       "label": "Implementation and interoperability",
-      "material_change_units": 96,
+      "material_change_units": 113,
       "pulse": "advancing-strongly",
       "purpose": "Exercise DTG specifications in running software and expose integration, deployment, and interoperability gaps.",
       "repositories": [
@@ -403,29 +403,29 @@
       ],
       "themes": [
         {
-          "count": 240,
+          "count": 258,
           "id": "delivery-and-maintenance",
           "label": "Delivery and maintenance"
         },
         {
-          "count": 116,
+          "count": 123,
           "id": "authority-and-delegation",
           "label": "Authority and delegation"
         },
         {
-          "count": 88,
+          "count": 115,
           "id": "credentials-and-proof",
           "label": "Credentials and proof"
         },
         {
-          "count": 61,
-          "id": "protocol-and-interoperability",
-          "label": "Protocol and interoperability"
-        },
-        {
-          "count": 47,
+          "count": 65,
           "id": "security-and-privacy",
           "label": "Security and privacy"
+        },
+        {
+          "count": 59,
+          "id": "protocol-and-interoperability",
+          "label": "Protocol and interoperability"
         }
       ]
     },
@@ -440,7 +440,7 @@
       "themes": []
     }
   },
-  "change_units": 628,
+  "change_units": 675,
   "convergences": [
     {
       "evidence_urls": [
@@ -459,13 +459,12 @@
       ],
       "from": "governed-action",
       "kind": "cross-capability-convergence",
-      "material_change_units": 125,
+      "material_change_units": 140,
       "rationale": "OpenVTC implementations exercise Trust Task execution, transport, approval, and receipt behaviour.",
       "relationship": "exercised-by",
       "repositories": [
         "OpenVTC/openvtc",
         "OpenVTC/verifiable-trust-infrastructure",
-        "trustoverip/dtgwg-trust-tasks-spec",
         "trustoverip/dtgwg-trust-tasks-tf"
       ],
       "shared_themes": [
@@ -485,19 +484,19 @@
         "https://github.com/trustoverip/dtgwg-cred-spec/pull/92",
         "https://github.com/trustoverip/dtgwg-cred-spec/pull/101",
         "https://github.com/trustoverip/dtgwg-cred-spec/pull/100",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3498",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/21f057e7e3076f32f5255567986f9509013e4740",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3500",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3499",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/0ea56fb8d9d74642fe9c3973ece930c4ec88f2df",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3504",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/28d8428a597fd7153d56a7e7b3e515a96424431b",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3497",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/dfa07ad1df6a7ce6bdb42bfcc5c7e1c1d3c4955e"
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3502",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/599d922602345afa89e357534c0e44a5e69d3381",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3503",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/7b2a691385101a56845d61f912d224d1c4487900",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3476",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/ffcc443b9191d3a2afb824cc6fff340f483ff1b7",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3501",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/93d08f9a42d296281c156caffe08616e68815b48",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3515"
       ],
       "from": "credentials-and-evidence",
       "kind": "cross-capability-convergence",
-      "material_change_units": 99,
+      "material_change_units": 116,
       "rationale": "OpenVTC implementations exercise credential formats, issuance, presentation, and proof behaviour.",
       "relationship": "exercised-by",
       "repositories": [
@@ -533,12 +532,11 @@
       ],
       "from": "credentials-and-evidence",
       "kind": "cross-capability-convergence",
-      "material_change_units": 32,
+      "material_change_units": 30,
       "rationale": "Trust Tasks can rely on credential and proof evidence when evaluating requests and authority.",
       "relationship": "supplies-evidence-to",
       "repositories": [
         "trustoverip/dtgwg-cred-spec",
-        "trustoverip/dtgwg-trust-tasks-spec",
         "trustoverip/dtgwg-trust-tasks-tf"
       ],
       "shared_themes": [
@@ -554,10 +552,10 @@
     }
   ],
   "decision_queue": {
-    "decision_findings": 65,
-    "open_findings": 100,
-    "review_assertions": 0,
-    "watch_assertions": 9
+    "decision_findings": 86,
+    "open_findings": 116,
+    "review_assertions": 1,
+    "watch_assertions": 8
   },
   "dominant_capabilities": [
     "implementation",
@@ -566,50 +564,50 @@
   ],
   "dominant_themes": [
     {
-      "count": 310,
+      "count": 319,
       "id": "delivery-and-maintenance",
       "label": "Delivery and maintenance"
     },
     {
-      "count": 131,
-      "id": "authority-and-delegation",
-      "label": "Authority and delegation"
-    },
-    {
-      "count": 124,
+      "count": 148,
       "id": "credentials-and-proof",
       "label": "Credentials and proof"
     },
     {
-      "count": 103,
+      "count": 138,
+      "id": "authority-and-delegation",
+      "label": "Authority and delegation"
+    },
+    {
+      "count": 96,
       "id": "protocol-and-interoperability",
       "label": "Protocol and interoperability"
     },
     {
-      "count": 60,
-      "id": "governance-and-lifecycle",
-      "label": "Governance and lifecycle"
+      "count": 75,
+      "id": "security-and-privacy",
+      "label": "Security and privacy"
     }
   ],
-  "generated_at": "2026-12-30T06:43:15.903619Z",
+  "generated_at": "2026-12-30T19:40:59.960463Z",
   "implementation_alignment": [
     {
       "capability": "credentials-and-evidence",
       "evidence_urls": [
         "https://github.com/trustoverip/dtgwg-cred-spec/pull/92",
         "https://github.com/trustoverip/dtgwg-cred-spec/pull/101",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3498",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/21f057e7e3076f32f5255567986f9509013e4740",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3500",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3504",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/28d8428a597fd7153d56a7e7b3e515a96424431b",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3497",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/dfa07ad1df6a7ce6bdb42bfcc5c7e1c1d3c4955e",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3506",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/f012e2255bd03d5c1e26d2a749082c31eea379f4",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3502"
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3502",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/599d922602345afa89e357534c0e44a5e69d3381",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3503",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/7b2a691385101a56845d61f912d224d1c4487900",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3476",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/ffcc443b9191d3a2afb824cc6fff340f483ff1b7",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3501",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/93d08f9a42d296281c156caffe08616e68815b48",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3515",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/3f143ac93d30cabf86b970eb5dce1886d42b4875"
       ],
-      "implementation_material_change_units": 67,
+      "implementation_material_change_units": 86,
       "implementation_repositories": [
         "OpenVTC/verifiable-trust-infrastructure"
       ],
@@ -634,7 +632,7 @@
         "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1696",
         "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/3875b312af95a90cc843544e737d822933a004f9"
       ],
-      "implementation_material_change_units": 93,
+      "implementation_material_change_units": 111,
       "implementation_repositories": [
         "OpenVTC/openvtc",
         "OpenVTC/verifiable-trust-infrastructure"
@@ -647,40 +645,40 @@
     {
       "capability": "governed-action",
       "evidence_urls": [
-        "https://github.com/trustoverip/dtgwg-trust-tasks-spec/pull/63",
         "https://github.com/OpenVTC/openvtc/pull/691",
         "https://github.com/OpenVTC/openvtc/commit/85dd105de632316e49cbf3e4c7045edeba5ba1c6",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3498",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/21f057e7e3076f32f5255567986f9509013e4740",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3500",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3499",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/0ea56fb8d9d74642fe9c3973ece930c4ec88f2df",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3504",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/28d8428a597fd7153d56a7e7b3e515a96424431b",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3497",
-        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/dfa07ad1df6a7ce6bdb42bfcc5c7e1c1d3c4955e"
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3502",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/599d922602345afa89e357534c0e44a5e69d3381",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3503",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/7b2a691385101a56845d61f912d224d1c4487900",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3476",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/ffcc443b9191d3a2afb824cc6fff340f483ff1b7",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3501",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/93d08f9a42d296281c156caffe08616e68815b48",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3515",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/3f143ac93d30cabf86b970eb5dce1886d42b4875"
       ],
-      "implementation_material_change_units": 93,
+      "implementation_material_change_units": 111,
       "implementation_repositories": [
         "OpenVTC/openvtc",
         "OpenVTC/verifiable-trust-infrastructure"
       ],
       "kind": "specification-implementation-alignment",
-      "specification_material_change_units": 1,
+      "specification_material_change_units": 0,
       "specification_repository": "trustoverip/dtgwg-trust-tasks-spec",
-      "state": "moving-together"
+      "state": "implementation-ahead"
     }
   ],
-  "material_change_units": 163,
+  "material_change_units": 175,
   "model_version": 1,
   "observation": {
-    "collection_run_id": "52696599056",
-    "evidence_through": "2026-12-30T05:49:08Z",
+    "collection_run_id": "52825349244",
+    "evidence_through": "2026-12-30T19:14:25Z",
     "publication_state": "workflow-generated",
     "repository": "sankarshanmukhopadhyay/dtg-portfolio-monitor",
-    "source_revision": "4e77cad4fceaaf26b1018952255be011121d9ebc"
+    "source_revision": "09edb25fa4b09ea3c571e559ccf8971c145b2965"
   },
-  "review_findings": 100,
+  "review_findings": 116,
   "schema_version": 2,
-  "unmapped_change_units": 227
+  "unmapped_change_units": 233
 }
