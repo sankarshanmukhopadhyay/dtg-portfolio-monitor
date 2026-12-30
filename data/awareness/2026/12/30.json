@@ -1,0 +1,686 @@
+{
+  "assertions": [
+    {
+      "assertion_id": "DTG-A-A0F054C6F678C85A",
+      "confidence": "deterministic",
+      "evidence_urls": [
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/92",
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/101",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3498",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/21f057e7e3076f32f5255567986f9509013e4740",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3500",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3504",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/28d8428a597fd7153d56a7e7b3e515a96424431b",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3497",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/dfa07ad1df6a7ce6bdb42bfcc5c7e1c1d3c4955e",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3506",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/f012e2255bd03d5c1e26d2a749082c31eea379f4",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3502"
+      ],
+      "kind": "specification-implementation-alignment",
+      "metrics": {
+        "implementation_material_change_units": 67,
+        "specification_material_change_units": 2
+      },
+      "review_class": "watch",
+      "state": "moving-together",
+      "statement": "Credentials and evidence specification and implementation are moving together in this window.",
+      "subject": "credentials-and-evidence"
+    },
+    {
+      "assertion_id": "DTG-A-C294C409A39A228C",
+      "confidence": "deterministic",
+      "evidence_urls": [
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/43bb0eab75d913b98a8fa38de31984a389eff106",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1666",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1664",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/97b2bb7b3fcc56217e549fd305f543a1dc66ae56",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1663",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/aca95b5d46359bcb8e911fc10607ebcf5c218354",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-rs-v0.49.0",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1681",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/4d22d88a22f759f98fbcc942d00c891519dd5eab",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-rs-v0.49.1",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1696",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/3875b312af95a90cc843544e737d822933a004f9"
+      ],
+      "kind": "specification-implementation-alignment",
+      "metrics": {
+        "implementation_material_change_units": 93,
+        "specification_material_change_units": 23
+      },
+      "review_class": "watch",
+      "state": "moving-together",
+      "statement": "Governed action specification and implementation are moving together in this window.",
+      "subject": "governed-action"
+    },
+    {
+      "assertion_id": "DTG-A-169A62B29A0E9FED",
+      "confidence": "deterministic",
+      "evidence_urls": [
+        "https://github.com/trustoverip/dtgwg-trust-tasks-spec/pull/63",
+        "https://github.com/OpenVTC/openvtc/pull/691",
+        "https://github.com/OpenVTC/openvtc/commit/85dd105de632316e49cbf3e4c7045edeba5ba1c6",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3498",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/21f057e7e3076f32f5255567986f9509013e4740",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3500",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3499",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/0ea56fb8d9d74642fe9c3973ece930c4ec88f2df",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3504",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/28d8428a597fd7153d56a7e7b3e515a96424431b",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3497",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/dfa07ad1df6a7ce6bdb42bfcc5c7e1c1d3c4955e"
+      ],
+      "kind": "specification-implementation-alignment",
+      "metrics": {
+        "implementation_material_change_units": 93,
+        "specification_material_change_units": 1
+      },
+      "review_class": "watch",
+      "state": "moving-together",
+      "statement": "Governed action specification and implementation are moving together in this window.",
+      "subject": "governed-action"
+    },
+    {
+      "assertion_id": "DTG-A-FA8DA0870A51F428",
+      "confidence": "deterministic",
+      "evidence_urls": [
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/92",
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/101",
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/100",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/43bb0eab75d913b98a8fa38de31984a389eff106",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1666",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1664",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/97b2bb7b3fcc56217e549fd305f543a1dc66ae56",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1663",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/aca95b5d46359bcb8e911fc10607ebcf5c218354",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-rs-v0.49.0",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1681",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/4d22d88a22f759f98fbcc942d00c891519dd5eab"
+      ],
+      "kind": "cross-capability-convergence",
+      "metrics": {
+        "material_change_units": 32
+      },
+      "review_class": "watch",
+      "state": "observed",
+      "statement": "Material movement is present on both sides of the declared supplies-evidence-to relationship.",
+      "subject": "credentials-and-evidence->governed-action"
+    },
+    {
+      "assertion_id": "DTG-A-E3F15B8729FC2907",
+      "confidence": "deterministic",
+      "evidence_urls": [
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/92",
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/101",
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/100",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3498",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/21f057e7e3076f32f5255567986f9509013e4740",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3500",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3499",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/0ea56fb8d9d74642fe9c3973ece930c4ec88f2df",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3504",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/28d8428a597fd7153d56a7e7b3e515a96424431b",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3497",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/dfa07ad1df6a7ce6bdb42bfcc5c7e1c1d3c4955e"
+      ],
+      "kind": "cross-capability-convergence",
+      "metrics": {
+        "material_change_units": 99
+      },
+      "review_class": "watch",
+      "state": "observed",
+      "statement": "Material movement is present on both sides of the declared exercised-by relationship.",
+      "subject": "credentials-and-evidence->implementation"
+    },
+    {
+      "assertion_id": "DTG-A-0D42C2C75650944C",
+      "confidence": "deterministic",
+      "evidence_urls": [
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/43bb0eab75d913b98a8fa38de31984a389eff106",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1666",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1664",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/97b2bb7b3fcc56217e549fd305f543a1dc66ae56",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1663",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/aca95b5d46359bcb8e911fc10607ebcf5c218354",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-rs-v0.49.0",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1681",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/4d22d88a22f759f98fbcc942d00c891519dd5eab",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-rs-v0.49.1",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1696",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/3875b312af95a90cc843544e737d822933a004f9"
+      ],
+      "kind": "cross-capability-convergence",
+      "metrics": {
+        "material_change_units": 125
+      },
+      "review_class": "watch",
+      "state": "observed",
+      "statement": "Material movement is present on both sides of the declared exercised-by relationship.",
+      "subject": "governed-action->implementation"
+    },
+    {
+      "assertion_id": "DTG-A-5F21EB000C066B44",
+      "confidence": "deterministic",
+      "evidence_urls": [
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/92",
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/101",
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/100"
+      ],
+      "kind": "related-capability-asymmetry",
+      "metrics": {},
+      "review_class": "watch",
+      "state": "observed",
+      "statement": "Credentials and evidence has material activity while related capability Relationships and naming is quiet in this observation window.",
+      "subject": "credentials-and-evidence->relationships-and-naming"
+    },
+    {
+      "assertion_id": "DTG-A-58C1208DD8994540",
+      "confidence": "deterministic",
+      "evidence_urls": [
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/92",
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/101",
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/100"
+      ],
+      "kind": "related-capability-asymmetry",
+      "metrics": {},
+      "review_class": "watch",
+      "state": "observed",
+      "statement": "Credentials and evidence has material activity while related capability Human trust and safety is quiet in this observation window.",
+      "subject": "credentials-and-evidence->human-trust-and-safety"
+    },
+    {
+      "assertion_id": "DTG-A-1299C5B902637CE0",
+      "confidence": "deterministic",
+      "evidence_urls": [
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/43bb0eab75d913b98a8fa38de31984a389eff106",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1666",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1664",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/97b2bb7b3fcc56217e549fd305f543a1dc66ae56",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1663",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/aca95b5d46359bcb8e911fc10607ebcf5c218354",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-rs-v0.49.0",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1681",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/4d22d88a22f759f98fbcc942d00c891519dd5eab",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-rs-v0.49.1",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1696",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/3875b312af95a90cc843544e737d822933a004f9"
+      ],
+      "kind": "related-capability-asymmetry",
+      "metrics": {},
+      "review_class": "watch",
+      "state": "observed",
+      "statement": "Governed action has material activity while related capability Human trust and safety is quiet in this observation window.",
+      "subject": "governed-action->human-trust-and-safety"
+    }
+  ],
+  "attention_signals": [
+    {
+      "advancing": "credentials-and-evidence",
+      "evidence_urls": [
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/92",
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/101",
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/100"
+      ],
+      "kind": "related-capability-asymmetry",
+      "quiet": "relationships-and-naming",
+      "relationship": "contextualises",
+      "summary": "Credentials and evidence has material activity while related capability Relationships and naming is quiet in this observation window."
+    },
+    {
+      "advancing": "credentials-and-evidence",
+      "evidence_urls": [
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/92",
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/101",
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/100"
+      ],
+      "kind": "related-capability-asymmetry",
+      "quiet": "human-trust-and-safety",
+      "relationship": "pressure-tests",
+      "summary": "Credentials and evidence has material activity while related capability Human trust and safety is quiet in this observation window."
+    },
+    {
+      "advancing": "governed-action",
+      "evidence_urls": [
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/43bb0eab75d913b98a8fa38de31984a389eff106",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1666",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1664",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/97b2bb7b3fcc56217e549fd305f543a1dc66ae56",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1663",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/aca95b5d46359bcb8e911fc10607ebcf5c218354",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-rs-v0.49.0",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1681",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/4d22d88a22f759f98fbcc942d00c891519dd5eab",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-rs-v0.49.1",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1696",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/3875b312af95a90cc843544e737d822933a004f9"
+      ],
+      "kind": "related-capability-asymmetry",
+      "quiet": "human-trust-and-safety",
+      "relationship": "pressure-tests",
+      "summary": "Governed action has material activity while related capability Human trust and safety is quiet in this observation window."
+    }
+  ],
+  "capabilities": {
+    "coordination": {
+      "change_units": 0,
+      "evidence_urls": [],
+      "label": "Portfolio coordination",
+      "material_change_units": 0,
+      "pulse": "quiet",
+      "purpose": "Coordinate DTG-wide work that is not attributable to one technical capability.",
+      "repositories": [],
+      "themes": []
+    },
+    "credentials-and-evidence": {
+      "change_units": 7,
+      "evidence_urls": [
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/92",
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/101",
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/100"
+      ],
+      "label": "Credentials and evidence",
+      "material_change_units": 3,
+      "pulse": "advancing",
+      "purpose": "Provide verifiable evidence about membership, relationships, attributes, authority, and privacy-preserving proof.",
+      "repositories": [
+        "OpenVTC/dtg-credentials",
+        "trustoverip/dtgwg-cred-spec"
+      ],
+      "themes": [
+        {
+          "count": 7,
+          "id": "delivery-and-maintenance",
+          "label": "Delivery and maintenance"
+        },
+        {
+          "count": 6,
+          "id": "security-and-privacy",
+          "label": "Security and privacy"
+        },
+        {
+          "count": 3,
+          "id": "credentials-and-proof",
+          "label": "Credentials and proof"
+        },
+        {
+          "count": 3,
+          "id": "protocol-and-interoperability",
+          "label": "Protocol and interoperability"
+        },
+        {
+          "count": 2,
+          "id": "transport-and-routing",
+          "label": "Transport and routing"
+        }
+      ]
+    },
+    "governed-action": {
+      "change_units": 71,
+      "evidence_urls": [
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/43bb0eab75d913b98a8fa38de31984a389eff106",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1666",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1664",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/97b2bb7b3fcc56217e549fd305f543a1dc66ae56",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1663",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/aca95b5d46359bcb8e911fc10607ebcf5c218354",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-rs-v0.49.0",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1681",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/4d22d88a22f759f98fbcc942d00c891519dd5eab",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-rs-v0.49.1",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1696",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/3875b312af95a90cc843544e737d822933a004f9"
+      ],
+      "label": "Governed action",
+      "material_change_units": 29,
+      "pulse": "advancing-strongly",
+      "purpose": "Enable consequential actions to be requested, authorised, executed, and evidenced through Trust Tasks and related protocol semantics.",
+      "repositories": [
+        "trustoverip/dtgwg-trust-tasks-spec",
+        "trustoverip/dtgwg-trust-tasks-tf"
+      ],
+      "themes": [
+        {
+          "count": 63,
+          "id": "delivery-and-maintenance",
+          "label": "Delivery and maintenance"
+        },
+        {
+          "count": 39,
+          "id": "protocol-and-interoperability",
+          "label": "Protocol and interoperability"
+        },
+        {
+          "count": 33,
+          "id": "credentials-and-proof",
+          "label": "Credentials and proof"
+        },
+        {
+          "count": 15,
+          "id": "transport-and-routing",
+          "label": "Transport and routing"
+        },
+        {
+          "count": 15,
+          "id": "governance-and-lifecycle",
+          "label": "Governance and lifecycle"
+        }
+      ]
+    },
+    "human-trust-and-safety": {
+      "change_units": 0,
+      "evidence_urls": [],
+      "label": "Human trust and safety",
+      "material_change_units": 0,
+      "pulse": "quiet",
+      "purpose": "Make trust interactions understandable to people and pressure-test DTG specifications for foreseeable risks, harms, and assurance gaps.",
+      "repositories": [],
+      "themes": []
+    },
+    "implementation": {
+      "change_units": 323,
+      "evidence_urls": [
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3498",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/21f057e7e3076f32f5255567986f9509013e4740",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3500",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3499",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/0ea56fb8d9d74642fe9c3973ece930c4ec88f2df",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3504",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/28d8428a597fd7153d56a7e7b3e515a96424431b",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3497",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/dfa07ad1df6a7ce6bdb42bfcc5c7e1c1d3c4955e",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3506",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/f012e2255bd03d5c1e26d2a749082c31eea379f4",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3505"
+      ],
+      "label": "Implementation and interoperability",
+      "material_change_units": 96,
+      "pulse": "advancing-strongly",
+      "purpose": "Exercise DTG specifications in running software and expose integration, deployment, and interoperability gaps.",
+      "repositories": [
+        "OpenVTC/openvtc",
+        "OpenVTC/verifiable-trust-infrastructure"
+      ],
+      "themes": [
+        {
+          "count": 240,
+          "id": "delivery-and-maintenance",
+          "label": "Delivery and maintenance"
+        },
+        {
+          "count": 116,
+          "id": "authority-and-delegation",
+          "label": "Authority and delegation"
+        },
+        {
+          "count": 88,
+          "id": "credentials-and-proof",
+          "label": "Credentials and proof"
+        },
+        {
+          "count": 61,
+          "id": "protocol-and-interoperability",
+          "label": "Protocol and interoperability"
+        },
+        {
+          "count": 47,
+          "id": "security-and-privacy",
+          "label": "Security and privacy"
+        }
+      ]
+    },
+    "relationships-and-naming": {
+      "change_units": 0,
+      "evidence_urls": [],
+      "label": "Relationships and naming",
+      "material_change_units": 0,
+      "pulse": "quiet",
+      "purpose": "Represent parties, agents, names, and verifiable relationships within the trust graph.",
+      "repositories": [],
+      "themes": []
+    }
+  },
+  "change_units": 628,
+  "convergences": [
+    {
+      "evidence_urls": [
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/43bb0eab75d913b98a8fa38de31984a389eff106",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1666",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1664",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/97b2bb7b3fcc56217e549fd305f543a1dc66ae56",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1663",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/aca95b5d46359bcb8e911fc10607ebcf5c218354",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-rs-v0.49.0",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1681",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/4d22d88a22f759f98fbcc942d00c891519dd5eab",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-rs-v0.49.1",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1696",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/3875b312af95a90cc843544e737d822933a004f9"
+      ],
+      "from": "governed-action",
+      "kind": "cross-capability-convergence",
+      "material_change_units": 125,
+      "rationale": "OpenVTC implementations exercise Trust Task execution, transport, approval, and receipt behaviour.",
+      "relationship": "exercised-by",
+      "repositories": [
+        "OpenVTC/openvtc",
+        "OpenVTC/verifiable-trust-infrastructure",
+        "trustoverip/dtgwg-trust-tasks-spec",
+        "trustoverip/dtgwg-trust-tasks-tf"
+      ],
+      "shared_themes": [
+        "authority-and-delegation",
+        "credentials-and-proof",
+        "delivery-and-maintenance",
+        "governance-and-lifecycle",
+        "human-trust-experience",
+        "protocol-and-interoperability",
+        "security-and-privacy",
+        "transport-and-routing"
+      ],
+      "to": "implementation"
+    },
+    {
+      "evidence_urls": [
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/92",
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/101",
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/100",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3498",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/21f057e7e3076f32f5255567986f9509013e4740",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3500",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3499",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/0ea56fb8d9d74642fe9c3973ece930c4ec88f2df",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3504",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/28d8428a597fd7153d56a7e7b3e515a96424431b",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3497",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/dfa07ad1df6a7ce6bdb42bfcc5c7e1c1d3c4955e"
+      ],
+      "from": "credentials-and-evidence",
+      "kind": "cross-capability-convergence",
+      "material_change_units": 99,
+      "rationale": "OpenVTC implementations exercise credential formats, issuance, presentation, and proof behaviour.",
+      "relationship": "exercised-by",
+      "repositories": [
+        "OpenVTC/openvtc",
+        "OpenVTC/verifiable-trust-infrastructure",
+        "trustoverip/dtgwg-cred-spec"
+      ],
+      "shared_themes": [
+        "authority-and-delegation",
+        "credentials-and-proof",
+        "delivery-and-maintenance",
+        "governance-and-lifecycle",
+        "protocol-and-interoperability",
+        "security-and-privacy",
+        "transport-and-routing"
+      ],
+      "to": "implementation"
+    },
+    {
+      "evidence_urls": [
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/92",
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/101",
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/100",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/43bb0eab75d913b98a8fa38de31984a389eff106",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1666",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1664",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/97b2bb7b3fcc56217e549fd305f543a1dc66ae56",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1663",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/aca95b5d46359bcb8e911fc10607ebcf5c218354",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-rs-v0.49.0",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1681",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/4d22d88a22f759f98fbcc942d00c891519dd5eab"
+      ],
+      "from": "credentials-and-evidence",
+      "kind": "cross-capability-convergence",
+      "material_change_units": 32,
+      "rationale": "Trust Tasks can rely on credential and proof evidence when evaluating requests and authority.",
+      "relationship": "supplies-evidence-to",
+      "repositories": [
+        "trustoverip/dtgwg-cred-spec",
+        "trustoverip/dtgwg-trust-tasks-spec",
+        "trustoverip/dtgwg-trust-tasks-tf"
+      ],
+      "shared_themes": [
+        "authority-and-delegation",
+        "credentials-and-proof",
+        "delivery-and-maintenance",
+        "governance-and-lifecycle",
+        "protocol-and-interoperability",
+        "security-and-privacy",
+        "transport-and-routing"
+      ],
+      "to": "governed-action"
+    }
+  ],
+  "decision_queue": {
+    "decision_findings": 65,
+    "open_findings": 100,
+    "review_assertions": 0,
+    "watch_assertions": 9
+  },
+  "dominant_capabilities": [
+    "implementation",
+    "governed-action",
+    "credentials-and-evidence"
+  ],
+  "dominant_themes": [
+    {
+      "count": 310,
+      "id": "delivery-and-maintenance",
+      "label": "Delivery and maintenance"
+    },
+    {
+      "count": 131,
+      "id": "authority-and-delegation",
+      "label": "Authority and delegation"
+    },
+    {
+      "count": 124,
+      "id": "credentials-and-proof",
+      "label": "Credentials and proof"
+    },
+    {
+      "count": 103,
+      "id": "protocol-and-interoperability",
+      "label": "Protocol and interoperability"
+    },
+    {
+      "count": 60,
+      "id": "governance-and-lifecycle",
+      "label": "Governance and lifecycle"
+    }
+  ],
+  "generated_at": "2026-12-30T06:43:15.903619Z",
+  "implementation_alignment": [
+    {
+      "capability": "credentials-and-evidence",
+      "evidence_urls": [
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/92",
+        "https://github.com/trustoverip/dtgwg-cred-spec/pull/101",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3498",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/21f057e7e3076f32f5255567986f9509013e4740",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3500",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3504",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/28d8428a597fd7153d56a7e7b3e515a96424431b",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3497",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/dfa07ad1df6a7ce6bdb42bfcc5c7e1c1d3c4955e",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3506",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/f012e2255bd03d5c1e26d2a749082c31eea379f4",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3502"
+      ],
+      "implementation_material_change_units": 67,
+      "implementation_repositories": [
+        "OpenVTC/verifiable-trust-infrastructure"
+      ],
+      "kind": "specification-implementation-alignment",
+      "specification_material_change_units": 2,
+      "specification_repository": "trustoverip/dtgwg-cred-spec",
+      "state": "moving-together"
+    },
+    {
+      "capability": "governed-action",
+      "evidence_urls": [
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/43bb0eab75d913b98a8fa38de31984a389eff106",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1666",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1664",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/97b2bb7b3fcc56217e549fd305f543a1dc66ae56",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1663",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/aca95b5d46359bcb8e911fc10607ebcf5c218354",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-rs-v0.49.0",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1681",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/4d22d88a22f759f98fbcc942d00c891519dd5eab",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/releases/tag/trust-tasks-rs-v0.49.1",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/pull/1696",
+        "https://github.com/trustoverip/dtgwg-trust-tasks-tf/commit/3875b312af95a90cc843544e737d822933a004f9"
+      ],
+      "implementation_material_change_units": 93,
+      "implementation_repositories": [
+        "OpenVTC/openvtc",
+        "OpenVTC/verifiable-trust-infrastructure"
+      ],
+      "kind": "specification-implementation-alignment",
+      "specification_material_change_units": 23,
+      "specification_repository": "trustoverip/dtgwg-trust-tasks-tf",
+      "state": "moving-together"
+    },
+    {
+      "capability": "governed-action",
+      "evidence_urls": [
+        "https://github.com/trustoverip/dtgwg-trust-tasks-spec/pull/63",
+        "https://github.com/OpenVTC/openvtc/pull/691",
+        "https://github.com/OpenVTC/openvtc/commit/85dd105de632316e49cbf3e4c7045edeba5ba1c6",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3498",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/21f057e7e3076f32f5255567986f9509013e4740",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3500",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3499",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/0ea56fb8d9d74642fe9c3973ece930c4ec88f2df",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3504",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/28d8428a597fd7153d56a7e7b3e515a96424431b",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3497",
+        "https://github.com/OpenVTC/verifiable-trust-infrastructure/commit/dfa07ad1df6a7ce6bdb42bfcc5c7e1c1d3c4955e"
+      ],
+      "implementation_material_change_units": 93,
+      "implementation_repositories": [
+        "OpenVTC/openvtc",
+        "OpenVTC/verifiable-trust-infrastructure"
+      ],
+      "kind": "specification-implementation-alignment",
+      "specification_material_change_units": 1,
+      "specification_repository": "trustoverip/dtgwg-trust-tasks-spec",
+      "state": "moving-together"
+    }
+  ],
+  "material_change_units": 163,
+  "model_version": 1,
+  "observation": {
+    "collection_run_id": "52696599056",
+    "evidence_through": "2026-12-30T05:49:08Z",
+    "publication_state": "workflow-generated",
+    "repository": "sankarshanmukhopadhyay/dtg-portfolio-monitor",
+    "source_revision": "4e77cad4fceaaf26b1018952255be011121d9ebc"
+  },
+  "review_findings": 100,
+  "schema_version": 2,
+  "unmapped_change_units": 227
+}
