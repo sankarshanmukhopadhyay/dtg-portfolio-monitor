@@ -5,13 +5,13 @@ permalink: /dashboard/
 ---
 # Portfolio dashboard
 
-**Generated:** 2026-12-31T06:39:20.031885Z  
-**Evidence through:** 2026-12-31T06:31:50Z  
-**Source revision:** `3936b46cdadbe600ec8f0e4a2bd0a08061161662` · **Collection run:** `52917040384`  
+**Generated:** 2026-12-31T19:57:25.179218Z  
+**Evidence through:** 2026-12-31T19:55:00Z  
+**Source revision:** `51193e6cb9aa5d128a1abec3eac655c8d9d63204` · **Collection run:** `53029052899`  
 
 ## Review now
 
-**85 decision finding(s)** · **1 review-required assertion(s)**
+**115 decision finding(s)** · **1 review-required assertion(s)**
 
 ### Decision findings
 
@@ -25,10 +25,10 @@ permalink: /dashboard/
 | **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `97d13c83f12ec69f2d454870` vti-specs-core-v0.20.0 | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vti-specs-core-v0.20.0) |
 | **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `ad42c557195c2d03ad6bf475` pnm-cli-v0.91.0 | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/pnm-cli-v0.91.0) |
 | **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `d348d86fc231ccba821a7006` feat(vta-service)!: services — service-owner, reach, sub-service delegations, context-messaging-release (VTI-CTX-039 – 042, 044, 045) | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3509) |
+| **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `e121b18291ff4d8f4d55fd81` chore: release | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3663) |
 | **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `ea2130a52e68c4b21857c07b` feat(acl)!: transfer or suspend what a departing writer wrote (VTI-ACL-074 – 079) | potentially-breaking | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/pull/3515) |
+| **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `0002d15dce8e6e7071b496db` vtc-client-v0.49.4 | unknown | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vtc-client-v0.49.4) |
 | **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `019c4eeff6d221b6b06925e9` vtc-client-v0.74.0 | unknown | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vtc-client-v0.74.0) |
-| **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `028f4df13bdaa52a4558edff` vta-keys-v0.76.0 | unknown | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vta-keys-v0.76.0) |
-| **elevated** | `OpenVTC/verifiable-trust-infrastructure` | `0875ccf867ab82e32b51c97b` vti-rooms-v0.70.0 | unknown | [source](https://github.com/OpenVTC/verifiable-trust-infrastructure/releases/tag/vti-rooms-v0.70.0) |
 
 ### Review-required assertions
 
@@ -38,16 +38,16 @@ permalink: /dashboard/
 
 ## Watch
 
-**8 deterministic watch assertion(s)** · **32 other finding(s)**
+**8 deterministic watch assertion(s)** · **38 other finding(s)**
 
 - `DTG-A-A4E69DC61C8F623F` — Credentials and evidence specification and implementation are moving together in this window.
-- `DTG-A-C294C409A39A228C` — Governed action specification and implementation are moving together in this window.
-- `DTG-A-FA8DA0870A51F428` — Material movement is present on both sides of the declared supplies-evidence-to relationship.
+- `DTG-A-93A1E864D66836EC` — Governed action specification and implementation are moving together in this window.
+- `DTG-A-D1875547957BDEF6` — Material movement is present on both sides of the declared supplies-evidence-to relationship.
 - `DTG-A-CF1C94C074CAAC3F` — Material movement is present on both sides of the declared exercised-by relationship.
-- `DTG-A-0D42C2C75650944C` — Material movement is present on both sides of the declared exercised-by relationship.
+- `DTG-A-13BD33626DF89525` — Material movement is present on both sides of the declared exercised-by relationship.
 - `DTG-A-5F21EB000C066B44` — Credentials and evidence has material activity while related capability Relationships and naming is quiet in this observation window.
 - `DTG-A-58C1208DD8994540` — Credentials and evidence has material activity while related capability Human trust and safety is quiet in this observation window.
-- `DTG-A-1299C5B902637CE0` — Governed action has material activity while related capability Human trust and safety is quiet in this observation window.
+- `DTG-A-2A2177B70A0310BF` — Governed action has material activity while related capability Human trust and safety is quiet in this observation window.
 
 ## Recently disposed
 
@@ -55,8 +55,8 @@ _No explicit finding dispositions are represented in the current snapshot._
 
 ## Portfolio movement
 
-**Change units:** 755 · **Material:** 184 · **Breaking:** 25 · **Tagged releases:** 237 · **Cross-repository:** 71  
-**Duplicate representations consolidated:** 249
+**Change units:** 957 · **Material:** 250 · **Breaking:** 34 · **Tagged releases:** 294 · **Cross-repository:** 108  
+**Duplicate representations consolidated:** 319
 
 [Read the DTG Domain Brief]({{ '/domain-brief/' | relative_url }}){: .btn .btn-primary }
 
@@ -66,18 +66,18 @@ _No explicit finding dispositions are represented in the current snapshot._
 |---|---|---:|---:|
 | Human trust and safety | **Quiet this window** | 0 | 0 |
 | Relationships and naming | **Quiet this window** | 0 | 0 |
-| Credentials and evidence | **Advancing** | 8 | 3 |
-| Governed action | **Advancing strongly** | 71 | 31 |
-| Implementation and interoperability | **Advancing strongly** | 377 | 115 |
+| Credentials and evidence | **Advancing** | 10 | 3 |
+| Governed action | **Advancing strongly** | 154 | 74 |
+| Implementation and interoperability | **Advancing strongly** | 477 | 139 |
 | Portfolio coordination | **Quiet this window** | 0 | 0 |
 
 ### Leading themes
 
-- **Delivery and maintenance:** 508
-- **Credentials and proof:** 194
-- **Authority and delegation:** 188
-- **Protocol and interoperability:** 132
-- **Security and privacy:** 107
+- **Delivery and maintenance:** 662
+- **Credentials and proof:** 277
+- **Authority and delegation:** 240
+- **Protocol and interoperability:** 213
+- **Governance and lifecycle:** 137
 
 ### Portfolio intelligence
 
